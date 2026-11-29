@@ -119,6 +119,21 @@ class ChunkGeneratorTests(unittest.TestCase):
         path = self.put(content=SCENE + "UW1=https://example.com/photo.gif\n")
         canonicalize_and_validate(path, path.read_text())
 
+    def test_literal_spaces_in_gif_url_are_automatically_encoded(self):
+        path = self.put(content=SCENE +
+                        "UW1=https://raw.githubusercontent.com/gemmavelvetleaf/The-Box-Data/main/GIF/People Machine.gif|2|3\n")
+        _, generated, _ = canonicalize_and_validate(path, path.read_text())
+        self.assertIn("GIF/People%20Machine.gif|2|3", generated)
+        self.assertNotIn("GIF/People Machine.gif", generated)
+        # The file the user edits stays readable and is not silently rewritten.
+        self.assertIn("GIF/People Machine.gif", path.read_text())
+
+    def test_encoded_spaces_are_not_double_encoded(self):
+        path = self.put(content=SCENE + "UW1=" + GIF + "?title=People Machine\n")
+        _, generated, _ = canonicalize_and_validate(path, path.read_text())
+        self.assertIn("People%20Machine.gif?title=People%20Machine", generated)
+        self.assertNotIn("%2520", generated)
+
     def test_bad_graphics_scheme_is_rejected(self):
         path = self.put(content=SCENE + "UW1=javascript:alert(1)\n")
         with self.assertRaisesRegex(ValueError, r"HTTP\(S\)"):

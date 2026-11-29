@@ -1,0 +1,243 @@
+#!/usr/bin/env python3
+"""Safely sync changed source scenes into The Box's bankless factory data.
+
+On a push, compare packs/*.txt with the pre-push commit and publish only scene
+slots whose source records changed. Existing published body tweaks in unrelated
+slots/packs remain untouched. Also regenerate affected pack-name indexes and
+the tiny root pack index. No files are deleted automatically.
+
+For a one-time catch-up, supply --packs 'Patterns 3,Animations'. This only
+refreshes missing or renamed scene slots; existing same-name scene bodies are
+left alone. Later source pushes update changed body content automatically.
+"""
+
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+
+from build_factory_catalogue import MAX_HTTP_BYTES, packs_in_order, read_scenes
+from split_box_packs import URL_PANEL, normalize_graphics_url
+
+
+def run_git(repo: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess[bytes]:
+    return subprocess.run(["git", "-C", str(repo), *args], capture_output=True, check=check)
+
+
+def changed_packs(repo: Path, before: str) -> set[str]:
+    if not re.fullmatch(r"[0-9a-fA-F]{40}", before) or before == "0" * 40:
+        raise ValueError("Invalid push base commit; use a manual pack refresh")
+    if run_git(repo, "cat-file", "-e", f"{before}^{{commit}}", check=False).returncode:
+        raise ValueError("Push base commit not available; use a manual pack refresh")
+    output = run_git(repo, "diff", "--name-only", "-z", before, "HEAD", "--", "packs/").stdout
+    names = set()
+    for encoded in output.split(b"\0"):
+        if not encoded:
+            continue
+        path = encoded.decode("utf-8")
+        if path.startswith("packs/") and path.count("/") == 1 and path.endswith(".txt"):
+            names.add(Path(path).stem)
+    return names
+
+
+def old_pack_scenes(repo: Path, before: str, pack_name: str) -> list[tuple[str, str]]:
+    # Git show is read-only and does not alter the working checkout.
+    old = run_git(repo, "show", f"{before}:packs/{pack_name}.txt", check=False)
+    if old.returncode:
+        return []  # newly added pack
+    with tempfile.TemporaryDirectory(prefix="box-old-pack-") as folder:
+        prior = Path(folder) / f"{pack_name}.txt"
+        prior.write_bytes(old.stdout)
+        return read_scenes(prior)
+
+
+def published_packs(path: Path) -> list[tuple[str, int, str]]:
+    if not path.is_file():
+        raise ValueError("Missing existing factory/index.txt; refusing an unreviewed rebuild")
+    lines = path.read_text(encoding="utf-8-sig").splitlines()
+    if not lines or lines[0] != "BOXFACTORY=1":
+        raise ValueError("Existing factory/index.txt has an unknown format")
+    parsed = []
+    for line in lines[1:]:
+        if not line.strip():
+            continue
+        fields = line.split("|", 3)
+        if len(fields) != 4 or fields[0] != "PACK" or not re.fullmatch(r"\d{3}", fields[1]):
+            raise ValueError("Existing factory/index.txt has a malformed pack entry")
+        if not fields[2].isdigit():
+            raise ValueError("Existing factory/index.txt has an invalid pack count")
+        parsed.append((fields[1], int(fields[2]), fields[3]))
+    return parsed
+
+
+def published_scene_name(index_file: Path, slot: int) -> str | None:
+    if not index_file.is_file():
+        return None
+    lines = index_file.read_text(encoding="utf-8-sig").splitlines()
+    if slot + 1 >= len(lines):
+        return None
+    fields = lines[slot + 1].split("|", 2)
+    if len(fields) != 3 or fields[0] != "SCENE" or fields[1] != f"{slot:03}":
+        raise ValueError(f"Malformed scene index at {index_file}:{slot + 2}")
+    return fields[2]
+
+
+def repair_published_graphics_urls(contents: str) -> str:
+    """Repair only unencoded URL spaces in existing published scene records.
+
+    Leave their scene names, textures, lighting and other hand-tuned fields
+    byte-for-byte equivalent. This also works on tool-only GitHub pushes.
+    """
+    updated: list[str] = []
+    for line in contents.splitlines(keepends=True):
+        if "=" not in line:
+            updated.append(line)
+            continue
+        tag, rest = line.split("=", 1)
+        if tag.strip().upper() not in URL_PANEL:
+            updated.append(line)
+            continue
+        spec = rest.rstrip("\r\n").strip()
+        fixed = normalize_graphics_url(spec)
+        updated.append(line.replace(spec, fixed, 1) if fixed != spec else line)
+    return "".join(updated)
+
+
+def sync(repo: Path, *, before: str | None = None,
+         manual_packs: str | None = None) -> dict[str, int]:
+    if (before is None) == (manual_packs is None):
+        raise ValueError("Choose either --before (push) or --packs (manual)")
+    repo = repo.resolve()
+    ordered = packs_in_order(repo)
+    if manual_packs is not None:
+        wanted = {name.strip() for name in manual_packs.split(",") if name.strip()}
+        if not wanted:
+            raise ValueError("Specify at least one pack to refresh manually")
+    else:
+        wanted = changed_packs(repo, before or "")
+
+    unknown = wanted - set(ordered)
+    if unknown:
+        raise ValueError(f"Changed pack(s) not listed in pack-order.txt: {sorted(unknown)}")
+
+    published = published_packs(repo / "factory" / "index.txt")
+    if len(published) > len(ordered):
+        raise ValueError("Source pack-order.txt omits published factory packs; nothing was changed")
+    for i, (pack_id, _count, name) in enumerate(published):
+        if pack_id != f"{i:03}" or name != ordered[i]:
+            raise ValueError(
+                f"Pack {pack_id} was renamed/reordered from {name!r}; "
+                "automatic renumbering is blocked to protect scene URLs"
+            )
+    # New packs added at the end of pack-order.txt are safe to publish.
+    wanted.update(ordered[len(published):])
+    source = {}
+    for i, name in enumerate(ordered):
+        scenes = read_scenes(repo / "packs" / f"{name}.txt")
+        if len(scenes) > 54:
+            raise ValueError(f"{name}: exceeds 54 scenes per pack")
+        source[name] = scenes
+        if i < len(published) and name not in wanted and len(scenes) != published[i][1]:
+            raise ValueError(
+                f"{name}: source count differs from published index but this pack "
+                "wasn't selected; refresh that pack as well"
+            )
+
+    new_root = "\n".join(
+        ["BOXFACTORY=1"]
+        + [f"PACK|{i:03}|{len(source[name])}|{name}" for i, name in enumerate(ordered)]
+    ) + "\n"
+    if len(new_root.encode("utf-8")) > MAX_HTTP_BYTES:
+        raise ValueError("Factory root index exceeds HTTP limit; publish paged catalogue first")
+
+    # Build a complete in-memory plan and validate before touching any file.
+    plan: dict[Path, bytes] = {}
+    scene_writes = 0
+    for i, name in enumerate(ordered):
+        if name not in wanted:
+            continue
+        pack_id = f"{i:03}"
+        current = source[name]
+        previous = [] if manual_packs is not None else old_pack_scenes(repo, before or "", name)
+        index_file = repo / "factory" / "indexes" / f"{pack_id}.txt"
+        old_index_exists = index_file.is_file()
+        new_index = "\n".join(
+            [f"BOXPACK=1|{pack_id}|{name}"]
+            + [f"SCENE|{j:03}|{scene_name}" for j, (scene_name, _) in enumerate(current)]
+        ) + "\n"
+        if len(new_index.encode("utf-8")) > MAX_HTTP_BYTES:
+            raise ValueError(f"{name}: index exceeds HTTP limit")
+        plan[index_file] = new_index.encode("utf-8")
+
+        for j, (scene_name, body) in enumerate(current):
+            scene_file = repo / "factory" / "scenes" / pack_id / f"{j:03}.txt"
+            old_unchanged = j < len(previous) and previous[j] == current[j]
+            if manual_packs is not None and scene_file.is_file():
+                # Manual catch-up is deliberately conservative: update a
+                # renamed/replaced scene, but never silently erase an online
+                # texture/lighting tweak to a correctly named scene.
+                published_name = published_scene_name(index_file, j)
+                header = scene_file.read_text(encoding="utf-8-sig").splitlines()[0]
+                if published_name == scene_name and header == f"[{scene_name}]":
+                    continue
+            # Don't touch manually refined bodies for unchanged source scenes.
+            if manual_packs is None and old_unchanged and scene_file.is_file():
+                old_title = published_scene_name(index_file, j) if old_index_exists else None
+                if old_title is not None and old_title != scene_name:
+                    raise ValueError(
+                        f"{name} scene {j:03} has an online name edit not reflected "
+                        "in the source pack; reconcile it before rebuilding"
+                    )
+                first_line = scene_file.read_text(encoding="utf-8-sig").splitlines()[0]
+                if first_line != f"[{scene_name}]":
+                    raise ValueError(
+                        f"{name} scene {j:03} has a changed online scene heading; "
+                        "reconcile it with the source pack"
+                    )
+                continue
+            plan[scene_file] = body.encode("utf-8")
+            scene_writes += 1
+
+    plan[repo / "factory" / "index.txt"] = new_root.encode("utf-8")
+
+    # Existing factory records sometimes predate URL encoding. Repair just
+    # their graphics URL lines on every run, even when only Python tools (and
+    # no source packs) changed. Already scheduled source updates take priority.
+    for pack_id, count, _name in published:
+        for slot in range(count):
+            scene_file = repo / "factory" / "scenes" / pack_id / f"{slot:03}.txt"
+            if scene_file in plan or not scene_file.is_file():
+                continue
+            old_text = scene_file.read_text(encoding="utf-8-sig")
+            fixed_text = repair_published_graphics_urls(old_text)
+            if fixed_text != old_text:
+                plan[scene_file] = fixed_text.encode("utf-8")
+
+    changed = [(path, data) for path, data in plan.items()
+               if not path.is_file() or path.read_bytes() != data]
+    for path, data in changed:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+        print("UPDATED", path.relative_to(repo).as_posix())
+    # Obsolete higher-numbered scene files are deliberately retained, but are
+    # inaccessible once the name index no longer refers to them.
+    print(f"FACTORY UPDATED: {len(wanted)} pack(s), {scene_writes} selected scene slot(s), "
+          f"{len(changed)} changed file(s) including safe URL repairs. No files deleted.")
+    return {"packs": len(wanted), "scenes": scene_writes, "files": len(changed)}
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", type=Path, default=Path("."))
+    choice = parser.add_mutually_exclusive_group(required=True)
+    choice.add_argument("--before", metavar="COMMIT", help="pre-push Git commit SHA")
+    choice.add_argument("--packs", help="comma-separated source pack names for manual catch-up")
+    args = parser.parse_args()
+    sync(args.source, before=args.before, manual_packs=args.packs)
+
+
+if __name__ == "__main__":
+    main()

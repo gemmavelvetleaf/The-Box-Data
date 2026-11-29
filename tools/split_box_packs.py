@@ -77,8 +77,19 @@ def check_spec(value: str, location: str) -> None:
         error(f"{location}: fullbright must be 0 or 1")
 
 
-def check_graphics_url(value: str, location: str) -> None:
-    """Accept HTTP(S) media pages unchanged; only GIFs can specify tiling."""
+def normalize_graphics_url(value: str) -> str:
+    """Encode literal URL spaces; keep %20, query options and GIF tiling intact.
+
+    Human-edited packs may contain 'People Machine.gif'. The generated URL
+    must use 'People%20Machine.gif', but the source file is never rewritten.
+    """
+    url, separator, tiling = value.partition("|")
+    return url.replace(" ", "%20") + (separator + tiling if separator else "")
+
+
+def check_graphics_url(value: str, location: str) -> str:
+    """Validate media URL and return its publication-safe representation."""
+    value = normalize_graphics_url(value)
     if len(value.encode("utf-8")) > 1024 or not value or any(
         ord(c) < 33 or c in '<>"\'' for c in value
     ):
@@ -118,6 +129,7 @@ def check_graphics_url(value: str, location: str) -> None:
                 + ";height:100vh;width:100vw;overflow:hidden\"></body></html>")
         if len(("data:text/html," + quote(html, safe="")).encode("utf-8")) > 1024:
             error(f"{location}: GIF media page exceeds Second Life's 1024-byte URL limit; use a shorter GIF URL")
+    return value
 
 
 def make_scene_aliases(source: str, path: Path) -> dict[str, str]:
@@ -224,6 +236,8 @@ def canonicalize_and_validate(path: Path, source: str) -> tuple[str, str, int]:
         if "=" not in line:
             error(f"{place}: expected PANEL=values")
         tag, spec = (part.strip() for part in line.split("=", 1))
+        original_spec = spec
+        published_line = raw
         tag = tag.upper()
         if tag in CORE:
             panel = CORE[tag]
@@ -237,7 +251,9 @@ def canonicalize_and_validate(path: Path, source: str) -> tuple[str, str, int]:
                 panel, outside_g = URL_PANEL.get(tag, (-1, False))
                 if panel < 0:
                     error(f"{place}: unknown graphics panel {tag!r}")
-                check_graphics_url(spec, place)
+                spec = check_graphics_url(spec, place)
+                if spec != original_spec:
+                    published_line = raw.replace(original_spec, spec, 1)
                 target = outside_g_seen if outside_g else gif_seen
                 if panel in target:
                     error(f"{place}: duplicate graphics panel {tag}")
@@ -262,7 +278,7 @@ def canonicalize_and_validate(path: Path, source: str) -> tuple[str, str, int]:
         scene_lines += 1
         if scene_lines > MAX_SCENE_LINES:
             error(f"{place}: exceeded {MAX_SCENE_LINES} lines per scene")
-        body.append(raw)
+        body.append(published_line)
     finish_scene(len(source.split("\n")))
     if scenes == 0:
         error(f"{path}: no scenes")
