@@ -1,0 +1,9 @@
+BOXPAGE=1|001|18|8
+PACK|018|16|Water-Rain
+PACK|019|54|Flowers-Foliage
+PACK|020|21|Flowers-Foliage 2
+PACK|021|29|Foods
+PACK|022|16|Frames
+PACK|023|54|New Textures 1
+PACK|024|54|New Textures 2
+PACK|025|30|New Textures 3
