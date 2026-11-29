@@ -25,6 +25,8 @@ from split_box_packs import (
     is_unpopulated_placeholder, normalize_graphics_url,
 )
 
+CATALOGUE_PAGE_PACKS = 18  # BoxFactoryMenuPilot-v6 expects exactly 18 per page.
+
 
 def run_git(repo: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess[bytes]:
     return subprocess.run(["git", "-C", str(repo), *args], capture_output=True, check=check)
@@ -180,6 +182,29 @@ def repair_published_graphics_urls(contents: str) -> str:
     return "".join(updated)
 
 
+def paged_catalogue(pack_rows: list[str]) -> tuple[str, list[str]]:
+    """Emit the existing v9l BoxFactoryMenuPilot 18-pack page protocol.
+
+    Publishing catalog.txt activates the memory-saving menu mode already in
+    the LSL script; index.txt is retained as a compatible fallback.
+    """
+    if not pack_rows:
+        raise ValueError("Cannot publish an empty factory catalogue")
+    total = len(pack_rows)
+    metadata = f"BOXCATALOG=1|{total}|{CATALOGUE_PAGE_PACKS}\n"
+    pages: list[str] = []
+    for first in range(0, total, CATALOGUE_PAGE_PACKS):
+        page_id = f"{first // CATALOGUE_PAGE_PACKS:03}"
+        rows = pack_rows[first:first + CATALOGUE_PAGE_PACKS]
+        page = "\n".join(
+            [f"BOXPAGE=1|{page_id}|{first}|{len(rows)}", *rows]
+        ) + "\n"
+        if len(page.encode("utf-8")) > MAX_HTTP_BYTES:
+            raise ValueError(f"Factory catalogue page {page_id} exceeds HTTP limit")
+        pages.append(page)
+    return metadata, pages
+
+
 def sync(repo: Path, *, before: str | None = None,
          manual_packs: str | None = None) -> dict[str, int]:
     if (before is None) == (manual_packs is None):
@@ -220,12 +245,14 @@ def sync(repo: Path, *, before: str | None = None,
                 "wasn't selected; refresh that pack as well"
             )
 
-    new_root = "\n".join(
-        ["BOXFACTORY=1"]
-        + [f"PACK|{i:03}|{len(source[name])}|{name}" for i, name in enumerate(ordered)]
-    ) + "\n"
+    pack_rows = [
+        f"PACK|{i:03}|{len(source[name])}|{name}"
+        for i, name in enumerate(ordered)
+    ]
+    new_root = "\n".join(["BOXFACTORY=1", *pack_rows]) + "\n"
     if len(new_root.encode("utf-8")) > MAX_HTTP_BYTES:
         raise ValueError("Factory root index exceeds HTTP limit; publish paged catalogue first")
+    page_meta, page_texts = paged_catalogue(pack_rows)
 
     # Build a complete in-memory plan and validate before touching any file.
     plan: dict[Path, bytes] = {}
@@ -276,6 +303,9 @@ def sync(repo: Path, *, before: str | None = None,
             scene_writes += 1
 
     plan[repo / "factory" / "index.txt"] = new_root.encode("utf-8")
+    plan[repo / "factory" / "catalog.txt"] = page_meta.encode("utf-8")
+    for page_id, page_text in enumerate(page_texts):
+        plan[repo / "factory" / "pages" / f"{page_id:03}.txt"] = page_text.encode("utf-8")
 
     # Existing factory records sometimes predate URL encoding. Repair just
     # their graphics URL lines on every run, even when only Python tools (and

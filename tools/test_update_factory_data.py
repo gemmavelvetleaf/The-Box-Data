@@ -8,7 +8,7 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_factory_catalogue import build
 from split_box_packs import build as build_chunks
-from update_factory_data import register_new_packs, sync
+from update_factory_data import paged_catalogue, register_new_packs, sync
 
 
 UUID_A = "281319ce-5b97-4e30-f8ed-83a442147a5a"
@@ -137,7 +137,7 @@ class AutoSyncTests(unittest.TestCase):
         result = sync(self.root, before=before)
         published = scene_path.read_text()
         self.assertEqual(result["packs"], 0)
-        self.assertEqual(result["files"], 1)
+        self.assertEqual(result["files"], 3)  # URL repair + new paged catalogue files
         self.assertIn("People%20Machine.gif?title=Old%20Version|2|2", published)
         self.assertIn("<0.3,0.3,0.3>|1|1", published)
 
@@ -184,6 +184,47 @@ class AutoSyncTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "32-pack limit"):
             register_new_packs(self.root)
         self.assertEqual(order_file.read_bytes(), existing)
+
+    def test_26_pack_catalogue_uses_two_small_v9l_pages(self):
+        entries = [f"PACK|{i:03}|1|Pack {i:02}" for i in range(26)]
+        meta, pages = paged_catalogue(entries)
+        self.assertEqual(meta, "BOXCATALOG=1|26|18\n")
+        self.assertEqual(len(pages), 2)
+        self.assertEqual(pages[0].splitlines()[0], "BOXPAGE=1|000|0|18")
+        self.assertEqual(pages[1].splitlines()[0], "BOXPAGE=1|001|18|8")
+        self.assertEqual(pages[0].splitlines()[1:], entries[:18])
+        self.assertEqual(pages[1].splitlines()[1:], entries[18:])
+
+    def test_tool_only_push_publishes_paged_catalogue_without_scene_changes(self):
+        before = git(self.root, "rev-parse", "HEAD")
+        result = sync(self.root, before=before)
+        self.assertEqual(result["packs"], 0)
+        self.assertEqual(result["scenes"], 0)
+        self.assertEqual(result["files"], 2)  # catalog.txt + pages/000.txt
+        self.assertEqual(
+            (self.root / "factory" / "catalog.txt").read_text(),
+            "BOXCATALOG=1|2|18\n",
+        )
+        self.assertEqual(
+            (self.root / "factory" / "pages" / "000.txt").read_text(),
+            "BOXPAGE=1|000|0|2\nPACK|000|2|Patterns 3\nPACK|001|1|Animations\n",
+        )
+        self.assertEqual(sync(self.root, before=before)["files"], 0)
+
+    def test_full_auto_registration_updates_paged_catalogue(self):
+        for i in range(24):
+            (self.root / "packs" / f"Extra {i:02}.txt").write_text(body(f"Scene-{i}"))
+        self.assertEqual(len(register_new_packs(self.root)), 24)
+        sync(self.root, before=git(self.root, "rev-parse", "HEAD"))
+        self.assertEqual(
+            (self.root / "factory" / "catalog.txt").read_text(),
+            "BOXCATALOG=1|26|18\n",
+        )
+        self.assertTrue(
+            (self.root / "factory" / "pages" / "001.txt").read_text()
+            .startswith("BOXPAGE=1|001|18|8\nPACK|018|1|Extra 16\n")
+        )
+        self.assertIn("PACK|025|1|Extra 23", (self.root / "factory" / "index.txt").read_text())
 
 
 if __name__ == "__main__":
