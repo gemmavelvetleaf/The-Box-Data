@@ -20,7 +20,10 @@ import subprocess
 import tempfile
 
 from build_factory_catalogue import MAX_HTTP_BYTES, packs_in_order, read_scenes
-from split_box_packs import URL_PANEL, normalize_graphics_url
+from split_box_packs import (
+    MAX_PACKS, URL_PANEL, canonicalize_and_validate,
+    is_unpopulated_placeholder, normalize_graphics_url,
+)
 
 
 def run_git(repo: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess[bytes]:
@@ -52,6 +55,77 @@ def old_pack_scenes(repo: Path, before: str, pack_name: str) -> list[tuple[str, 
         prior = Path(folder) / f"{pack_name}.txt"
         prior.write_bytes(old.stdout)
         return read_scenes(prior)
+
+
+def natural_pack_key(name: str) -> tuple[tuple[int, object], ...]:
+    """Keep new pack numbers in human order: Textures 2 before Textures 10."""
+    return tuple(
+        (1, int(part)) if part.isdecimal() else (0, part.casefold())
+        for part in re.split(r"(\d+)", name)
+    )
+
+
+def register_new_packs(repo: Path) -> list[str]:
+    """Append complete new source packs without touching existing pack IDs.
+
+    A .txt file placed in packs/ is publishable. Empty reserved placeholders
+    are ignored. Malformed populated files block registration, protecting the
+    existing catalogue from accidental promotion of incomplete scene records.
+    """
+    repo = repo.resolve()
+    ordered = packs_in_order(repo)
+    known = {name.casefold() for name in ordered}
+    new: list[tuple[str, Path]] = []
+    for path in (repo / "packs").glob("*.txt"):
+        name = path.stem
+        if name.casefold() in known:
+            if name not in ordered:
+                raise ValueError(
+                    f"Ambiguous pack filename {path.name!r}: differs only by case "
+                    "from a listed pack"
+                )
+            continue
+        if is_unpopulated_placeholder(path.read_text(encoding="utf-8-sig")):
+            print(f"RESERVED PACK SKIPPED: {path.name} has no scenes yet")
+            continue
+        new.append((name, path))
+
+    new.sort(key=lambda item: natural_pack_key(item[0]))
+    if len(ordered) + len(new) > MAX_PACKS:
+        raise ValueError(
+            f"Adding {len(new)} new pack(s) would exceed the {MAX_PACKS}-pack limit; "
+            "pack-order.txt was not changed"
+        )
+
+    # Validate ALL new entries before touching pack-order.txt. This validates
+    # all panel records, URLs, scene counts and duplicate scene names.
+    registered: list[str] = []
+    for name, path in new:
+        if name.casefold() in {n.casefold() for n in registered}:
+            raise ValueError(f"Duplicate new pack name (case-insensitive): {name!r}")
+        _version, _generated, count = canonicalize_and_validate(
+            path, path.read_text(encoding="utf-8-sig")
+        )
+        if not 1 <= count <= 54:
+            raise ValueError(f"{path}: must contain 1–54 scenes")
+        registered.append(name)
+
+    if not registered:
+        print("No new complete source packs to register.")
+        return []
+
+    order_file = repo / "pack-order.txt"
+    original = order_file.read_text(encoding="utf-8")
+    spacer = "" if not original or original.endswith(("\n", "\r")) else "\n"
+    order_file.write_text(
+        original + spacer + "".join(name + "\n" for name in registered),
+        encoding="utf-8", newline="",
+    )
+    for name in registered:
+        print(f"NEW FACTORY PACK REGISTERED: {name}")
+    print(f"Appended {len(registered)} pack(s) to pack-order.txt; "
+          "existing pack numbers unchanged.")
+    return registered
 
 
 def published_packs(path: Path) -> list[tuple[str, int, str]]:
@@ -235,8 +309,13 @@ def main() -> None:
     choice = parser.add_mutually_exclusive_group(required=True)
     choice.add_argument("--before", metavar="COMMIT", help="pre-push Git commit SHA")
     choice.add_argument("--packs", help="comma-separated source pack names for manual catch-up")
+    choice.add_argument("--register-new", action="store_true",
+                        help="append complete unlisted packs/*.txt to pack-order.txt")
     args = parser.parse_args()
-    sync(args.source, before=args.before, manual_packs=args.packs)
+    if args.register_new:
+        register_new_packs(args.source)
+    else:
+        sync(args.source, before=args.before, manual_packs=args.packs)
 
 
 if __name__ == "__main__":

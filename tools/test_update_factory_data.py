@@ -7,7 +7,8 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_factory_catalogue import build
-from update_factory_data import sync
+from split_box_packs import build as build_chunks
+from update_factory_data import register_new_packs, sync
 
 
 UUID_A = "281319ce-5b97-4e30-f8ed-83a442147a5a"
@@ -139,6 +140,50 @@ class AutoSyncTests(unittest.TestCase):
         self.assertEqual(result["files"], 1)
         self.assertIn("People%20Machine.gif?title=Old%20Version|2|2", published)
         self.assertIn("<0.3,0.3,0.3>|1|1", published)
+
+    def test_auto_registers_complete_new_packs_in_natural_order(self):
+        before = (self.root / "pack-order.txt").read_text()
+        for number in (10, 2, 1):
+            (self.root / "packs" / f"New Textures {number}.txt").write_text(
+                body(f"Texture-{number}")
+            )
+        registered = register_new_packs(self.root)
+        self.assertEqual(registered, ["New Textures 1", "New Textures 2", "New Textures 10"])
+        self.assertEqual(
+            (self.root / "pack-order.txt").read_text(),
+            before + "New Textures 1\nNew Textures 2\nNew Textures 10\n",
+        )
+        self.assertEqual(register_new_packs(self.root), [])  # no duplicate append
+        build_chunks(self.root)  # the next workflow step sees all the new packs
+        sync(self.root, before=git(self.root, "rev-parse", "HEAD"))
+        lines = (self.root / "factory" / "index.txt").read_text()
+        self.assertIn("PACK|002|1|New Textures 1", lines)
+        self.assertIn("PACK|003|1|New Textures 2", lines)
+        self.assertIn("PACK|004|1|New Textures 10", lines)
+
+    def test_invalid_unlisted_pack_does_not_modify_order(self):
+        order_file = self.root / "pack-order.txt"
+        existing = order_file.read_bytes()
+        (self.root / "packs" / "Bad Draft.txt").write_text("[Unfinished]\nF=not-a-uuid\n")
+        with self.assertRaisesRegex(ValueError, "panel requires 7"):
+            register_new_packs(self.root)
+        self.assertEqual(order_file.read_bytes(), existing)
+
+    def test_empty_reserved_pack_is_not_auto_registered(self):
+        (self.root / "packs" / "Future Pack.txt").write_text(
+            "# reserved\nVERSION=draft\nPACK=Future Pack\n"
+        )
+        self.assertEqual(register_new_packs(self.root), [])
+        self.assertNotIn("Future Pack", (self.root / "pack-order.txt").read_text())
+
+    def test_auto_registration_respects_pack_limit(self):
+        order_file = self.root / "pack-order.txt"
+        existing = order_file.read_bytes()
+        for number in range(31):
+            (self.root / "packs" / f"New {number:02}.txt").write_text(body(f"Scene-{number}"))
+        with self.assertRaisesRegex(ValueError, "32-pack limit"):
+            register_new_packs(self.root)
+        self.assertEqual(order_file.read_bytes(), existing)
 
 
 if __name__ == "__main__":
