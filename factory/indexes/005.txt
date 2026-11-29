@@ -23,4 +23,3 @@ SCENE|020|TR Sheet-music
 SCENE|021|TR Abstract-6090
 SCENE|022|TR Leaves-939
 SCENE|023|Cats-545
-SCENE|024|Gold Glitter
