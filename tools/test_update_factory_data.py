@@ -129,6 +129,25 @@ class AutoSyncTests(unittest.TestCase):
             previous_indexes,
         )
 
+    def test_online_scene_name_drift_does_not_block_source_pack_update(self):
+        # Scene names in packs/*.txt are authoritative. An earlier online
+        # rename in one slot must not block a new edit to another slot.
+        index_path = self.root / "factory" / "indexes" / "000.txt"
+        index_path.write_text(index_path.read_text().replace("Abstract-828", "Old Online Name"))
+        drifted_path = self.root / "factory" / "scenes" / "000" / "000.txt"
+        drifted_path.write_text(drifted_path.read_text().replace("[Abstract-828]", "[Old Online Name]"))
+        before = git(self.root, "rev-parse", "HEAD")
+        (self.root / "packs" / "Patterns 3.txt").write_text(
+            body("Abstract-828") + "\n" + body("New Scene", UUID_B)
+        )
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-q", "-m", "source edit with older online name drift")
+        result = sync(self.root, before=before)
+        self.assertEqual(result["scenes"], 2)
+        self.assertTrue(drifted_path.read_text().startswith("[Abstract-828]"))
+        self.assertIn("SCENE|000|Abstract-828", index_path.read_text())
+        self.assertIn("[New Scene]", (self.root / "factory" / "scenes" / "000" / "001.txt").read_text())
+
     def test_source_gif_with_spaces_becomes_encoded_factory_scene(self):
         before = git(self.root, "rev-parse", "HEAD")
         source = self.root / "packs" / "Animations.txt"
