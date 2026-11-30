@@ -24,7 +24,7 @@ Flowers-Foliage 2|h8de633ecf195|4
 Foods|hb0e298604634|5
 Frames|ha06d1a76c7cb|3
 New Textures 1|h4db0dc0540e9|9
-New Textures 2|hac98607c43b8|9
+New Textures 2|h05c1d2bf58dd|9
 New Textures 3|h90eaec81ce2b|5
 Quick-Scenes-11-29|h007a48800b20|1
 3D Box-scenes|hf63c8f632f72|8
