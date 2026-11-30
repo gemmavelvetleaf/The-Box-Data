@@ -303,21 +303,17 @@ def sync(repo: Path, *, before: str | None = None,
                 header = scene_file.read_text(encoding="utf-8-sig").splitlines()[0]
                 if published_name == scene_name and header == f"[{scene_name}]":
                     continue
-            # Don't touch manually refined bodies for unchanged source scenes.
+            # The source pack .txt owns scene names. For an unchanged source
+            # scene, retain online body refinements only when its published
+            # index name AND body heading agree with that source name.
+            # If either name drifted online, restore this slot from the source
+            # instead of aborting updates to the entire pack.
             if manual_packs is None and old_unchanged and scene_file.is_file():
                 old_title = published_scene_name(index_file, j) if old_index_exists else None
-                if old_title is not None and old_title != scene_name:
-                    raise ValueError(
-                        f"{name} scene {j:03} has an online name edit not reflected "
-                        "in the source pack; reconcile it before rebuilding"
-                    )
                 first_line = scene_file.read_text(encoding="utf-8-sig").splitlines()[0]
-                if first_line != f"[{scene_name}]":
-                    raise ValueError(
-                        f"{name} scene {j:03} has a changed online scene heading; "
-                        "reconcile it with the source pack"
-                    )
-                continue
+                if old_title == scene_name and first_line == f"[{scene_name}]":
+                    continue
+                print(f"RESTORING SOURCE SCENE NAME: {name} slot {j:03}")
             plan[scene_file] = body.encode("utf-8")
             scene_writes += 1
 
