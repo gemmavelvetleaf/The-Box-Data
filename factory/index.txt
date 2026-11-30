@@ -25,4 +25,4 @@ PACK|022|16|Frames
 PACK|023|54|New Textures 1
 PACK|024|54|New Textures 2
 PACK|025|30|New Textures 3
-PACK|026|19|Quick-Scenes-11-29
+PACK|026|14|Quick-Scenes-11-29
