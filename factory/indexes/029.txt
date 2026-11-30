@@ -1,0 +1,9 @@
+BOXPACK=1|029|3D Box-scenes2
+SCENE|000|brown_photostudio_04
+SCENE|001|brown_photostudio_05
+SCENE|002|brown_photostudio_06
+SCENE|003|brown_photostudio_07
+SCENE|004|bryanston_park_sunrise
+SCENE|005|buikslotermeerplein
+SCENE|006|burnt_warehouse
+SCENE|007|bush_restaurant
