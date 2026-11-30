@@ -1,0 +1,12 @@
+BOXPACK=1|027|Neon
+SCENE|000|BeachBar
+SCENE|001|Cocktails
+SCENE|002|GIRLS
+SCENE|003|Margaritaville
+SCENE|004|Neon Bar
+SCENE|005|Neon Beer
+SCENE|006|Neon Hot Dogs
+SCENE|007|Route 66
+SCENE|008|TIki Bar
+SCENE|009|TR TIki Bar
+SCENE|010|Wet Dreams

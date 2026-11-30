@@ -1,15 +1,4 @@
 BOXPACK=1|026|Quick-Scenes-11-29
-SCENE|000|Abstract 77
-SCENE|001|BeachBar
-SCENE|002|Cannibus-90f
-SCENE|003|Cocktails
-SCENE|004|GIRLS
-SCENE|005|Margaritaville
-SCENE|006|Neon Bar
-SCENE|007|Neon Beer
-SCENE|008|Neon Hot Dogs
-SCENE|009|Route 66
-SCENE|010|TIki Bar
-SCENE|011|TR TIki Bar
-SCENE|012|Weenie
-SCENE|013|Wet Dreams
+SCENE|000|Handy Dandy-77
+SCENE|001|Cannibus-90f
+SCENE|002|Weenie
