@@ -103,12 +103,31 @@ class AutoSyncTests(unittest.TestCase):
         self.assertEqual(result["scenes"], 1)
         self.assertIn(UUID_B, (self.root / "factory" / "scenes" / "001" / "000.txt").read_text())
 
-    def test_reorder_aborts_without_changes(self):
+    def test_reorder_changes_display_only_and_preserves_pack_ids_and_scenes(self):
+        # The order file is for display, not for assigning the IDs that back
+        # existing factory scene URLs. Preserve even hand-tuned online bodies.
+        patterns_scene = self.root / "factory" / "scenes" / "000" / "001.txt"
+        animations_scene = self.root / "factory" / "scenes" / "001" / "000.txt"
+        patterns_scene.write_text(patterns_scene.read_text().replace("<1,1,1>", "<0.7,0.7,0.7>"))
+        animations_scene.write_text(animations_scene.read_text().replace("<1,1,1>", "<0.4,0.4,0.4>"))
+        previous_bodies = (patterns_scene.read_bytes(), animations_scene.read_bytes())
+        previous_indexes = (
+            (self.root / "factory" / "indexes" / "000.txt").read_bytes(),
+            (self.root / "factory" / "indexes" / "001.txt").read_bytes(),
+        )
         (self.root / "pack-order.txt").write_text("Animations\nPatterns 3\n")
-        previous = (self.root / "factory" / "index.txt").read_bytes()
-        with self.assertRaisesRegex(ValueError, "reordered"):
-            sync(self.root, manual_packs="Patterns 3")
-        self.assertEqual((self.root / "factory" / "index.txt").read_bytes(), previous)
+        result = sync(self.root, manual_packs="Patterns 3")
+        self.assertEqual(result["scenes"], 0)
+        self.assertEqual(
+            (self.root / "factory" / "index.txt").read_text(),
+            "BOXFACTORY=1\nPACK|001|1|Animations\nPACK|000|2|Patterns 3\n",
+        )
+        self.assertEqual((patterns_scene.read_bytes(), animations_scene.read_bytes()), previous_bodies)
+        self.assertEqual(
+            ((self.root / "factory" / "indexes" / "000.txt").read_bytes(),
+             (self.root / "factory" / "indexes" / "001.txt").read_bytes()),
+            previous_indexes,
+        )
 
     def test_source_gif_with_spaces_becomes_encoded_factory_scene(self):
         before = git(self.root, "rev-parse", "HEAD")
