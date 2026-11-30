@@ -17,5 +17,6 @@ SCENE|014|Wide Windows
 SCENE|015|Wide Windows 2
 SCENE|016|Wide Window Flowered
 SCENE|017|Dark Gray w-Window
-SCENE|018|Dark Gray Corner Window
-SCENE|019|Brick Window-484
+SCENE|018|Gray Corner Window
+SCENE|019|TR Gray Corner Window
+SCENE|020|Brick Window-484
