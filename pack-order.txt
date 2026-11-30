@@ -12,6 +12,7 @@ Indoors
 Indoors 2
 Outdoors
 Objects
+Neon
 Textures
 Seasonal
 Seasonal 2
@@ -26,5 +27,4 @@ New Textures 1
 New Textures 2
 New Textures 3
 Quick-Scenes-11-29
-Neon
 3D Box-scenes
