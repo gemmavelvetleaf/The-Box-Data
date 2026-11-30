@@ -76,6 +76,10 @@ def register_new_packs(repo: Path) -> list[str]:
     """
     repo = repo.resolve()
     ordered = packs_in_order(repo)
+    if len(ordered) > MAX_PACKS:
+        raise ValueError(f"pack-order.txt exceeds the {MAX_PACKS}-pack limit")
+    if len({name.casefold() for name in ordered}) != len(ordered):
+        raise ValueError("pack-order.txt contains duplicate pack names")
     known = {name.casefold() for name in ordered}
     new: list[tuple[str, Path]] = []
     for path in (repo / "packs").glob("*.txt"):
@@ -211,6 +215,10 @@ def sync(repo: Path, *, before: str | None = None,
         raise ValueError("Choose either --before (push) or --packs (manual)")
     repo = repo.resolve()
     ordered = packs_in_order(repo)
+    if len(ordered) > MAX_PACKS:
+        raise ValueError(f"pack-order.txt exceeds the {MAX_PACKS}-pack limit")
+    if len({name.casefold() for name in ordered}) != len(ordered):
+        raise ValueError("pack-order.txt contains duplicate pack names")
     if manual_packs is not None:
         wanted = {name.strip() for name in manual_packs.split(",") if name.strip()}
         if not wanted:
@@ -223,31 +231,42 @@ def sync(repo: Path, *, before: str | None = None,
         raise ValueError(f"Changed pack(s) not listed in pack-order.txt: {sorted(unknown)}")
 
     published = published_packs(repo / "factory" / "index.txt")
-    if len(published) > len(ordered):
-        raise ValueError("Source pack-order.txt omits published factory packs; nothing was changed")
-    for i, (pack_id, _count, name) in enumerate(published):
-        if pack_id != f"{i:03}" or name != ordered[i]:
-            raise ValueError(
-                f"Pack {pack_id} was renamed/reordered from {name!r}; "
-                "automatic renumbering is blocked to protect scene URLs"
-            )
-    # New packs added at the end of pack-order.txt are safe to publish.
-    wanted.update(ordered[len(published):])
+    # pack-order.txt controls DISPLAY order only. Factory IDs identify stable
+    # scene URLs, so recover them by pack name instead of by list position.
+    published_by_name = {name: (pack_id, count) for pack_id, count, name in published}
+    published_ids = {pack_id for pack_id, _count, _name in published}
+    if len(published_by_name) != len(published) or len(published_ids) != len(published):
+        raise ValueError("Existing factory index has duplicate pack names or IDs")
+    missing = set(published_by_name) - set(ordered)
+    if missing:
+        raise ValueError(
+            f"pack-order.txt omits published pack(s): {sorted(missing)}; "
+            "restore the entries before updating"
+        )
+    next_id = max((int(value) for value in published_ids), default=-1) + 1
+    pack_ids = {name: pack_id for name, (pack_id, _count) in published_by_name.items()}
+    for name in ordered:
+        if name not in pack_ids:
+            if next_id > 999:
+                raise ValueError("Factory pack ID range exhausted")
+            pack_ids[name] = f"{next_id:03}"
+            next_id += 1
+            wanted.add(name)
     source = {}
-    for i, name in enumerate(ordered):
+    for name in ordered:
         scenes = read_scenes(repo / "packs" / f"{name}.txt")
         if len(scenes) > 54:
             raise ValueError(f"{name}: exceeds 54 scenes per pack")
         source[name] = scenes
-        if i < len(published) and name not in wanted and len(scenes) != published[i][1]:
+        if name in published_by_name and name not in wanted and len(scenes) != published_by_name[name][1]:
             raise ValueError(
                 f"{name}: source count differs from published index but this pack "
                 "wasn't selected; refresh that pack as well"
             )
 
     pack_rows = [
-        f"PACK|{i:03}|{len(source[name])}|{name}"
-        for i, name in enumerate(ordered)
+        f"PACK|{pack_ids[name]}|{len(source[name])}|{name}"
+        for name in ordered
     ]
     new_root = "\n".join(["BOXFACTORY=1", *pack_rows]) + "\n"
     if len(new_root.encode("utf-8")) > MAX_HTTP_BYTES:
@@ -257,10 +276,10 @@ def sync(repo: Path, *, before: str | None = None,
     # Build a complete in-memory plan and validate before touching any file.
     plan: dict[Path, bytes] = {}
     scene_writes = 0
-    for i, name in enumerate(ordered):
+    for name in ordered:
         if name not in wanted:
             continue
-        pack_id = f"{i:03}"
+        pack_id = pack_ids[name]
         current = source[name]
         previous = [] if manual_packs is not None else old_pack_scenes(repo, before or "", name)
         index_file = repo / "factory" / "indexes" / f"{pack_id}.txt"
