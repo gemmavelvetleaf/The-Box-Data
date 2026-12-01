@@ -1,4 +1,4 @@
-[pixel2013-texture-1893783]
+[Gray-texture-189]
 F=4a9a1dcf-d811-6ece-bf1c-daab61b89f90|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=4a9a1dcf-d811-6ece-bf1c-daab61b89f90|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W1=4a9a1dcf-d811-6ece-bf1c-daab61b89f90|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
