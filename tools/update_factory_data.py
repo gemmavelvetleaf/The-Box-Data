@@ -275,10 +275,12 @@ def sync(repo: Path, *, before: str | None = None,
             raise ValueError(f"{name}: exceeds 54 scenes per pack")
         source[name] = scenes
         if name in published_by_name and name not in wanted and len(scenes) != published_by_name[name][1]:
-            raise ValueError(
-                f"{name}: source count differs from published index but this pack "
-                "wasn't selected; refresh that pack as well"
-            )
+            # Earlier failed runs can leave a valid source edit outside this
+            # push's diff. Catch up its index instead of blocking every pack.
+            wanted.add(name)
+            print(f"PACK COUNT CHANGE DETECTED: {name} "
+                  f"({published_by_name[name][1]} -> {len(scenes)} scenes); "
+                  "including it in this update")
 
     pack_rows = [
         f"PACK|{pack_ids[name]}|{len(source[name])}|{name}"

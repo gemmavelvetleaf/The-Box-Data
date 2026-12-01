@@ -172,6 +172,21 @@ class AutoSyncTests(unittest.TestCase):
         self.assertIn("PACK|002|1|New Pack", (self.root / "factory" / "index.txt").read_text())
         self.assertEqual(archived_scene.read_bytes(), saved_body)
 
+    def test_unscheduled_pack_count_change_is_included_automatically(self):
+        # A previously failed run may leave the source and published counts
+        # different even when the current commit did not touch that pack.
+        removed_slot = self.root / "factory" / "scenes" / "000" / "001.txt"
+        archived_body = removed_slot.read_bytes()
+        (self.root / "packs" / "Patterns 3.txt").write_text(body("Abstract-828"))
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-q", "-m", "previously unsynchronized count change")
+        before = git(self.root, "rev-parse", "HEAD")
+        result = sync(self.root, before=before)
+        self.assertEqual(result["packs"], 1)
+        self.assertIn("PACK|000|1|Patterns 3", (self.root / "factory" / "index.txt").read_text())
+        self.assertNotIn("SCENE|001", (self.root / "factory" / "indexes" / "000.txt").read_text())
+        self.assertEqual(removed_slot.read_bytes(), archived_body)  # never delete
+
     def test_source_gif_with_spaces_becomes_encoded_factory_scene(self):
         before = git(self.root, "rev-parse", "HEAD")
         source = self.root / "packs" / "Animations.txt"
