@@ -68,7 +68,7 @@ def natural_pack_key(name: str) -> tuple[tuple[int, object], ...]:
 
 
 def register_new_packs(repo: Path) -> list[str]:
-    """Append complete new source packs without touching existing pack IDs.
+    """Reconcile the display list with source pack files, without changing IDs.
 
     A .txt file placed in packs/ is publishable. Empty reserved placeholders
     are ignored. Malformed populated files block registration, protecting the
@@ -80,6 +80,8 @@ def register_new_packs(repo: Path) -> list[str]:
         raise ValueError(f"pack-order.txt exceeds the {MAX_PACKS}-pack limit")
     if len({name.casefold() for name in ordered}) != len(ordered):
         raise ValueError("pack-order.txt contains duplicate pack names")
+    removed = [name for name in ordered if not (repo / "packs" / f"{name}.txt").is_file()]
+    retained = [name for name in ordered if name not in removed]
     known = {name.casefold() for name in ordered}
     new: list[tuple[str, Path]] = []
     for path in (repo / "packs").glob("*.txt"):
@@ -97,7 +99,7 @@ def register_new_packs(repo: Path) -> list[str]:
         new.append((name, path))
 
     new.sort(key=lambda item: natural_pack_key(item[0]))
-    if len(ordered) + len(new) > MAX_PACKS:
+    if len(retained) + len(new) > MAX_PACKS:
         raise ValueError(
             f"Adding {len(new)} new pack(s) would exceed the {MAX_PACKS}-pack limit; "
             "pack-order.txt was not changed"
@@ -116,12 +118,18 @@ def register_new_packs(repo: Path) -> list[str]:
             raise ValueError(f"{path}: must contain 1–54 scenes")
         registered.append(name)
 
-    if not registered:
+    if not registered and not removed:
         print("No new complete source packs to register.")
         return []
 
     order_file = repo / "pack-order.txt"
     original = order_file.read_text(encoding="utf-8")
+    if removed:
+        # Preserve comments and user-defined ordering of the remaining packs.
+        original = "".join(
+            line for line in original.splitlines(keepends=True)
+            if line.strip() not in removed
+        )
     spacer = "" if not original or original.endswith(("\n", "\r")) else "\n"
     order_file.write_text(
         original + spacer + "".join(name + "\n" for name in registered),
@@ -129,8 +137,10 @@ def register_new_packs(repo: Path) -> list[str]:
     )
     for name in registered:
         print(f"NEW FACTORY PACK REGISTERED: {name}")
-    print(f"Appended {len(registered)} pack(s) to pack-order.txt; "
-          "existing pack numbers unchanged.")
+    for name in removed:
+        print(f"PACK REMOVED FROM DISPLAY ORDER: {name} (published scene files retained)")
+    print(f"Updated pack-order.txt: {len(registered)} added, {len(removed)} removed; "
+          "existing pack IDs unchanged.")
     return registered
 
 
@@ -226,24 +236,30 @@ def sync(repo: Path, *, before: str | None = None,
     else:
         wanted = changed_packs(repo, before or "")
 
+    published = published_packs(repo / "factory" / "index.txt")
+    published_names = {name for _pack_id, _count, name in published}
+    # A deleted source file is a valid change: remove it from the active
+    # catalogue, but retain its published scene files for recovery.
+    removed = published_names - set(ordered)
+    if manual_packs is None:
+        wanted.difference_update(removed)
     unknown = wanted - set(ordered)
     if unknown:
         raise ValueError(f"Changed pack(s) not listed in pack-order.txt: {sorted(unknown)}")
 
-    published = published_packs(repo / "factory" / "index.txt")
     # pack-order.txt controls DISPLAY order only. Factory IDs identify stable
     # scene URLs, so recover them by pack name instead of by list position.
     published_by_name = {name: (pack_id, count) for pack_id, count, name in published}
     published_ids = {pack_id for pack_id, _count, _name in published}
     if len(published_by_name) != len(published) or len(published_ids) != len(published):
         raise ValueError("Existing factory index has duplicate pack names or IDs")
-    missing = set(published_by_name) - set(ordered)
-    if missing:
-        raise ValueError(
-            f"pack-order.txt omits published pack(s): {sorted(missing)}; "
-            "restore the entries before updating"
-        )
-    next_id = max((int(value) for value in published_ids), default=-1) + 1
+    # Retained factory/indexes/NNN.txt files reserve retired IDs; a new pack
+    # must never inherit URLs previously assigned to a removed pack.
+    reserved_ids = set(published_ids)
+    reserved_ids.update(
+        path.stem for path in (repo / "factory" / "indexes").glob("[0-9][0-9][0-9].txt")
+    )
+    next_id = max((int(value) for value in reserved_ids), default=-1) + 1
     pack_ids = {name: pack_id for name, (pack_id, _count) in published_by_name.items()}
     for name in ordered:
         if name not in pack_ids:
