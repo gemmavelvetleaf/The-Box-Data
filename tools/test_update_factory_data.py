@@ -148,6 +148,30 @@ class AutoSyncTests(unittest.TestCase):
         self.assertIn("SCENE|000|Abstract-828", index_path.read_text())
         self.assertIn("[New Scene]", (self.root / "factory" / "scenes" / "000" / "001.txt").read_text())
 
+    def test_deleted_source_pack_disappears_without_deleting_scene_files(self):
+        before = git(self.root, "rev-parse", "HEAD")
+        archived_scene = self.root / "factory" / "scenes" / "000" / "000.txt"
+        saved_body = archived_scene.read_bytes()
+        (self.root / "packs" / "Patterns 3.txt").unlink()
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-q", "-m", "remove old pack")
+        self.assertEqual(register_new_packs(self.root), [])
+        self.assertEqual((self.root / "pack-order.txt").read_text(), "Animations\n")
+        result = sync(self.root, before=before)
+        self.assertEqual(result["scenes"], 0)
+        self.assertEqual(
+            (self.root / "factory" / "index.txt").read_text(),
+            "BOXFACTORY=1\nPACK|001|1|Animations\n",
+        )
+        self.assertEqual(archived_scene.read_bytes(), saved_body)
+
+        # Adding a different pack later must not reuse the retired 000 ID.
+        (self.root / "packs" / "New Pack.txt").write_text(body("Fresh Scene"))
+        self.assertEqual(register_new_packs(self.root), ["New Pack"])
+        sync(self.root, manual_packs="New Pack")
+        self.assertIn("PACK|002|1|New Pack", (self.root / "factory" / "index.txt").read_text())
+        self.assertEqual(archived_scene.read_bytes(), saved_body)
+
     def test_source_gif_with_spaces_becomes_encoded_factory_scene(self):
         before = git(self.root, "rev-parse", "HEAD")
         source = self.root / "packs" / "Animations.txt"
