@@ -1,4 +1,4 @@
 BOXPACK=1|026|Quick-Scenes-11-29
 SCENE|000|Handy Dandy-77
-SCENE|001|Cannibus-90f
+SCENE|001|Cannibis-90f
 SCENE|002|Weenie
