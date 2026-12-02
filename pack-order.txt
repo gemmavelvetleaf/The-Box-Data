@@ -11,6 +11,7 @@ Clouds-Skies
 Indoors
 Indoors 2
 Outdoors
+Outdoors 2
 Objects
 Neon
 Textures
@@ -22,10 +23,8 @@ Flowers-Foliage
 Flowers-Foliage 2
 Foods
 Frames
-
 New Textures 1
 New Textures 2
 New Textures 3
 3D Box-scenes
-Outdoors 2
 USER-SCENES
