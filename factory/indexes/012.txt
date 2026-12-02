@@ -51,3 +51,5 @@ SCENE|048|Larry
 SCENE|049|Sheep
 SCENE|050|Sheep 2
 SCENE|051|Trevi-Fountain
+SCENE|052|Buikslotermeer
+SCENE|053|Rocky Beach
