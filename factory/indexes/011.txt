@@ -41,3 +41,8 @@ SCENE|038|Eye Chart
 SCENE|039|Dark Cracked Wall-874
 SCENE|040|Dark Brown-197
 SCENE|041|Starry lit-177
+SCENE|042|Gray-texture-189
+SCENE|043|Interior-254
+SCENE|044|Gray Gradient-186
+SCENE|045|Ornamental-415
+SCENE|046|Plum-211
