@@ -39,3 +39,5 @@ SCENE|036|Dark Gray-brick-290
 SCENE|037|Dark Wood Lit-201
 SCENE|038|Eye Chart
 SCENE|039|Dark Cracked Wall-874
+SCENE|040|Dark Brown-197
+SCENE|041|Starry lit-177

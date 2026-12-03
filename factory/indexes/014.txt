@@ -11,3 +11,4 @@ SCENE|008|Paper wrinkled
 SCENE|009|Pebbles-503
 SCENE|010|Wrinked Paper-253
 SCENE|011|White canvas-546
+SCENE|012|White Stucco-157
