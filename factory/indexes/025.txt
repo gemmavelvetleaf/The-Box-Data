@@ -15,20 +15,7 @@ SCENE|012|Floral-723
 SCENE|013|Texture-265
 SCENE|014|White Stucco-157
 SCENE|015|Dark Brown-197
-SCENE|016|Nodes-335
-SCENE|017|Network-342
-SCENE|018|Dramatic clouds-490
-SCENE|019|Hexagon-702
-SCENE|020|Starry lit-177
-SCENE|021|Christmas Tree-76
-SCENE|022|Hanging Stars-845
-SCENE|023|Santa-pattern-108
-SCENE|024|TR Shingle-Frame
-SCENE|025|Yel Org Abstract
-SCENE|026|Yellow Leaves-81
-SCENE|027|Dark Cracked Wall-874
-SCENE|028|Zoom-248
-SCENE|029|Bryanston Park
-SCENE|030|Handy Dandy-77
-SCENE|031|Cannibis-90f
-SCENE|032|Weenie
+SCENE|016|Network-342
+SCENE|017|Starry lit-177
+SCENE|018|TR Shingle-Frame
+SCENE|019|Yellow Leaves-81

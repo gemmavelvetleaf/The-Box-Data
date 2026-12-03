@@ -29,3 +29,5 @@ SCENE|026|Christmas-470
 SCENE|027|Christmas-680
 SCENE|028|Red Hears-199
 SCENE|029|Reindeer Ornaments
+SCENE|030|Christmas Tree-76
+SCENE|031|Santa-pattern-108

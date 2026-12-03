@@ -38,3 +38,4 @@ SCENE|035|Dark Blue Textured-892
 SCENE|036|Dark Gray-brick-290
 SCENE|037|Dark Wood Lit-201
 SCENE|038|Eye Chart
+SCENE|039|Dark Cracked Wall-874
