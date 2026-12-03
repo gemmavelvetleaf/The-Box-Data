@@ -1,27 +1,28 @@
 Defaults
 Abstract
-Patterns
-Patterns 2
-Patterns 3
-Patterns 4
-Psychedelic
+Abstract 2
+Abstract 3
 Brick-Stone
-Windows
 Clouds-Skies
-Indoors
-Indoors 2
-Outdoors
-Outdoors 2
-Objects
-Neon
-Textures
-Seasonal
-Seasonal 2
-Animations
 Water-Rain
 Flowers-Foliage
 Flowers-Foliage 2
 Foods
 Frames
-Abstract 2
-Abstract 3
+Windows
+Indoors
+Indoors 2
+Outdoors
+Outdoors 2
+Neon
+Objects
+Patterns
+Patterns 2
+Patterns 3
+Patterns 4
+Psychedelic
+Seasonal
+Seasonal 2
+Textures
+Animations
+
