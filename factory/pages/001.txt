@@ -1,4 +1,4 @@
-BOXPAGE=1|001|18|12
+BOXPAGE=1|001|18|11
 PACK|016|24|Seasonal 2
 PACK|017|3|Animations
 PACK|018|16|Water-Rain
@@ -10,4 +10,3 @@ PACK|023|54|New Textures 1
 PACK|024|53|New Textures 2
 PACK|025|34|New Textures 3
 PACK|028|52|3D Box-scenes
-PACK|031|1|USER-SCENES
