@@ -1,6 +1,6 @@
 # AUTO-GENERATED - DO NOT EDIT
 Defaults|h802dab2cfca0|1
-Abstract|h64d749714b1e|9
+Abstract|h601ba8aaf035|9
 Patterns|h525826e22d8a|9
 Patterns 2|hb99fdf207031|9
 Patterns 3|h79d24df61a1a|9
@@ -24,5 +24,5 @@ Flowers-Foliage|h27c592c2dd47|9
 Flowers-Foliage 2|hfa8ec2598840|4
 Foods|hf239ffef2b4c|5
 Frames|hc27b36731ea1|5
-Abstract 2|hb346d0c2a30b|9
-Abstract 3|h7d394fceab34|1
+Abstract 2|h3ca90ea0f2f9|9
+Abstract 3|h592a172c1ca8|1
