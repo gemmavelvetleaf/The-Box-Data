@@ -12,3 +12,7 @@ SCENE|009|Pebbles-503
 SCENE|010|Wrinked Paper-253
 SCENE|011|White canvas-546
 SCENE|012|White Stucco-157
+SCENE|013|Dark-marble-236
+SCENE|014|Marble-681
+SCENE|015|Lined paper-250
+SCENE|016|Marble-100

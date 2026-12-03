@@ -23,6 +23,5 @@ Flowers-Foliage
 Flowers-Foliage 2
 Foods
 Frames
-New Textures 1
-New Textures 2
 Abstract 2
+Abstract 3

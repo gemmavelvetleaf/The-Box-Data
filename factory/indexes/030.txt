@@ -10,3 +10,9 @@ SCENE|007|Grassy Hill-217
 SCENE|008|Snowy Forest-68
 SCENE|009|Bryanston Park
 SCENE|010|Starry-bg-257
+SCENE|011|Snow-386
+SCENE|012|Shady Cove-280
+SCENE|013|Boardwalk-636
+SCENE|014|Dark Lakeside-435
+SCENE|015|Universe-765
+SCENE|016|Wooden-table-101
