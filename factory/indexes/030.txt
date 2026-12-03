@@ -9,3 +9,4 @@ SCENE|006|Forest Cove-1051
 SCENE|007|Grassy Hill-217
 SCENE|008|Snowy Forest-68
 SCENE|009|Bryanston Park
+SCENE|010|Starry-bg-257
