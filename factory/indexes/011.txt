@@ -33,3 +33,8 @@ SCENE|030|Tan-Brown-5323
 SCENE|031|Atrium-508
 SCENE|032|Pattern-80
 SCENE|033|Vintage Tan Paper
+SCENE|034|Blue textured
+SCENE|035|Dark Blue Textured-892
+SCENE|036|Dark Gray-brick-290
+SCENE|037|Dark Wood Lit-201
+SCENE|038|Eye Chart
