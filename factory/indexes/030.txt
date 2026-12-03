@@ -7,3 +7,4 @@ SCENE|004|Japan Lights2
 SCENE|005|blue_grotto
 SCENE|006|Forest Cove-1051
 SCENE|007|Grassy Hill-217
+SCENE|008|Snowy Forest-68
