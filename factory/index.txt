@@ -1,28 +1,28 @@
 BOXFACTORY=1
 PACK|000|4|Defaults
 PACK|001|54|Abstract
-PACK|002|54|Patterns
-PACK|003|53|Patterns 2
-PACK|004|54|Patterns 3
-PACK|005|48|Patterns 4
-PACK|006|22|Psychedelic
+PACK|033|54|Abstract 2
+PACK|034|3|Abstract 3
 PACK|007|31|Brick-Stone
-PACK|008|21|Windows
 PACK|009|42|Clouds-Skies
-PACK|010|54|Indoors
-PACK|011|47|Indoors 2
-PACK|012|54|Outdoors
-PACK|030|17|Outdoors 2
-PACK|013|24|Objects
-PACK|027|11|Neon
-PACK|014|17|Textures
-PACK|015|53|Seasonal
-PACK|016|45|Seasonal 2
-PACK|017|3|Animations
 PACK|018|19|Water-Rain
 PACK|019|54|Flowers-Foliage
 PACK|020|25|Flowers-Foliage 2
 PACK|021|30|Foods
 PACK|022|29|Frames
-PACK|033|54|Abstract 2
-PACK|034|4|Abstract 3
+PACK|008|21|Windows
+PACK|010|54|Indoors
+PACK|011|47|Indoors 2
+PACK|012|54|Outdoors
+PACK|030|17|Outdoors 2
+PACK|027|11|Neon
+PACK|013|24|Objects
+PACK|002|54|Patterns
+PACK|003|53|Patterns 2
+PACK|004|54|Patterns 3
+PACK|005|48|Patterns 4
+PACK|006|22|Psychedelic
+PACK|015|53|Seasonal
+PACK|016|45|Seasonal 2
+PACK|014|17|Textures
+PACK|017|3|Animations
