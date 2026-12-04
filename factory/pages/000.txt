@@ -1,4 +1,5 @@
 BOXPAGE=1|000|0|18
+PACK|017|3|Animations
 PACK|000|4|Defaults
 PACK|001|54|Abstract
 PACK|033|54|Abstract 2
@@ -16,4 +17,3 @@ PACK|011|47|Indoors 2
 PACK|012|54|Outdoors
 PACK|030|17|Outdoors 2
 PACK|027|11|Neon
-PACK|013|24|Objects

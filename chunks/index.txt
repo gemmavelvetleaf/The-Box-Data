@@ -1,4 +1,5 @@
 # AUTO-GENERATED - DO NOT EDIT
+Animations|h950888ef072c|2
 Defaults|h802dab2cfca0|1
 Abstract|h601ba8aaf035|9
 Abstract 2|h3ca90ea0f2f9|9
@@ -25,7 +26,6 @@ Psychedelic|h7f9f85699ea7|4
 Seasonal|hb9ede46c0f77|9
 Seasonal 2|hc810cb55a9cb|7
 Textures|h3afd576d26fe|3
-Animations|h950888ef072c|2
 New 1|h05f4597b287b|9
 New 2|he563427e5935|9
 New 3|h854729506f85|8
