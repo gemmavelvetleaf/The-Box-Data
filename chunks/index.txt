@@ -12,9 +12,9 @@ Foods|hf305c04f6539|5
 Frames|hc27b36731ea1|5
 Windows|h426ea85d58d1|4
 Indoors|h2105cd8854b2|10
-Indoors 2|h05822be8d47b|8
+Indoors 2|hb5f7821c60b5|8
 Outdoors|h17289c1ee55c|9
-Outdoors 2|h7e825c3cc024|3
+Outdoors 2|hd410ddf2f5e5|3
 Neon|h46aaeeb2e79d|2
 Objects|h2536489f3fd4|4
 Patterns|h525826e22d8a|9
@@ -24,5 +24,5 @@ Patterns 4|h1b9cd8df202e|8
 Psychedelic|h7f9f85699ea7|4
 Seasonal|hb9ede46c0f77|9
 Seasonal 2|hc810cb55a9cb|7
-Textures|h84f73e9d3095|3
+Textures|h3afd576d26fe|3
 Animations|h3d95f6900d33|2
