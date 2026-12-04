@@ -1,4 +1,5 @@
 BOXFACTORY=1
+PACK|017|3|Animations
 PACK|000|4|Defaults
 PACK|001|54|Abstract
 PACK|033|54|Abstract 2
@@ -25,7 +26,6 @@ PACK|006|22|Psychedelic
 PACK|015|53|Seasonal
 PACK|016|45|Seasonal 2
 PACK|014|17|Textures
-PACK|017|3|Animations
 PACK|035|53|New 1
 PACK|036|53|New 2
 PACK|037|52|New 3
