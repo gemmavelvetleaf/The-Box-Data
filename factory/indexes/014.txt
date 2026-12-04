@@ -16,3 +16,5 @@ SCENE|013|Dark-marble-236
 SCENE|014|Marble-681
 SCENE|015|Lined paper-250
 SCENE|016|Marble-100
+SCENE|017|Picnic Tablecloth-938
+SCENE|018|Roses-on-wood-189

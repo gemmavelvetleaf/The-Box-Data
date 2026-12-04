@@ -44,3 +44,8 @@ SCENE|041|Christmas-763
 SCENE|042|TR Eggs-57
 SCENE|043|Christmas-Town-462
 SCENE|044|TR Heart-613
+SCENE|045|Snowflakes-187
+SCENE|046|Snowflakes-307
+SCENE|047|Snowflakes-383
+SCENE|048|Snowy Hills
+SCENE|049|Thanksgiving-459

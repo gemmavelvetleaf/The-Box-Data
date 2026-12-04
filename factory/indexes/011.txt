@@ -46,3 +46,10 @@ SCENE|043|Interior-254
 SCENE|044|Gray Gradient-186
 SCENE|045|Ornamental-415
 SCENE|046|Plum-211
+SCENE|047|Purple-texture-209
+SCENE|048|BG-188
+SCENE|049|TR Room with Window
+SCENE|050|TR Room w-Mirror-210
+SCENE|051|Wall Facade-680
+SCENE|052|Wood-123
+SCENE|053|White Parquet-583

@@ -47,3 +47,4 @@ SCENE|044|Damask-937
 SCENE|045|Abstract-599
 SCENE|046|Vinyl Records-803
 SCENE|047|Water Drops-107
+SCENE|048|Strawberries-869

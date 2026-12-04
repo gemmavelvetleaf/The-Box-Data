@@ -27,4 +27,3 @@ Seasonal 2
 Textures
 New 1
 New 2
-New 3
