@@ -26,3 +26,6 @@ Seasonal 2
 Textures
 Animations
 
+New 1
+New 2
+New 3

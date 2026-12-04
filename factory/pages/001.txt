@@ -1,4 +1,4 @@
-BOXPAGE=1|001|18|9
+BOXPAGE=1|001|18|12
 PACK|002|54|Patterns
 PACK|003|53|Patterns 2
 PACK|004|54|Patterns 3
@@ -8,3 +8,6 @@ PACK|015|53|Seasonal
 PACK|016|45|Seasonal 2
 PACK|014|17|Textures
 PACK|017|3|Animations
+PACK|035|53|New 1
+PACK|036|53|New 2
+PACK|037|52|New 3
