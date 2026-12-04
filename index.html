@@ -155,14 +155,29 @@
       const onPages = location.hostname === 'gemmavelvetleaf.github.io' && location.pathname.startsWith('/The-Box-Data');
       const base = onPages ? `${location.origin}/The-Box-Data/` : 'https://raw.githubusercontent.com/gemmavelvetleaf/The-Box-Data/main/';
       const address = path => base + path.split('/').map(encodeURIComponent).join('/');
-      const imageAddress = scene => address(`Img/${scene}.jpg`);
+      // Try animated previews first, then the original JPG and PNG previews.
+      // A missing extension automatically falls through to the next format.
+      const previewFormats = ['gif', 'jpg', 'png'];
+      function setPreviewImage(img, scene, onMissing) {
+        let formatIndex = 0;
+        img.onerror = () => {
+          formatIndex++;
+          if (formatIndex < previewFormats.length) {
+            img.src = address(`Img/${scene}.${previewFormats[formatIndex]}`);
+          } else {
+            img.onerror = null;
+            if (onMissing) onMissing();
+          }
+        };
+        img.src = address(`Img/${scene}.${previewFormats[0]}`);
+      }
       const $ = id => document.getElementById(id);
       const ui = { status:$('status'), grid:$('gallery-grid'), list:$('pack-list'), select:$('pack-select'), title:$('gallery-title'), summary:$('gallery-summary'), search:$('search'), more:$('more-wrap'), moreButton:$('more-button'), refresh:$('refresh'), modal:$('lightbox'), modalTitle:$('lightbox-title'), modalPack:$('lightbox-pack'), modalImage:$('lightbox-image') };
       const all = '__all__';
       const pageSize = 60;
       let packs = [], selected = 'Patterns', visible = [], displayed = 0, lightboxIndex = -1, lastFocus = null, refreshSerial = 0;
 
-      $('hero-image').src = imageAddress('Inspired Escher');
+      setPreviewImage($('hero-image'), 'Inspired Escher');
       function status(message, error=false) {
         ui.status.textContent = message;
         ui.status.className = `status${error ? ' error' : ''}`;
@@ -230,8 +245,8 @@
         btn.type='button'; btn.title=`Enlarge ${item.name}`;
         const thumb = create('span','thumb');
         const img = document.createElement('img');
-        img.src=imageAddress(item.name); img.alt=`Preview of ${item.name}`; img.loading='lazy'; img.decoding='async';
-        img.addEventListener('error',()=>thumb.classList.add('failed'));
+        img.alt=`Preview of ${item.name}`; img.loading='lazy'; img.decoding='async';
+        setPreviewImage(img, item.name, ()=>thumb.classList.add('failed'));
         thumb.append(img,create('span','missing','Preview not available'));
         const meta = create('span','scene-meta');
         meta.append(create('span','scene-name',item.name),create('span','scene-pack',item.pack));
@@ -270,7 +285,8 @@
       function updateLightbox() {
         const item=visible[lightboxIndex]; if (!item) return;
         ui.modalTitle.textContent=item.name; ui.modalPack.textContent=`${item.pack} · ${lightboxIndex + 1} of ${visible.length}`;
-        ui.modalImage.src=imageAddress(item.name); ui.modalImage.alt=`Enlarged preview: ${item.name}`;
+        ui.modalImage.alt=`Enlarged preview: ${item.name}`;
+        setPreviewImage(ui.modalImage, item.name);
         $('lightbox-prev').disabled=lightboxIndex===0;
         $('lightbox-next').disabled=lightboxIndex===visible.length-1;
       }
