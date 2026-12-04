@@ -5,10 +5,10 @@ PACK|033|54|Abstract 2
 PACK|034|3|Abstract 3
 PACK|007|31|Brick-Stone
 PACK|009|42|Clouds-Skies
-PACK|018|19|Water-Rain
+PACK|018|18|Water-Rain
 PACK|019|54|Flowers-Foliage
 PACK|020|25|Flowers-Foliage 2
-PACK|021|30|Foods
+PACK|021|31|Foods
 PACK|022|29|Frames
 PACK|008|21|Windows
 PACK|010|54|Indoors
