@@ -1,0 +1,13 @@
+﻿THE BOX - DUPLICATE SCENE NAMES
+Folder: E:\SecondLife Stuff\The Box\Github\The-Box-Data\packs
+Scanned: 2026-12-05 05:49:31
+Text files scanned: 32
+Scene headers found: 1077
+Unique scene names: 1077
+Names appearing more than once: 0
+Files that could not be read: 0
+
+Matches ignore case and repeated spaces. Differences in punctuation remain different names.
+These are NAME matches only; scene bodies and textures are NOT compared.
+
+No duplicate [Scene Name] headers found.
