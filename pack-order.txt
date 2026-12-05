@@ -13,6 +13,7 @@ Frames
 Windows
 Indoors
 Indoors 2
+Indoors 3
 Outdoors
 Outdoors 2
 Neon
@@ -21,9 +22,14 @@ Patterns
 Patterns 2
 Patterns 3
 Patterns 4
+Patterns 5
 Psychedelic
 Seasonal
 Seasonal 2
+Seasonal 3
 Textures
+Space & Sci-fi
 New 1
-New 2
+
+
+

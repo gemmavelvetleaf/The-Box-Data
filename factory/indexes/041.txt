@@ -1,0 +1,7 @@
+BOXPACK=1|041|Seasonal 3
+SCENE|000|Christmas Frame-445
+SCENE|001|Christmas Tree-293
+SCENE|002|Christmas-2997
+SCENE|003|Christmas-57
+SCENE|004|Christmas-banner-299
+SCENE|005|Christmas-Trees-294

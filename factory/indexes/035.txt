@@ -9,46 +9,27 @@ SCENE|006|Abstract-203
 SCENE|007|Abstract-686
 SCENE|008|Autumn-341
 SCENE|009|Azaleas-409
-SCENE|010|barbaraalane-chalkboard-
-SCENE|011|Beige-texture-293
-SCENE|012|BG-3084
-SCENE|013|Black bricks-35
-SCENE|014|Blackboard-307
-SCENE|015|Blue lightning-229
-SCENE|016|Blue S treaked-892
-SCENE|017|Blue Slider-101
-SCENE|018|Blue Wave-103
-SCENE|019|Blue-Christmas-387
-SCENE|020|Butterflies-277
-SCENE|021|Camo-203
-SCENE|022|Carnival-631
-SCENE|023|Cassiopeia-251
-SCENE|024|Chalkboard-4958118
-SCENE|025|Chevrons-937
-SCENE|026|Christmas Banner-293
-SCENE|027|Christmas Frame-445
-SCENE|028|Christmas Tree-293
-SCENE|029|Christmas-2997
-SCENE|030|Christmas-57
-SCENE|031|Christmas-banner-299
-SCENE|032|Christmas-Trees-294
-SCENE|033|Chrysanthemum-105
-SCENE|034|Circular-837
-SCENE|035|Cogwheels-284
-SCENE|036|Colored Lights-191
-SCENE|037|Comic Zap-938
-SCENE|038|Cones-328
-SCENE|039|Cubes-447
-SCENE|040|Damask-431
-SCENE|041|Dark Blue Texture-990
-SCENE|042|Dark Clouds-182
-SCENE|043|Dark Gray Texture-31
-SCENE|044|Dark Orange Sunset-209
-SCENE|045|Dark Wood Planks-114
-SCENE|046|Dark Woods-225
-SCENE|047|darkmoon_art-rose-318608
-SCENE|048|Deep Space-449
-SCENE|049|Diagonal Squares-272
-SCENE|050|Diminished Dots-266
-SCENE|051|Disk-217
-SCENE|052|Diversity-558
+SCENE|010|Beige-texture-293
+SCENE|011|BG-3084
+SCENE|012|Blackboard-307
+SCENE|013|Camo-203
+SCENE|014|Carnival-631
+SCENE|015|Chalkboard-4958118
+SCENE|016|Chrysanthemum-105
+SCENE|017|Colored Lights-191
+SCENE|018|Comic Zap-938
+SCENE|019|Cones-328
+SCENE|020|Cubes-447
+SCENE|021|Damask-431
+SCENE|022|Dark Blue Texture-990
+SCENE|023|Dark Clouds-182
+SCENE|024|Dark Gray Texture-31
+SCENE|025|Dark Orange Sunset-209
+SCENE|026|Dark Wood Planks-114
+SCENE|027|Dark Woods-225
+SCENE|028|darkmoon_art-rose-318608
+SCENE|029|Deep Space-449
+SCENE|030|Diagonal Squares-272
+SCENE|031|Diminished Dots-266
+SCENE|032|Disk-217
+SCENE|033|Diversity-558
