@@ -1,0 +1,11 @@
+BOXPACK=1|040|Patterns 5
+SCENE|000|Green Tile-279
+SCENE|001|Hexagons-314
+SCENE|002|Light Source-133
+SCENE|003|Light-bulb-187
+SCENE|004|Lineart Sunset-42
+SCENE|005|Network Cells
+SCENE|006|Network-339
+SCENE|007|Network-455
+SCENE|008|Nodes-103
+SCENE|009|Chevrons-937

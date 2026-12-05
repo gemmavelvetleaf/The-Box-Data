@@ -38,13 +38,17 @@ SCENE|035|Roses-469
 SCENE|036|Sand Critters-674
 SCENE|037|Tomatoes-740
 SCENE|038|Classic Roses-582
-SCENE|039|Steampunk-316
-SCENE|040|Color Dots-2195
-SCENE|041|Cash Pile-163
-SCENE|042|Op Art-304
-SCENE|043|Vector Snow-129
-SCENE|044|Damask-937
-SCENE|045|Abstract-599
-SCENE|046|Vinyl Records-803
-SCENE|047|Water Drops-107
-SCENE|048|Strawberries-869
+SCENE|039|Color Dots-2195
+SCENE|040|Cash Pile-163
+SCENE|041|Op Art-304
+SCENE|042|Vector Snow-129
+SCENE|043|Damask-937
+SCENE|044|Abstract-599
+SCENE|045|Vinyl Records-803
+SCENE|046|Water Drops-107
+SCENE|047|Strawberries-869
+SCENE|048|Doiles-145
+SCENE|049|Drawn Leaves
+SCENE|050|Filigree-716
+SCENE|051|Goo-206
+SCENE|052|Matrix-173

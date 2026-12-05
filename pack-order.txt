@@ -27,3 +27,6 @@ Seasonal 2
 Textures
 Space & Sci-fi
 New 1
+Indoors 3
+Patterns 5
+Seasonal 3

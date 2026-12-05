@@ -1,0 +1,6 @@
+BOXPACK=1|039|Indoors 3
+SCENE|000|Red Stucco
+SCENE|001|Flesh colored-751
+SCENE|002|Pastel Cloud-413
+SCENE|003|Parchament-324
+SCENE|004|Black bricks-35

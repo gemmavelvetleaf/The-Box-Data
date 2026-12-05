@@ -49,3 +49,7 @@ SCENE|046|Snowflakes-307
 SCENE|047|Snowflakes-383
 SCENE|048|Snowy Hills
 SCENE|049|Thanksgiving-459
+SCENE|050|Hearts Field-820
+SCENE|051|Hearts Swirl-424
+SCENE|052|Blue-Christmas-387
+SCENE|053|Christmas Banner-293
