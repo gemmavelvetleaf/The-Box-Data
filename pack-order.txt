@@ -24,6 +24,7 @@ Patterns 3
 Patterns 4
 Patterns 5
 Psychedelic
+Sci-fi & Fantasy
 Seasonal
 Seasonal 2
 Seasonal 3
@@ -32,4 +33,3 @@ New 1
 
 
 
-Sci-fi & Fantasy
