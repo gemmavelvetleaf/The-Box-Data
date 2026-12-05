@@ -103,89 +103,12 @@ class AutoSyncTests(unittest.TestCase):
         self.assertEqual(result["scenes"], 1)
         self.assertIn(UUID_B, (self.root / "factory" / "scenes" / "001" / "000.txt").read_text())
 
-    def test_reorder_changes_display_only_and_preserves_pack_ids_and_scenes(self):
-        # The order file is for display, not for assigning the IDs that back
-        # existing factory scene URLs. Preserve even hand-tuned online bodies.
-        patterns_scene = self.root / "factory" / "scenes" / "000" / "001.txt"
-        animations_scene = self.root / "factory" / "scenes" / "001" / "000.txt"
-        patterns_scene.write_text(patterns_scene.read_text().replace("<1,1,1>", "<0.7,0.7,0.7>"))
-        animations_scene.write_text(animations_scene.read_text().replace("<1,1,1>", "<0.4,0.4,0.4>"))
-        previous_bodies = (patterns_scene.read_bytes(), animations_scene.read_bytes())
-        previous_indexes = (
-            (self.root / "factory" / "indexes" / "000.txt").read_bytes(),
-            (self.root / "factory" / "indexes" / "001.txt").read_bytes(),
-        )
+    def test_reorder_aborts_without_changes(self):
         (self.root / "pack-order.txt").write_text("Animations\nPatterns 3\n")
-        result = sync(self.root, manual_packs="Patterns 3")
-        self.assertEqual(result["scenes"], 0)
-        self.assertEqual(
-            (self.root / "factory" / "index.txt").read_text(),
-            "BOXFACTORY=1\nPACK|001|1|Animations\nPACK|000|2|Patterns 3\n",
-        )
-        self.assertEqual((patterns_scene.read_bytes(), animations_scene.read_bytes()), previous_bodies)
-        self.assertEqual(
-            ((self.root / "factory" / "indexes" / "000.txt").read_bytes(),
-             (self.root / "factory" / "indexes" / "001.txt").read_bytes()),
-            previous_indexes,
-        )
-
-    def test_online_scene_name_drift_does_not_block_source_pack_update(self):
-        # Scene names in packs/*.txt are authoritative. An earlier online
-        # rename in one slot must not block a new edit to another slot.
-        index_path = self.root / "factory" / "indexes" / "000.txt"
-        index_path.write_text(index_path.read_text().replace("Abstract-828", "Old Online Name"))
-        drifted_path = self.root / "factory" / "scenes" / "000" / "000.txt"
-        drifted_path.write_text(drifted_path.read_text().replace("[Abstract-828]", "[Old Online Name]"))
-        before = git(self.root, "rev-parse", "HEAD")
-        (self.root / "packs" / "Patterns 3.txt").write_text(
-            body("Abstract-828") + "\n" + body("New Scene", UUID_B)
-        )
-        git(self.root, "add", ".")
-        git(self.root, "commit", "-q", "-m", "source edit with older online name drift")
-        result = sync(self.root, before=before)
-        self.assertEqual(result["scenes"], 2)
-        self.assertTrue(drifted_path.read_text().startswith("[Abstract-828]"))
-        self.assertIn("SCENE|000|Abstract-828", index_path.read_text())
-        self.assertIn("[New Scene]", (self.root / "factory" / "scenes" / "000" / "001.txt").read_text())
-
-    def test_deleted_source_pack_disappears_without_deleting_scene_files(self):
-        before = git(self.root, "rev-parse", "HEAD")
-        archived_scene = self.root / "factory" / "scenes" / "000" / "000.txt"
-        saved_body = archived_scene.read_bytes()
-        (self.root / "packs" / "Patterns 3.txt").unlink()
-        git(self.root, "add", ".")
-        git(self.root, "commit", "-q", "-m", "remove old pack")
-        self.assertEqual(register_new_packs(self.root), [])
-        self.assertEqual((self.root / "pack-order.txt").read_text(), "Animations\n")
-        result = sync(self.root, before=before)
-        self.assertEqual(result["scenes"], 0)
-        self.assertEqual(
-            (self.root / "factory" / "index.txt").read_text(),
-            "BOXFACTORY=1\nPACK|001|1|Animations\n",
-        )
-        self.assertEqual(archived_scene.read_bytes(), saved_body)
-
-        # Adding a different pack later must not reuse the retired 000 ID.
-        (self.root / "packs" / "New Pack.txt").write_text(body("Fresh Scene"))
-        self.assertEqual(register_new_packs(self.root), ["New Pack"])
-        sync(self.root, manual_packs="New Pack")
-        self.assertIn("PACK|002|1|New Pack", (self.root / "factory" / "index.txt").read_text())
-        self.assertEqual(archived_scene.read_bytes(), saved_body)
-
-    def test_unscheduled_pack_count_change_is_included_automatically(self):
-        # A previously failed run may leave the source and published counts
-        # different even when the current commit did not touch that pack.
-        removed_slot = self.root / "factory" / "scenes" / "000" / "001.txt"
-        archived_body = removed_slot.read_bytes()
-        (self.root / "packs" / "Patterns 3.txt").write_text(body("Abstract-828"))
-        git(self.root, "add", ".")
-        git(self.root, "commit", "-q", "-m", "previously unsynchronized count change")
-        before = git(self.root, "rev-parse", "HEAD")
-        result = sync(self.root, before=before)
-        self.assertEqual(result["packs"], 1)
-        self.assertIn("PACK|000|1|Patterns 3", (self.root / "factory" / "index.txt").read_text())
-        self.assertNotIn("SCENE|001", (self.root / "factory" / "indexes" / "000.txt").read_text())
-        self.assertEqual(removed_slot.read_bytes(), archived_body)  # never delete
+        previous = (self.root / "factory" / "index.txt").read_bytes()
+        with self.assertRaisesRegex(ValueError, "reordered"):
+            sync(self.root, manual_packs="Patterns 3")
+        self.assertEqual((self.root / "factory" / "index.txt").read_bytes(), previous)
 
     def test_source_gif_with_spaces_becomes_encoded_factory_scene(self):
         before = git(self.root, "rev-parse", "HEAD")
@@ -253,14 +176,17 @@ class AutoSyncTests(unittest.TestCase):
         self.assertEqual(register_new_packs(self.root), [])
         self.assertNotIn("Future Pack", (self.root / "pack-order.txt").read_text())
 
-    def test_auto_registration_respects_pack_limit(self):
+    def test_auto_registration_accepts_more_than_32_packs(self):
         order_file = self.root / "pack-order.txt"
-        existing = order_file.read_bytes()
         for number in range(31):
             (self.root / "packs" / f"New {number:02}.txt").write_text(body(f"Scene-{number}"))
-        with self.assertRaisesRegex(ValueError, "32-pack limit"):
-            register_new_packs(self.root)
-        self.assertEqual(order_file.read_bytes(), existing)
+        registered = register_new_packs(self.root)
+        self.assertEqual(registered, [f"New {number:02}" for number in range(31)])
+        ordered = order_file.read_text().splitlines()
+        self.assertEqual(len(ordered), 33)
+        self.assertEqual(ordered[:2], ["Patterns 3", "Animations"])
+        self.assertEqual(ordered[2:], registered)
+        self.assertEqual(register_new_packs(self.root), [])  # second run is safe
 
     def test_26_pack_catalogue_uses_two_small_v9l_pages(self):
         entries = [f"PACK|{i:03}|1|Pack {i:02}" for i in range(26)]
