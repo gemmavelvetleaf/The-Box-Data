@@ -21,7 +21,7 @@ import tempfile
 
 from build_factory_catalogue import MAX_HTTP_BYTES, packs_in_order, read_scenes
 from split_box_packs import (
-    MAX_PACKS, URL_PANEL, canonicalize_and_validate,
+    URL_PANEL, canonicalize_and_validate,
     is_unpopulated_placeholder, normalize_graphics_url,
 )
 
@@ -76,12 +76,9 @@ def register_new_packs(repo: Path) -> list[str]:
     """
     repo = repo.resolve()
     ordered = packs_in_order(repo)
-    if len(ordered) > MAX_PACKS:
-        raise ValueError(f"pack-order.txt exceeds the {MAX_PACKS}-pack limit")
     if len({name.casefold() for name in ordered}) != len(ordered):
         raise ValueError("pack-order.txt contains duplicate pack names")
     removed = [name for name in ordered if not (repo / "packs" / f"{name}.txt").is_file()]
-    retained = [name for name in ordered if name not in removed]
     known = {name.casefold() for name in ordered}
     new: list[tuple[str, Path]] = []
     for path in (repo / "packs").glob("*.txt"):
@@ -99,11 +96,8 @@ def register_new_packs(repo: Path) -> list[str]:
         new.append((name, path))
 
     new.sort(key=lambda item: natural_pack_key(item[0]))
-    if len(retained) + len(new) > MAX_PACKS:
-        raise ValueError(
-            f"Adding {len(new)} new pack(s) would exceed the {MAX_PACKS}-pack limit; "
-            "pack-order.txt was not changed"
-        )
+    if new:
+        print("UNLISTED SOURCE PACK FILES: " + ", ".join(path.name for _name, path in new))
 
     # Validate ALL new entries before touching pack-order.txt. This validates
     # all panel records, URLs, scene counts and duplicate scene names.
@@ -225,8 +219,6 @@ def sync(repo: Path, *, before: str | None = None,
         raise ValueError("Choose either --before (push) or --packs (manual)")
     repo = repo.resolve()
     ordered = packs_in_order(repo)
-    if len(ordered) > MAX_PACKS:
-        raise ValueError(f"pack-order.txt exceeds the {MAX_PACKS}-pack limit")
     if len({name.casefold() for name in ordered}) != len(ordered):
         raise ValueError("pack-order.txt contains duplicate pack names")
     if manual_packs is not None:
