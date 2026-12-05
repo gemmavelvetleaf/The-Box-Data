@@ -3,7 +3,6 @@ Defaults
 Abstract
 Abstract 2
 Abstract 3
-Brick-Stone
 Clouds-Skies
 Water-Rain
 Flowers-Foliage
@@ -14,6 +13,7 @@ Windows
 Indoors
 Indoors 2
 Indoors 3
+Brick-Stone
 Outdoors
 Outdoors 2
 Neon
