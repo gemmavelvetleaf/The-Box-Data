@@ -73,6 +73,8 @@ def old_pack_scenes(repo: Path, before: str, pack_name: str) -> list[tuple[str, 
     with tempfile.TemporaryDirectory(prefix="box-old-pack-") as folder:
         prior = Path(folder) / f"{pack_name}.txt"
         prior.write_bytes(old.stdout)
+        if is_unpopulated_placeholder(prior.read_text(encoding="utf-8-sig")):
+            return []
         return read_scenes(prior)
 
 
@@ -247,6 +249,18 @@ def sync(repo: Path, *, before: str | None = None,
     else:
         wanted = changed_packs(repo, before or "")
 
+    # Empty listed packs are placeholders, not errors or active factory packs.
+    # Keep their pack-order entries so they become active when scenes are added.
+    active_order = []
+    for name in ordered:
+        path = repo / "packs" / f"{name}.txt"
+        if path.is_file() and is_unpopulated_placeholder(path.read_text(encoding="utf-8-sig")):
+            print(f"EMPTY PACK SKIPPED: {name}")
+            continue
+        active_order.append(name)
+    ordered = active_order
+    wanted.intersection_update(ordered)
+
     published = published_packs(repo / "factory" / "index.txt")
     published_names = {name for _pack_id, _count, name in published}
     # A deleted source file is a valid change: remove it from the active
@@ -272,6 +286,14 @@ def sync(repo: Path, *, before: str | None = None,
     )
     next_id = max((int(value) for value in reserved_ids), default=-1) + 1
     pack_ids = {name: pack_id for name, (pack_id, _count) in published_by_name.items()}
+    # Reuse an empty/retired pack's old ID when it is populated again.
+    for path in (repo / "factory" / "indexes").glob("[0-9][0-9][0-9].txt"):
+        lines = path.read_text(encoding="utf-8-sig").splitlines()
+        if lines and lines[0].startswith(f"BOXPACK=1|{path.stem}|"):
+            old_name = lines[0].split("|", 2)[2]
+            if old_name not in pack_ids and old_name in ordered:
+                pack_ids[old_name] = path.stem
+                wanted.add(old_name)
     for name in ordered:
         if name not in pack_ids:
             if next_id > 999:

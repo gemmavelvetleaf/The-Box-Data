@@ -46,6 +46,42 @@ class AutoSyncTests(unittest.TestCase):
         self.root = Path(self.temp.name)
         make_repo(self.root)
 
+    def test_initial_catalogue_ignores_empty_listed_pack(self):
+        (self.root / "packs" / "New 1.txt").write_text("# reserved\n")
+        (self.root / "pack-order.txt").write_text("Patterns 3\nNew 1\nAnimations\n")
+        build(self.root, self.root / "empty-stage", None)
+        text = (self.root / "empty-stage" / "index.txt").read_text()
+        self.assertNotIn("New 1", text)
+        self.assertIn("PACK|002|1|Animations", text)
+
+    def test_listed_empty_pack_does_not_block_sync_or_reuse_id(self):
+        before = git(self.root, "rev-parse", "HEAD")
+        (self.root / "packs" / "New 1.txt").write_text("# reserved for future scenes\n")
+        (self.root / "pack-order.txt").write_text("Patterns 3\nNew 1\nAnimations\n")
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-q", "-m", "reserve empty pack")
+        sync(self.root, before=before)
+        self.assertNotIn("New 1", (self.root / "factory" / "index.txt").read_text())
+        self.assertIn("PACK|001|1|Animations", (self.root / "factory" / "index.txt").read_text())
+        before = git(self.root, "rev-parse", "HEAD")
+        (self.root / "packs" / "New 1.txt").write_text(body("First Scene"))
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-q", "-m", "fill pack")
+        sync(self.root, before=before)
+        self.assertIn("PACK|002|1|New 1", (self.root / "factory" / "index.txt").read_text())
+        before = git(self.root, "rev-parse", "HEAD")
+        (self.root / "packs" / "New 1.txt").write_text("# temporarily empty\n")
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-q", "-m", "empty existing pack")
+        sync(self.root, before=before)
+        self.assertNotIn("New 1", (self.root / "factory" / "index.txt").read_text())
+        before = git(self.root, "rev-parse", "HEAD")
+        (self.root / "packs" / "New 1.txt").write_text(body("Restored Scene"))
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-q", "-m", "refill pack")
+        sync(self.root, before=before)
+        self.assertIn("PACK|002|1|New 1", (self.root / "factory" / "index.txt").read_text())
+
     def test_push_updates_only_modified_scene_slots(self):
         # Imagine a published scene was hand-tuned on GitHub. A later edit to
         # another scene in the same source pack must not erase that tuning.
