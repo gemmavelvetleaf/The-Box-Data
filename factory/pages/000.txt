@@ -12,7 +12,7 @@ PACK|021|33|Foods
 PACK|022|41|Frames
 PACK|008|21|Windows
 PACK|010|54|Indoors
-PACK|011|54|Indoors 2
+PACK|011|53|Indoors 2
 PACK|039|9|Indoors 3
 PACK|012|54|Outdoors
 PACK|030|20|Outdoors 2
