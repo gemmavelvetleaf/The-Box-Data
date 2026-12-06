@@ -24,10 +24,9 @@ Patterns 3|h407cc589f72c|9
 Patterns 4|hd592e8d13910|9
 Patterns 5|head95d318c6a|2
 Psychedelic|hb82de0422849|4
-Sci-fi & Fantasy|h8ed0820c9318|1
 Seasonal|hb9ede46c0f77|9
 Seasonal 2|hce3d4c1fa2e1|9
 Seasonal 3|he77006ec8ac8|2
 Textures|h30111f79ae99|4
-Clouds|hc123d7431250|8
-Space|hd20443dc74cc|8
+Clouds|h9449c0edd197|7
+Space Sci-fi Fantasy|h3a3c503befb7|3

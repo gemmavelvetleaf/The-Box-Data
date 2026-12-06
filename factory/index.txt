@@ -24,10 +24,9 @@ PACK|004|54|Patterns 3
 PACK|005|53|Patterns 4
 PACK|040|13|Patterns 5
 PACK|006|25|Psychedelic
-PACK|043|4|Sci-fi & Fantasy
 PACK|015|53|Seasonal
 PACK|016|54|Seasonal 2
 PACK|041|8|Seasonal 3
 PACK|014|23|Textures
-PACK|044|47|Clouds
-PACK|045|47|Space
+PACK|044|39|Clouds
+PACK|046|13|Space Sci-fi Fantasy

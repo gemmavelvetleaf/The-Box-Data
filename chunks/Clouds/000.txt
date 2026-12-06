@@ -1,5 +1,5 @@
-CHUNK=1/8|68d75871daa81a180be6c87b3dad6100c2f4a251e2905778d76b536e08c7b9b7
-VERSION=hc123d7431250
+CHUNK=1/7|5771bb23038fedab8602a86554cba0f43074b5304da5988012c1822a3e284cf6
+VERSION=h9449c0edd197
 PACK=Clouds
 
 [Heavens Door-403]
@@ -51,4 +51,4 @@ W2=bdc71ee5-ade2-10b2-2d58-04be65d8f10c|<-0.88,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=bdc71ee5-ade2-10b2-2d58-04be65d8f10c|<0.88,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=bdc71ee5-ade2-10b2-2d58-04be65d8f10c|<-0.88,1,0>|<0,0,0>|0|<1,1,1>|1|1
 
-[Milky-way-675]
+[Pastel Sky]
