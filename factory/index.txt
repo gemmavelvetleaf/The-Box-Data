@@ -3,7 +3,7 @@ PACK|017|3|Animations
 PACK|000|4|Defaults
 PACK|001|54|Abstract
 PACK|033|52|Abstract 2
-PACK|034|54|Abstract 3
+PACK|034|53|Abstract 3
 PACK|007|31|Brick-Stone
 PACK|018|18|Water-Rain
 PACK|019|54|Flowers-Foliage
