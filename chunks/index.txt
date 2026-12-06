@@ -29,4 +29,5 @@ Seasonal 2|hce3d4c1fa2e1|9
 Seasonal 3|he77006ec8ac8|2
 Textures|h30111f79ae99|4
 Clouds|h9449c0edd197|7
-Space Sci-fi Fantasy|h3a3c503befb7|3
+Fantasy & Steampunk|h979c8a2aa90f|3
+Space & Sci-fi|h9f70f8363452|3

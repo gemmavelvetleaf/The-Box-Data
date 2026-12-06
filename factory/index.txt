@@ -29,4 +29,5 @@ PACK|016|54|Seasonal 2
 PACK|041|8|Seasonal 3
 PACK|014|23|Textures
 PACK|044|39|Clouds
-PACK|046|13|Space Sci-fi Fantasy
+PACK|047|13|Fantasy & Steampunk
+PACK|038|13|Space & Sci-fi
