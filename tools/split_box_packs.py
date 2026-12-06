@@ -24,7 +24,6 @@ MAX_SCENES = 54
 # Button prefix is up to "54:" (3 characters) out of 24.
 MAX_MENU_ALIAS = 21
 MAX_SCENE_LINES = 24  # 6 core + 6 outside/mirror + 6 inside G + 6 outside G
-MAX_PACKS = 32
 CORE = {"F": 0, "FLOOR": 0, "C": 1, "CEILING": 1,
         "W1": 2, "WALL1": 2, "W2": 3, "WALL2": 3,
         "W3": 4, "WALL3": 4, "W4": 5, "WALL4": 5}
@@ -359,7 +358,7 @@ def build(root: Path) -> None:
     if not packs.is_dir():
         error(f"missing {packs}")
     # The order list is BOTH the inclusion list and the menu order. Unlisted
-    # files are not read, validated, published, or counted toward MAX_PACKS.
+    # files are not read, validated, or published.
     ordered_names = read_order(root / "pack-order.txt")
     files: list[Path] = []
     sources: dict[Path, str] = {}
@@ -376,8 +375,6 @@ def build(root: Path) -> None:
         files.append(path)
     if not files:
         error("no populated scene packs are listed; refusing to replace the last good index with an empty library")
-    if len(files) > MAX_PACKS:
-        error(f"{len(files)} listed, populated packs exceeds the {MAX_PACKS}-pack menu limit")
 
     # Validate all populated packs before touching the last good generated output.
     records: list[tuple[str, str, list[str], int]] = []

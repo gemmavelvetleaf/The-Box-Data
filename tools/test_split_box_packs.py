@@ -325,7 +325,7 @@ class ChunkGeneratorTests(unittest.TestCase):
         self.assertEqual([row.split("|")[0] for row in rows[1:]], reverse)
         self.assertFalse((self.root / "chunks" / "Old Draft").exists())
 
-    def test_32_pack_limit_counts_only_listed_populated_files(self):
+    def test_more_than_32_packs_publish_in_authoritative_order(self):
         for i in range(32):
             self.put(f"Pack {i:02}")
         build(self.root)
@@ -334,11 +334,11 @@ class ChunkGeneratorTests(unittest.TestCase):
         self.put("Unused 33", listed=False)
         build(self.root)
         self.assertEqual(len(index.read_text().splitlines()) - 1, 32)
-        before = index.read_bytes()
         self.put("Pack 32")
-        with self.assertRaisesRegex(ValueError, "32-pack menu limit"):
-            build(self.root)
-        self.assertEqual(before, index.read_bytes())
+        build(self.root)
+        self.assertEqual(len(index.read_text().splitlines()) - 1, 33)
+        self.assertIn("Pack 32", index.read_text())
+        self.assertNotIn("Unused 33", index.read_text())
 
     def test_every_generated_chunk_has_a_verifiable_sha256_envelope(self):
         many = "\n".join(SCENE.replace("[One]", f"[Scene {i:02}]")

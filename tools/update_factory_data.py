@@ -32,6 +32,20 @@ def run_git(repo: Path, *args: str, check: bool = True) -> subprocess.CompletedP
     return subprocess.run(["git", "-C", str(repo), *args], capture_output=True, check=check)
 
 
+def looks_like_scene_pack(path: Path) -> bool:
+    """Only scene-definition files qualify for automatic registration.
+
+    Reports and notes, even when saved under packs/ as .txt, are not packs.
+    A plausible pack is still fully validated before being published.
+    """
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or line.startswith(";"):
+            continue
+        return line.startswith("[") and line.endswith("]") and len(line) > 2
+    return False
+
+
 def changed_packs(repo: Path, before: str) -> set[str]:
     if not re.fullmatch(r"[0-9a-fA-F]{40}", before) or before == "0" * 40:
         raise ValueError("Invalid push base commit; use a manual pack refresh")
@@ -39,12 +53,15 @@ def changed_packs(repo: Path, before: str) -> set[str]:
         raise ValueError("Push base commit not available; use a manual pack refresh")
     output = run_git(repo, "diff", "--name-only", "-z", before, "HEAD", "--", "packs/").stdout
     names = set()
+    registered = set(packs_in_order(repo))
     for encoded in output.split(b"\0"):
         if not encoded:
             continue
         path = encoded.decode("utf-8")
         if path.startswith("packs/") and path.count("/") == 1 and path.endswith(".txt"):
-            names.add(Path(path).stem)
+            name = Path(path).stem
+            if name in registered:
+                names.add(name)
     return names
 
 
@@ -70,9 +87,9 @@ def natural_pack_key(name: str) -> tuple[tuple[int, object], ...]:
 def register_new_packs(repo: Path) -> list[str]:
     """Reconcile the display list with source pack files, without changing IDs.
 
-    A .txt file placed in packs/ is publishable. Empty reserved placeholders
-    are ignored. Malformed populated files block registration, protecting the
-    existing catalogue from accidental promotion of incomplete scene records.
+    Only files that start with a scene heading are candidates for new packs.
+    Unrelated reports, notes and empty placeholders are ignored. Real scene
+    packs are validated before registration.
     """
     repo = repo.resolve()
     ordered = packs_in_order(repo)
@@ -92,6 +109,8 @@ def register_new_packs(repo: Path) -> list[str]:
             continue
         if is_unpopulated_placeholder(path.read_text(encoding="utf-8-sig")):
             print(f"RESERVED PACK SKIPPED: {path.name} has no scenes yet")
+            continue
+        if not looks_like_scene_pack(path):
             continue
         new.append((name, path))
 

@@ -8,7 +8,7 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_factory_catalogue import build
 from split_box_packs import build as build_chunks
-from update_factory_data import paged_catalogue, register_new_packs, sync
+from update_factory_data import changed_packs, paged_catalogue, register_new_packs, sync
 
 
 UUID_A = "281319ce-5b97-4e30-f8ed-83a442147a5a"
@@ -165,6 +165,29 @@ class AutoSyncTests(unittest.TestCase):
         self.assertIn("PACK|002|1|New Textures 1", lines)
         self.assertIn("PACK|003|1|New Textures 2", lines)
         self.assertIn("PACK|004|1|New Textures 10", lines)
+
+    def test_miscellaneous_reports_cannot_register_or_trigger_updates(self):
+        order_file = self.root / "pack-order.txt"
+        before_order = order_file.read_bytes()
+        reports = {
+            "Box-Scene-Name-Check-20261205-054931.txt": "Duplicate scene report\n",
+            "Duplicate Search.txt": "Scene,Repeated\nFoo,2\n",
+            "Notes.txt": "# review later\nNotes follow\n",
+            "Box-Scene-Name-Check-20261205-054931.csv": "scene,count\nSame Name,2\n",
+            "temp-report.ps1": "Write-Host 'report'\n",
+        }
+        for filename, data in reports.items():
+            (self.root / "packs" / filename).write_text(data)
+        self.assertEqual(register_new_packs(self.root), [])
+        self.assertEqual(order_file.read_bytes(), before_order)
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-q", "-m", "diagnostic files")
+        base = git(self.root, "rev-parse", "HEAD")
+        for filename in reports:
+            (self.root / "packs" / filename).write_text(reports[filename] + "changed\n")
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-q", "-m", "change diagnostics")
+        self.assertEqual(changed_packs(self.root, base), set())
 
     def test_invalid_unlisted_pack_does_not_modify_order(self):
         order_file = self.root / "pack-order.txt"
