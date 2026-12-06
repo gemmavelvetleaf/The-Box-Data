@@ -4,7 +4,6 @@ Abstract
 Abstract 2
 Abstract 3
 Brick-Stone
-Clouds-Skies
 Water-Rain
 Flowers-Foliage
 Flowers-Foliage 2
@@ -33,3 +32,5 @@ New 1
 
 
 
+Clouds
+Space

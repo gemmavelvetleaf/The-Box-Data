@@ -1,5 +1,4 @@
-CHUNK=2/2|63c92b7e8bac408647cf8b8c6cb368e520de3ac66e002e96ea974f9f500e4746
-W2=c71669bc-4133-7878-69c4-18f1b1a01233|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+CHUNK=2/2|f2b671bb5679cb33a76010947b3a862739443036b130e833dde48ed1b6ea5bee
 O3=cf038bac-887b-b4e8-7568-ed7854148505|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 UW3=https://raw.githubusercontent.com/gemmavelvetleaf/The-Box-Data/main/GIF/mind.gif
 W3=c71669bc-4133-7878-69c4-18f1b1a01233|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
