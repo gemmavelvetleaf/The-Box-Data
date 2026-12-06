@@ -5,3 +5,5 @@ SCENE|002|Christmas-2997
 SCENE|003|Christmas-57
 SCENE|004|Christmas-banner-299
 SCENE|005|Christmas-Trees-294
+SCENE|006|2 Gold Hearts-232
+SCENE|007|Colored Lights-191

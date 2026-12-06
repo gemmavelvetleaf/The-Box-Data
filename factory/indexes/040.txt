@@ -9,3 +9,6 @@ SCENE|006|Network-339
 SCENE|007|Network-455
 SCENE|008|Nodes-103
 SCENE|009|Chevrons-937
+SCENE|010|Diminished Dots-266
+SCENE|011|Diversity-558
+SCENE|012|Camo-203
