@@ -9,15 +9,15 @@ Water-Rain|h3f4e31c13c49|3
 Flowers-Foliage|h27c592c2dd47|9
 Flowers-Foliage 2|he56182a8702f|5
 Foods|h2b8d8e6229eb|6
-Frames|hff605a267687|7
+Frames|hdf52452b8400|7
 Windows|h426ea85d58d1|4
 Indoors|h2105cd8854b2|10
-Indoors 2|h11eb4c27ada1|9
+Indoors 2|h777cd0cdd84a|9
 Indoors 3|h68e2c57de0dd|2
 Outdoors|h17289c1ee55c|9
-Outdoors 2|h095fed78e412|4
+Outdoors 2|hd31e16b03ad0|4
 Neon|h46aaeeb2e79d|2
-Objects|h6b5c2f247f95|7
+Objects|h23995eb86ba8|7
 Patterns|h525826e22d8a|9
 Patterns 2|hb99fdf207031|9
 Patterns 3|h407cc589f72c|9
