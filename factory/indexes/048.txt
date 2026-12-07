@@ -1,0 +1,43 @@
+BOXPACK=1|048|Clouds & Skies
+SCENE|000|Heavens Door-403
+SCENE|001|Dramatic clouds-490
+SCENE|002|Dark Orange Sunset-209
+SCENE|003|Sky Citrus Road
+SCENE|004|Clouds-Lightning
+SCENE|005|Large Storm Clouds
+SCENE|006|Orange Sunshine
+SCENE|007|Pastel Sky
+SCENE|008|Pink Clouds
+SCENE|009|Pink-clouds-87
+SCENE|010|Puffy Clouds
+SCENE|011|Fluffy Clouds-956
+SCENE|012|Sky-7218
+SCENE|013|Sky-345
+SCENE|014|Clouds-147
+SCENE|015|Clouds-842
+SCENE|016|Clouds-951
+SCENE|017|Clouds-834
+SCENE|018|Clouds-940
+SCENE|019|Clouds-272
+SCENE|020|Clouds-3830
+SCENE|021|Clouds-500
+SCENE|022|Sunset-206
+SCENE|023|North-star-2
+SCENE|024|Pastel Sunset
+SCENE|025|Evening Road
+SCENE|026|Farm Field
+SCENE|027|Firey Sunset
+SCENE|028|Big Fluffy Blue Clouds
+SCENE|029|Misty_puresky
+SCENE|030|Partly
+SCENE|031|Partly 2
+SCENE|032|Mud_road_puresky
+SCENE|033|Overcast_puresky
+SCENE|034|Sky-833
+SCENE|035|Sky-713
+SCENE|036|Sunset-368
+SCENE|037|Clouds-192
+SCENE|038|Cloudy-205
+SCENE|039|Purple Clouds
+SCENE|040|Sunset-164
+SCENE|041|Explosion-791

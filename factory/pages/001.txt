@@ -1,15 +1,15 @@
 BOXPAGE=1|001|18|14
-PACK|013|40|Objects
-PACK|002|54|Patterns
-PACK|003|54|Patterns 2
-PACK|004|54|Patterns 3
+PACK|012|37|Outdoors
+PACK|030|11|Outdoors 2
+PACK|027|11|Neon
+PACK|013|30|Objects
+PACK|002|50|Patterns
+PACK|003|50|Patterns 2
+PACK|004|53|Patterns 3
 PACK|005|54|Patterns 4
 PACK|040|11|Patterns 5
 PACK|006|25|Psychedelic
 PACK|015|54|Seasonal
 PACK|016|54|Seasonal 2
 PACK|041|7|Seasonal 3
-PACK|014|24|Textures
-PACK|044|39|Clouds
-PACK|047|13|Fantasy & Steampunk
-PACK|038|13|Space & Sci-fi
+PACK|014|27|Textures

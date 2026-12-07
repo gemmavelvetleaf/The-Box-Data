@@ -3,23 +3,26 @@ SCENE|000|Pink-leather
 SCENE|001|Denim-186
 SCENE|002|Floor-1853
 SCENE|003|Wood-146
-SCENE|004|Snow-570
-SCENE|005|Meadow-196
-SCENE|006|Cracked Earth-139
-SCENE|007|Pastel Fabrics
-SCENE|008|Pebbles-503
-SCENE|009|Paper wrinkled
-SCENE|010|White canvas-546
-SCENE|011|Wrinked Paper-253
-SCENE|012|White Stucco-157
-SCENE|013|Dark-marble-236
-SCENE|014|Marble-681
-SCENE|015|Lined paper-250
-SCENE|016|Marble-100
-SCENE|017|Picnic Tablecloth-938
-SCENE|018|Roses-on-wood-189
-SCENE|019|Flames-134
-SCENE|020|Dark Wood Planks-114
-SCENE|021|AI Cloud-807
-SCENE|022|Orange Red Texture-25
-SCENE|023|Wall Facade-680
+SCENE|004|In the Bush
+SCENE|005|Snow-570
+SCENE|006|Snow-585
+SCENE|007|Ice-199
+SCENE|008|Meadow-196
+SCENE|009|Cracked Earth-139
+SCENE|010|Pastel Fabrics
+SCENE|011|Pebbles-503
+SCENE|012|Paper wrinkled
+SCENE|013|White canvas-546
+SCENE|014|Wrinked Paper-253
+SCENE|015|White Stucco-157
+SCENE|016|Dark-marble-236
+SCENE|017|Marble-681
+SCENE|018|Lined paper-250
+SCENE|019|Marble-100
+SCENE|020|Picnic Tablecloth-938
+SCENE|021|Roses-on-wood-189
+SCENE|022|Flames-134
+SCENE|023|Dark Wood Planks-114
+SCENE|024|AI Cloud-807
+SCENE|025|Orange Red Texture-25
+SCENE|026|Wall Facade-680
