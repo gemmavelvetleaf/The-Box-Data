@@ -26,8 +26,8 @@ Patterns 5|head95d318c6a|2
 Psychedelic|hb82de0422849|4
 Seasonal|hb9ede46c0f77|9
 Seasonal 2|hce3d4c1fa2e1|9
-Seasonal 3|he77006ec8ac8|2
+Seasonal 3|hc33bda5c6fb2|2
 Textures|h81f3ba2a30cb|4
-Clouds|h9449c0edd197|7
+Clouds|he8dd2d7079ba|7
 Fantasy & Steampunk|h979c8a2aa90f|3
 Space & Sci-fi|h9f70f8363452|3
