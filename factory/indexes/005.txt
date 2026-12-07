@@ -41,14 +41,13 @@ SCENE|038|Color Dots-2195
 SCENE|039|Cash Pile-163
 SCENE|040|Op Art-304
 SCENE|041|Vector Snow-129
-SCENE|042|Abstract-599
-SCENE|043|Damask-937
-SCENE|044|Vinyl Records-803
-SCENE|045|Water Drops-107
-SCENE|046|Strawberries-869
-SCENE|047|Doiles-145
-SCENE|048|Drawn Leaves
-SCENE|049|Filigree-716
-SCENE|050|Light Source-133
-SCENE|051|Abstract-1512
-SCENE|052|Retro-423
+SCENE|042|Damask-937
+SCENE|043|Vinyl Records-803
+SCENE|044|Water Drops-107
+SCENE|045|Strawberries-869
+SCENE|046|Doiles-145
+SCENE|047|Drawn Leaves
+SCENE|048|Filigree-716
+SCENE|049|Light Source-133
+SCENE|050|Abstract-1512
+SCENE|051|Retro-423

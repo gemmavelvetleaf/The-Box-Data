@@ -39,4 +39,3 @@ SCENE|036|Clouds-192
 SCENE|037|Cloudy-205
 SCENE|038|Purple Clouds
 SCENE|039|Sunset-164
-SCENE|040|Explosion-791

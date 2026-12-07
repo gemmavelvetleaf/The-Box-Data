@@ -3,9 +3,9 @@ PACK|017|3|Animations
 PACK|000|4|Defaults
 PACK|001|54|Abstract
 PACK|033|54|Abstract 2
-PACK|034|49|Abstract 3
+PACK|034|50|Abstract 3
 PACK|007|31|Brick-Stone
-PACK|048|41|Clouds & Skies
+PACK|048|40|Clouds & Skies
 PACK|047|17|Fantasy & Steampunk
 PACK|038|39|Space & Sci-fi
 PACK|018|19|Water-Rain
@@ -24,7 +24,7 @@ PACK|013|30|Objects
 PACK|002|54|Patterns
 PACK|003|54|Patterns 2
 PACK|004|53|Patterns 3
-PACK|005|53|Patterns 4
+PACK|005|52|Patterns 4
 PACK|006|26|Psychedelic
 PACK|015|54|Seasonal
 PACK|016|54|Seasonal 2
