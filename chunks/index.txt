@@ -5,7 +5,7 @@ Abstract|h804065aa41e7|9
 Abstract 2|h2ed0b686b2c6|9
 Abstract 3|h1c789fbb1bd8|8
 Brick-Stone|hff461e4639a1|6
-Clouds & Skies|hdd473eba4752|7
+Clouds & Skies|h86db13808184|7
 Fantasy & Steampunk|ha7058eafa385|3
 Space & Sci-fi|h357e6e41b5db|6
 Water-Rain|hb8ffeda0c7de|3
@@ -24,9 +24,9 @@ Objects|h0b20f72441b0|5
 Patterns|h52b95852d80e|9
 Patterns 2|hb8d96c78992a|9
 Patterns 3|h5a9661a8a43e|9
-Patterns 4|hd1c848d04615|9
+Patterns 4|hd7fed1ee0e3b|9
 Psychedelic|hb45dd5141e66|4
-Seasonal|h0fb450118dbf|9
-Seasonal 2|h1795c115acab|9
+Seasonal|h02c95d365ebd|9
+Seasonal 2|hce47153dd6af|9
 Seasonal 3|hb574d3b84a9f|2
 Textures|hc18e2ddf0e05|5

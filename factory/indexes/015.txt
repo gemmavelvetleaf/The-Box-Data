@@ -2,8 +2,8 @@ BOXPACK=1|015|Seasonal
 SCENE|000|Autumn-826
 SCENE|001|Autumn-82
 SCENE|002|Autumn Leaves
-SCENE|003|Autumn Leaves2
-SCENE|004|Autumn Leaves3
+SCENE|003|Autumn Leaves 2
+SCENE|004|Autumn Leaves 3
 SCENE|005|Fall Leaves
 SCENE|006|Autumn-699
 SCENE|007|Christmas Banner

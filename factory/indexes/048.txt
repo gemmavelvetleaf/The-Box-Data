@@ -22,22 +22,21 @@ SCENE|019|Clouds-272
 SCENE|020|Clouds-3830
 SCENE|021|Clouds-500
 SCENE|022|Sunset-206
-SCENE|023|North-star-2
-SCENE|024|Pastel Sunset
-SCENE|025|Evening Road
-SCENE|026|Farm Field
-SCENE|027|Firey Sunset
-SCENE|028|Big Fluffy Blue Clouds
-SCENE|029|Misty_puresky
-SCENE|030|Partly
-SCENE|031|Partly 2
-SCENE|032|Mud_road_puresky
-SCENE|033|Overcast_puresky
-SCENE|034|Sky-833
-SCENE|035|Sky-713
-SCENE|036|Sunset-368
-SCENE|037|Clouds-192
-SCENE|038|Cloudy-205
-SCENE|039|Purple Clouds
-SCENE|040|Sunset-164
-SCENE|041|Explosion-791
+SCENE|023|Pastel Sunset
+SCENE|024|Evening Road
+SCENE|025|Farm Field
+SCENE|026|Firey Sunset
+SCENE|027|Big Fluffy Blue Clouds
+SCENE|028|Misty_puresky
+SCENE|029|Partly
+SCENE|030|Partly 2
+SCENE|031|Mud_road_puresky
+SCENE|032|Overcast_puresky
+SCENE|033|Sky-833
+SCENE|034|Sky-713
+SCENE|035|Sunset-368
+SCENE|036|Clouds-192
+SCENE|037|Cloudy-205
+SCENE|038|Purple Clouds
+SCENE|039|Sunset-164
+SCENE|040|Explosion-791

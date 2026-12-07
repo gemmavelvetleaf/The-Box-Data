@@ -50,6 +50,5 @@ SCENE|047|Strawberries-869
 SCENE|048|Doiles-145
 SCENE|049|Drawn Leaves
 SCENE|050|Filigree-716
-SCENE|051|Goo-206
-SCENE|052|Light Source-133
-SCENE|053|Light-bulb-187
+SCENE|051|Light Source-133
+SCENE|052|Light-bulb-187

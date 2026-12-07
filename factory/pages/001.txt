@@ -6,7 +6,7 @@ PACK|013|30|Objects
 PACK|002|54|Patterns
 PACK|003|54|Patterns 2
 PACK|004|54|Patterns 3
-PACK|005|54|Patterns 4
+PACK|005|53|Patterns 4
 PACK|006|26|Psychedelic
 PACK|015|54|Seasonal
 PACK|016|54|Seasonal 2
