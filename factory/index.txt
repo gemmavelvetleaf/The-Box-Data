@@ -7,7 +7,7 @@ PACK|034|50|Abstract 3
 PACK|007|31|Brick-Stone
 PACK|048|42|Clouds & Skies
 PACK|047|17|Fantasy & Steampunk
-PACK|038|35|Space & Sci-fi
+PACK|038|36|Space & Sci-fi
 PACK|018|19|Water-Rain
 PACK|019|54|Flowers-Foliage
 PACK|020|29|Flowers-Foliage 2
@@ -21,11 +21,10 @@ PACK|012|37|Outdoors
 PACK|030|11|Outdoors 2
 PACK|027|11|Neon
 PACK|013|30|Objects
-PACK|002|50|Patterns
-PACK|003|50|Patterns 2
-PACK|004|53|Patterns 3
-PACK|005|53|Patterns 4
-PACK|040|11|Patterns 5
+PACK|002|54|Patterns
+PACK|003|54|Patterns 2
+PACK|004|54|Patterns 3
+PACK|005|54|Patterns 4
 PACK|006|26|Psychedelic
 PACK|015|54|Seasonal
 PACK|016|54|Seasonal 2

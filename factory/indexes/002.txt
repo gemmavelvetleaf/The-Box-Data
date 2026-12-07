@@ -49,3 +49,7 @@ SCENE|046|Wiggly-828
 SCENE|047|Zebra-785
 SCENE|048|Zebraskin
 SCENE|049|Zigzag-lines
+SCENE|050|Chevrons-937
+SCENE|051|Diminished Dots-266
+SCENE|052|Diversity-558
+SCENE|053|Lineart Sunset-42
