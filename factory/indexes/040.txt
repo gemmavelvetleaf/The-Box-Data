@@ -1,14 +1,13 @@
 BOXPACK=1|040|Patterns 5
 SCENE|000|Green Tile-279
-SCENE|001|Hexagons-314
-SCENE|002|Light Source-133
-SCENE|003|Light-bulb-187
-SCENE|004|Lineart Sunset-42
-SCENE|005|Network Cells
-SCENE|006|Network-339
-SCENE|007|Network-455
-SCENE|008|Nodes-103
-SCENE|009|Chevrons-937
-SCENE|010|Diminished Dots-266
-SCENE|011|Diversity-558
-SCENE|012|Camo-203
+SCENE|001|Light Source-133
+SCENE|002|Light-bulb-187
+SCENE|003|Lineart Sunset-42
+SCENE|004|Network Cells
+SCENE|005|Network-339
+SCENE|006|Network-455
+SCENE|007|Nodes-103
+SCENE|008|Chevrons-937
+SCENE|009|Diminished Dots-266
+SCENE|010|Diversity-558
+SCENE|011|Camo-203

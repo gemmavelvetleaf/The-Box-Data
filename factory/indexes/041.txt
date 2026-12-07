@@ -1,9 +1,8 @@
 BOXPACK=1|041|Seasonal 3
 SCENE|000|Christmas Frame-445
-SCENE|001|Christmas Tree-293
-SCENE|002|Christmas-2997
-SCENE|003|Christmas-57
-SCENE|004|Christmas-banner-299
-SCENE|005|Christmas-Trees-294
-SCENE|006|2 Gold Hearts-232
-SCENE|007|Colored Lights-191
+SCENE|001|Christmas-2997
+SCENE|002|Christmas-57
+SCENE|003|Christmas-banner-299
+SCENE|004|Christmas-Trees-294
+SCENE|005|2 Gold Hearts-232
+SCENE|006|Colored Lights-191
