@@ -24,19 +24,19 @@ SCENE|021|Mountains-955
 SCENE|022|City-919
 SCENE|023|Hill-902
 SCENE|024|Mountains-683
-SCENE|025|Wave-190
-SCENE|026|Trees-474
-SCENE|027|Pastel Wolf Landscape
-SCENE|028|Range-98
-SCENE|029|Snowy-trees
-SCENE|030|Coloful Gradient
-SCENE|031|Blue Streak Texture
-SCENE|032|Blue Watercolor
-SCENE|033|Painting-655
-SCENE|034|Birds on a Wire
-SCENE|035|Shop-995
-SCENE|036|Mountains-675
-SCENE|037|Sky-576
+SCENE|025|Orange Mountains
+SCENE|026|Wave-190
+SCENE|027|Trees-474
+SCENE|028|Pastel Wolf Landscape
+SCENE|029|Range-98
+SCENE|030|Snowy-trees
+SCENE|031|Coloful Gradient
+SCENE|032|Blue Streak Texture
+SCENE|033|Blue Watercolor
+SCENE|034|Painting-655
+SCENE|035|Birds on a Wire
+SCENE|036|Shop-995
+SCENE|037|Mountains-675
 SCENE|038|Sunrise-586
 SCENE|039|Mountains-75
 SCENE|040|Grassy Cliff-35
