@@ -2,20 +2,11 @@ BOXPACK=1|030|Outdoors 2
 SCENE|000|Behind Everest
 SCENE|001|Barnaslingan
 SCENE|002|Bloem Hill 3
-SCENE|003|Japan Lights
-SCENE|004|Japan Lights2
-SCENE|005|blue_grotto
-SCENE|006|Forest Cove-1051
-SCENE|007|Grassy Hill-217
-SCENE|008|Snowy Forest-68
-SCENE|009|Bryanston Park
-SCENE|010|Starry-bg-257
-SCENE|011|Snow-386
-SCENE|012|Shady Cove-280
-SCENE|013|Boardwalk-636
-SCENE|014|Dark Lakeside-435
-SCENE|015|Universe-765
-SCENE|016|Wooden-table-101
-SCENE|017|Planet-237
-SCENE|018|Ocean-18
-SCENE|019|Dark Woods-225
+SCENE|003|blue_grotto
+SCENE|004|Grassy Hill-217
+SCENE|005|Snowy Forest-68
+SCENE|006|Bryanston Park
+SCENE|007|Snow-386
+SCENE|008|Boardwalk-636
+SCENE|009|Wooden-table-101
+SCENE|010|Ocean-18
