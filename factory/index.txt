@@ -2,8 +2,8 @@ BOXFACTORY=1
 PACK|017|3|Animations
 PACK|000|4|Defaults
 PACK|001|54|Abstract
-PACK|033|53|Abstract 2
-PACK|034|50|Abstract 3
+PACK|033|54|Abstract 2
+PACK|034|49|Abstract 3
 PACK|007|31|Brick-Stone
 PACK|048|41|Clouds & Skies
 PACK|047|17|Fantasy & Steampunk
