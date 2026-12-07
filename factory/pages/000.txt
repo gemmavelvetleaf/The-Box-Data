@@ -6,8 +6,8 @@ PACK|033|54|Abstract 2
 PACK|034|51|Abstract 3
 PACK|007|31|Brick-Stone
 PACK|048|42|Clouds & Skies
-PACK|047|19|Fantasy & Steampunk
-PACK|038|32|Space & Sci-fi
+PACK|047|18|Fantasy & Steampunk
+PACK|038|33|Space & Sci-fi
 PACK|018|19|Water-Rain
 PACK|019|54|Flowers-Foliage
 PACK|020|29|Flowers-Foliage 2

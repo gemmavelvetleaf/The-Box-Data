@@ -31,3 +31,4 @@ SCENE|028|Sun Calendar
 SCENE|029|N Hemisphere-359
 SCENE|030|Disk-217
 SCENE|031|Circles-734
+SCENE|032|Sky-576
