@@ -5,7 +5,7 @@ SCENE|002|Musical-446
 SCENE|003|Coins-401
 SCENE|004|Clock-701
 SCENE|005|Gears-331
-SCENE|006|Cogwheels-284
+SCENE|006|Cogwheel-284
 SCENE|007|Steampunk-316
 SCENE|008|Avatar-152
 SCENE|009|Pink pussycat
@@ -38,4 +38,4 @@ SCENE|035|Butterflies-277
 SCENE|036|Chalkboard-1
 SCENE|037|Disk-217
 SCENE|038|Blackboard-307
-SCENE|039|Chalkboard-4958118
+SCENE|039|Chalkboard-49
