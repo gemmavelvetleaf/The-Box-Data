@@ -1,10 +1,10 @@
 BOXPAGE=1|001|18|14
 PACK|013|40|Objects
 PACK|002|54|Patterns
-PACK|003|53|Patterns 2
+PACK|003|54|Patterns 2
 PACK|004|54|Patterns 3
 PACK|005|54|Patterns 4
-PACK|040|12|Patterns 5
+PACK|040|11|Patterns 5
 PACK|006|25|Psychedelic
 PACK|015|54|Seasonal
 PACK|016|54|Seasonal 2

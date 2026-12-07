@@ -10,4 +10,3 @@ SCENE|007|Nodes-103
 SCENE|008|Chevrons-937
 SCENE|009|Diminished Dots-266
 SCENE|010|Diversity-558
-SCENE|011|Camo-203

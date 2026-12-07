@@ -52,3 +52,4 @@ SCENE|049|Leaves-672
 SCENE|050|Colored-Rays
 SCENE|051|Sun-flower
 SCENE|052|Love Pears
+SCENE|053|Camo-203
