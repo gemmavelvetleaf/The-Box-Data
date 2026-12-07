@@ -14,24 +14,27 @@ SCENE|011|Cassiopeia-251
 SCENE|012|Milky-way-675
 SCENE|013|Milky-way-740
 SCENE|014|Space-624
-SCENE|015|Blue Starry
-SCENE|016|Milky-way-27
-SCENE|017|Starry-sky-26
-SCENE|018|North-star-2
-SCENE|019|Moon Set
-SCENE|020|Moonscape
-SCENE|021|Starry-bg-257
-SCENE|022|Space Art
-SCENE|023|Universe-765
-SCENE|024|Planet-237
-SCENE|025|DarkStars
-SCENE|026|In the stars
-SCENE|027|In the stars 2
-SCENE|028|In The Stars 3
-SCENE|029|Milky Way
-SCENE|030|Northern-lights
-SCENE|031|Sun Calendar
-SCENE|032|N Hemisphere-359
-SCENE|033|Disk-217
-SCENE|034|Circles-734
-SCENE|035|Sky-576
+SCENE|015|Stars-464
+SCENE|016|Starry-bg-199
+SCENE|017|Blue Starry
+SCENE|018|Milky-way-27
+SCENE|019|Starry-sky-26
+SCENE|020|North-star-2
+SCENE|021|Moon Set
+SCENE|022|Moonscape
+SCENE|023|Starry-bg-257
+SCENE|024|Space Art
+SCENE|025|Universe-765
+SCENE|026|Planet-237
+SCENE|027|DarkStars
+SCENE|028|In the stars
+SCENE|029|In the stars 2
+SCENE|030|In The Stars 3
+SCENE|031|Milky Way
+SCENE|032|Northern-lights
+SCENE|033|Sun Calendar
+SCENE|034|N Hemisphere-359
+SCENE|035|Disk-217
+SCENE|036|Circles-734
+SCENE|037|Sky-576
+SCENE|038|Hexagon-702
