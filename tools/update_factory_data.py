@@ -73,8 +73,6 @@ def old_pack_scenes(repo: Path, before: str, pack_name: str) -> list[tuple[str, 
     with tempfile.TemporaryDirectory(prefix="box-old-pack-") as folder:
         prior = Path(folder) / f"{pack_name}.txt"
         prior.write_bytes(old.stdout)
-        if is_unpopulated_placeholder(prior.read_text(encoding="utf-8-sig")):
-            return []
         return read_scenes(prior)
 
 
@@ -87,76 +85,13 @@ def natural_pack_key(name: str) -> tuple[tuple[int, object], ...]:
 
 
 def register_new_packs(repo: Path) -> list[str]:
-    """Reconcile the display list with source pack files, without changing IDs.
+    """Legacy workflow compatibility: pack-order.txt is manually controlled.
 
-    Only files that start with a scene heading are candidates for new packs.
-    Unrelated reports, notes and empty placeholders are ignored. Real scene
-    packs are validated before registration.
+    The existing GitHub action still calls --register-new. Do not mutate
+    pack-order.txt, and do not promote a new file just because it is in packs/.
     """
-    repo = repo.resolve()
-    ordered = packs_in_order(repo)
-    if len({name.casefold() for name in ordered}) != len(ordered):
-        raise ValueError("pack-order.txt contains duplicate pack names")
-    removed = [name for name in ordered if not (repo / "packs" / f"{name}.txt").is_file()]
-    known = {name.casefold() for name in ordered}
-    new: list[tuple[str, Path]] = []
-    for path in (repo / "packs").glob("*.txt"):
-        name = path.stem
-        if name.casefold() in known:
-            if name not in ordered:
-                raise ValueError(
-                    f"Ambiguous pack filename {path.name!r}: differs only by case "
-                    "from a listed pack"
-                )
-            continue
-        if is_unpopulated_placeholder(path.read_text(encoding="utf-8-sig")):
-            print(f"RESERVED PACK SKIPPED: {path.name} has no scenes yet")
-            continue
-        if not looks_like_scene_pack(path):
-            continue
-        new.append((name, path))
-
-    new.sort(key=lambda item: natural_pack_key(item[0]))
-    if new:
-        print("UNLISTED SOURCE PACK FILES: " + ", ".join(path.name for _name, path in new))
-
-    # Validate ALL new entries before touching pack-order.txt. This validates
-    # all panel records, URLs, scene counts and duplicate scene names.
-    registered: list[str] = []
-    for name, path in new:
-        if name.casefold() in {n.casefold() for n in registered}:
-            raise ValueError(f"Duplicate new pack name (case-insensitive): {name!r}")
-        _version, _generated, count = canonicalize_and_validate(
-            path, path.read_text(encoding="utf-8-sig")
-        )
-        if not 1 <= count <= 54:
-            raise ValueError(f"{path}: must contain 1–54 scenes")
-        registered.append(name)
-
-    if not registered and not removed:
-        print("No new complete source packs to register.")
-        return []
-
-    order_file = repo / "pack-order.txt"
-    original = order_file.read_text(encoding="utf-8")
-    if removed:
-        # Preserve comments and user-defined ordering of the remaining packs.
-        original = "".join(
-            line for line in original.splitlines(keepends=True)
-            if line.strip() not in removed
-        )
-    spacer = "" if not original or original.endswith(("\n", "\r")) else "\n"
-    order_file.write_text(
-        original + spacer + "".join(name + "\n" for name in registered),
-        encoding="utf-8", newline="",
-    )
-    for name in registered:
-        print(f"NEW FACTORY PACK REGISTERED: {name}")
-    for name in removed:
-        print(f"PACK REMOVED FROM DISPLAY ORDER: {name} (published scene files retained)")
-    print(f"Updated pack-order.txt: {len(registered)} added, {len(removed)} removed; "
-          "existing pack IDs unchanged.")
-    return registered
+    print("PACK REGISTRATION: manual; pack-order.txt left unchanged")
+    return []
 
 
 def published_packs(path: Path) -> list[tuple[str, int, str]]:
@@ -249,18 +184,6 @@ def sync(repo: Path, *, before: str | None = None,
     else:
         wanted = changed_packs(repo, before or "")
 
-    # Empty listed packs are placeholders, not errors or active factory packs.
-    # Keep their pack-order entries so they become active when scenes are added.
-    active_order = []
-    for name in ordered:
-        path = repo / "packs" / f"{name}.txt"
-        if path.is_file() and is_unpopulated_placeholder(path.read_text(encoding="utf-8-sig")):
-            print(f"EMPTY PACK SKIPPED: {name}")
-            continue
-        active_order.append(name)
-    ordered = active_order
-    wanted.intersection_update(ordered)
-
     published = published_packs(repo / "factory" / "index.txt")
     published_names = {name for _pack_id, _count, name in published}
     # A deleted source file is a valid change: remove it from the active
@@ -268,6 +191,11 @@ def sync(repo: Path, *, before: str | None = None,
     removed = published_names - set(ordered)
     if manual_packs is None:
         wanted.difference_update(removed)
+        # New files in packs/ are not automatically listed in any edition.
+        unlisted = wanted - set(ordered)
+        if unlisted:
+            print('UNLISTED PACK CHANGES IGNORED BY NUMBERED FACTORY: ' + ', '.join(sorted(unlisted)))
+        wanted.intersection_update(set(ordered))
     unknown = wanted - set(ordered)
     if unknown:
         raise ValueError(f"Changed pack(s) not listed in pack-order.txt: {sorted(unknown)}")
@@ -286,14 +214,6 @@ def sync(repo: Path, *, before: str | None = None,
     )
     next_id = max((int(value) for value in reserved_ids), default=-1) + 1
     pack_ids = {name: pack_id for name, (pack_id, _count) in published_by_name.items()}
-    # Reuse an empty/retired pack's old ID when it is populated again.
-    for path in (repo / "factory" / "indexes").glob("[0-9][0-9][0-9].txt"):
-        lines = path.read_text(encoding="utf-8-sig").splitlines()
-        if lines and lines[0].startswith(f"BOXPACK=1|{path.stem}|"):
-            old_name = lines[0].split("|", 2)[2]
-            if old_name not in pack_ids and old_name in ordered:
-                pack_ids[old_name] = path.stem
-                wanted.add(old_name)
     for name in ordered:
         if name not in pack_ids:
             if next_id > 999:

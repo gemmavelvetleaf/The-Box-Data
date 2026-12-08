@@ -1,32 +1,58 @@
-name: Build named factory (parallel)
+name: Update named factory
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'packs/**'
+      - 'pack-order.txt'
+      - 'tools/build_named_factory.py'
+      - 'tools/build_factory_catalogue.py'
+      - 'tools/split_box_packs.py'
+      - '.github/workflows/build-named-factory.yml'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-named-factory-main
+  cancel-in-progress: false
+
 jobs:
-  build-named:
+  update:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out main
         uses: actions/checkout@v4
         with:
+          ref: main
+          fetch-depth: 0
           persist-credentials: true
 
-      - name: Generate named scene files
-        run: python3 tools/build_named_factory.py --source .
-
-      - name: Commit named files alongside numbered factory
+      - name: Build and publish named scenes from source packs
         shell: bash
         run: |
-          git add -- factory-named/
-          if git diff --cached --quiet; then
-            echo "Named scene files are already up to date."
-            exit 0
-          fi
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Build parallel named factory scene files"
-          git push
+          # The numbered factory workflow might push at nearly the same time.
+          # Refresh to latest main and regenerate from that source on every retry.
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main
+            python3 tools/build_named_factory.py --source .
+            git add -A -- factory-named/
+            if git diff --cached --quiet; then
+              echo "Named factory already up to date."
+              exit 0
+            fi
+            git commit -m "Update named factory from source packs"
+            if git push origin HEAD:main; then
+              echo "Named factory published."
+              exit 0
+            fi
+            echo "Concurrent push detected; refreshing and retrying ($attempt/5)"
+          done
+          echo "Unable to publish named factory after concurrent updates."
+          exit 1

@@ -1,26 +1,25 @@
 #!/usr/bin/env python3
-"""Publish a human-readable scene tree alongside (never instead of) factory/.
+"""Build the named online factory directly from packs/*.txt and pack-order.txt.
 
-Read the *published* numbered files, so online-only refinements survive exactly.
-Outputs factory-named/packs.txt, factory-named/indexes/<pack>.txt,
-and factory-named/scenes/<pack>/<scene>.txt.
-Existing factory/ is never written, deleted, or renamed.
-
-Usage: python3 tools/build_named_factory.py --source .
+No dependency on factory/, numbered scene IDs, or the legacy publisher.
+Output: factory-named/packs.txt, indexes/<pack>.txt, scenes/<pack>/<scene>.txt.
+Run: python3 tools/build_named_factory.py --source .
 """
 from __future__ import annotations
+
 import argparse
 from pathlib import Path
-import re
 import unicodedata
 
-# Encode only filesystem-unsafe characters. Ordinary names remain readable,
-# including spaces, ampersands, and Unicode. ~ is escaped to avoid collisions.
+from build_factory_catalogue import packs_in_order, read_scenes
+from split_box_packs import is_unpopulated_placeholder
+
 _BAD = set('<>:"/\\|?*%~')
 _WINDOWS_RESERVED = {"CON", "PRN", "AUX", "NUL", *(f"COM{i}" for i in range(1, 10)), *(f"LPT{i}" for i in range(1, 10))}
 
 
 def file_stem(name: str) -> str:
+    """Match the filename mapping already used by v10m's named reader."""
     if not name or name in ('.', '..') or '\x00' in name:
         raise ValueError(f"Invalid name {name!r}")
     out = ''.join(f'~{ord(c):X}~' if c in _BAD or ord(c) < 32 else c for c in name)
@@ -40,68 +39,89 @@ def unique_stems(names: list[str], context: str) -> list[str]:
     return stems
 
 
-def parse_index(path: Path, header: str, row_tag: str) -> list[tuple[str, str]]:
-    lines = path.read_text(encoding='utf-8-sig').splitlines()
-    if not lines or not lines[0].startswith(header):
-        raise ValueError(f'Unexpected index header: {path}')
-    rows = []
-    for line in lines[1:]:
-        if not line.strip():
-            continue
-        if row_tag == 'PACK':
-            pieces = line.split('|', 3)
-            if len(pieces) != 4 or pieces[0] != row_tag or not re.fullmatch(r'\d{3}', pieces[1]) or not pieces[2].isdigit():
-                raise ValueError(f'Malformed pack row in {path}: {line!r}')
-            rows.append((pieces[1], pieces[3]))
-        else:
-            pieces = line.split('|', 2)
-            if len(pieces) != 3 or pieces[0] != row_tag or not re.fullmatch(r'\d{3}', pieces[1]):
-                raise ValueError(f'Malformed scene row in {path}: {line!r}')
-            rows.append((pieces[1], pieces[2]))
-    return rows
-
-
 def build(source: Path, dest: Path) -> dict[str, int]:
     source, dest = source.resolve(), dest.resolve()
-    if dest == source / 'factory' or dest.is_relative_to(source / 'factory'):
-        raise ValueError('Refusing to write inside the numbered factory directory')
-    if dest == source / 'packs' or dest.is_relative_to(source / 'packs'):
-        raise ValueError('Refusing to write inside the source packs directory')
     if dest == source or source.is_relative_to(dest):
-        raise ValueError('Destination must be a dedicated directory')
-    factory = source / 'factory'
-    packs = parse_index(factory / 'index.txt', 'BOXFACTORY=1', 'PACK')
-    pack_stems = unique_stems([name for _, name in packs], 'packs')
+        raise ValueError('Output must be a dedicated directory')
+    for original in ('packs', 'factory'):
+        protected = source / original
+        if dest == protected or dest.is_relative_to(protected):
+            raise ValueError(f'Refusing to write inside {original}/')
+
+    # Pack order files control catalogue visibility/order only, not publishing.
+    standard = packs_in_order(source)
+    edition_orders = {}
+    for edition_path in sorted(source.glob('pack-order-*.txt')):
+        edition = edition_path.stem[len('pack-order-'):]
+        if not edition or not edition.isascii() or not all(c.isalnum() or c in '-_' for c in edition):
+            raise ValueError(f'Invalid edition list name: {edition_path.name}')
+        entries = []
+        for raw in edition_path.read_text(encoding='utf-8-sig').splitlines():
+            entry = raw.strip()
+            if entry and not entry.startswith('#') and entry not in entries:
+                entries.append(entry)
+        edition_orders[edition] = entries
+    # Publish every actual scene pack, including packs not listed in any edition.
+    # Pack-order files control visibility/order only; they never control which
+    # available source scene files get published.
+    available: list[tuple[str, list[tuple[str, str]]]] = []
+    for path in sorted((source / 'packs').glob('*.txt'), key=lambda p: p.name.casefold()):
+        name = path.stem
+        content = path.read_text(encoding='utf-8-sig')
+        if is_unpopulated_placeholder(content):
+            continue
+        # A report or maintenance file isn't a scene pack.
+        first = next((line.strip() for line in content.splitlines() if line.strip() and not line.lstrip().startswith('#')), '')
+        if not first.startswith('['):
+            continue
+        scenes = read_scenes(path)
+        if scenes:
+            available.append((name, scenes))
+
+    if not available:
+        raise ValueError('No populated source packs')
+    pack_stems = unique_stems([name for name, _ in available], 'packs')
     plan: dict[Path, bytes] = {}
-    pack_rows: list[str] = []
     total = 0
-    for (pack_id, name), p_stem in zip(packs, pack_stems):
-        scenes = parse_index(factory / 'indexes' / f'{pack_id}.txt', 'BOXPACK=1', 'SCENE')
-        scene_stems = unique_stems([label for _, label in scenes], f'pack {name}')
-        pack_rows.append(name)
-        index_rows: list[str] = []
-        for (slot, label), s_stem in zip(scenes, scene_stems):
-            src = factory / 'scenes' / pack_id / f'{slot}.txt'
-            if not src.is_file():
-                raise ValueError(f'Missing published scene: {src}')
-            data = src.read_bytes()
-            if not data.decode('utf-8-sig').lstrip('\ufeff').startswith(f'[{label}]'):
-                raise ValueError(f'Scene label/body mismatch: {src} ({label})')
-            index_rows.append(label)
-            plan[dest / 'scenes' / p_stem / f'{s_stem}.txt'] = data
+    for (name, scenes), p_stem in zip(available, pack_stems):
+        scene_names = [label for label, _ in scenes]
+        scene_stems = unique_stems(scene_names, f'pack {name}')
+        plan[dest / 'indexes' / f'{p_stem}.txt'] = ('\n'.join(scene_names) + '\n').encode('utf-8')
+        for (_, body), s_stem in zip(scenes, scene_stems):
+            plan[dest / 'scenes' / p_stem / f'{s_stem}.txt'] = body.encode('utf-8')
             total += 1
-        plan[dest / 'indexes' / f'{p_stem}.txt'] = ('\n'.join(index_rows) + '\n').encode('utf-8')
-    plan[dest / 'packs.txt'] = ('\n'.join(pack_rows) + '\n').encode('utf-8')
-    # Complete preparation before writing any output. Existing matching files
-    # are left alone; no deletes, including prior names retained for recovery.
+    names_available = {name for name, _ in available}
+    for list_name, names in [('pack-order.txt', standard), *[(f'pack-order-{edition}.txt', entries) for edition, entries in edition_orders.items()]]:
+        missing = [name for name in names if name not in names_available]
+        if missing:
+            print(f'NOT PUBLISHED IN {list_name}: {", ".join(missing)} (missing or empty source pack)')
+    plan[dest / 'packs.txt'] = ('\n'.join(name for name in standard if name in names_available) + '\n').encode('utf-8')
+    for edition, entries in edition_orders.items():
+        # The edition is an additional catalogue, not a second scene store.
+        names = [name for name in entries if name in names_available]
+        plan[dest / 'editions' / f'{edition}.txt'] = ('\n'.join(names) + ('\n' if names else '')).encode('utf-8')
+
+    # Complete preparation before writing. Remove only obsolete generated .txt
+    # files under factory-named/ after output is successfully prepared.
     changed = 0
-    for target, data in plan.items():
-        if not target.is_file() or target.read_bytes() != data:
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_bytes(data)
+    for path, body in plan.items():
+        if not path.is_file() or path.read_bytes() != body:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(body)
             changed += 1
-    result = {'packs': len(packs), 'scenes': total, 'changed': changed}
-    print(f"NAMED FACTORY: {result['packs']} packs, {result['scenes']} scenes, {changed} files written; numbered factory untouched")
+    removed = 0
+    for subfolder in ('indexes', 'scenes', 'editions'):
+        target_root = dest / subfolder
+        if target_root.exists():
+            for path in target_root.rglob('*.txt'):
+                if path not in plan:
+                    path.unlink()
+                    removed += 1
+            for folder in sorted((p for p in target_root.rglob('*') if p.is_dir()), key=lambda p: len(p.parts), reverse=True):
+                if not any(folder.iterdir()):
+                    folder.rmdir()
+    result = {'packs': len(available), 'scenes': total, 'changed': changed, 'removed': removed}
+    print(f"NAMED FACTORY: {result['packs']} packs, {total} scenes, {changed} files updated, {removed} obsolete files removed; factory/ untouched")
     return result
 
 

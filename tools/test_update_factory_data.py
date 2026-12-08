@@ -46,42 +46,6 @@ class AutoSyncTests(unittest.TestCase):
         self.root = Path(self.temp.name)
         make_repo(self.root)
 
-    def test_initial_catalogue_ignores_empty_listed_pack(self):
-        (self.root / "packs" / "New 1.txt").write_text("# reserved\n")
-        (self.root / "pack-order.txt").write_text("Patterns 3\nNew 1\nAnimations\n")
-        build(self.root, self.root / "empty-stage", None)
-        text = (self.root / "empty-stage" / "index.txt").read_text()
-        self.assertNotIn("New 1", text)
-        self.assertIn("PACK|002|1|Animations", text)
-
-    def test_listed_empty_pack_does_not_block_sync_or_reuse_id(self):
-        before = git(self.root, "rev-parse", "HEAD")
-        (self.root / "packs" / "New 1.txt").write_text("# reserved for future scenes\n")
-        (self.root / "pack-order.txt").write_text("Patterns 3\nNew 1\nAnimations\n")
-        git(self.root, "add", ".")
-        git(self.root, "commit", "-q", "-m", "reserve empty pack")
-        sync(self.root, before=before)
-        self.assertNotIn("New 1", (self.root / "factory" / "index.txt").read_text())
-        self.assertIn("PACK|001|1|Animations", (self.root / "factory" / "index.txt").read_text())
-        before = git(self.root, "rev-parse", "HEAD")
-        (self.root / "packs" / "New 1.txt").write_text(body("First Scene"))
-        git(self.root, "add", ".")
-        git(self.root, "commit", "-q", "-m", "fill pack")
-        sync(self.root, before=before)
-        self.assertIn("PACK|002|1|New 1", (self.root / "factory" / "index.txt").read_text())
-        before = git(self.root, "rev-parse", "HEAD")
-        (self.root / "packs" / "New 1.txt").write_text("# temporarily empty\n")
-        git(self.root, "add", ".")
-        git(self.root, "commit", "-q", "-m", "empty existing pack")
-        sync(self.root, before=before)
-        self.assertNotIn("New 1", (self.root / "factory" / "index.txt").read_text())
-        before = git(self.root, "rev-parse", "HEAD")
-        (self.root / "packs" / "New 1.txt").write_text(body("Restored Scene"))
-        git(self.root, "add", ".")
-        git(self.root, "commit", "-q", "-m", "refill pack")
-        sync(self.root, before=before)
-        self.assertIn("PACK|002|1|New 1", (self.root / "factory" / "index.txt").read_text())
-
     def test_push_updates_only_modified_scene_slots(self):
         # Imagine a published scene was hand-tuned on GitHub. A later edit to
         # another scene in the same source pack must not erase that tuning.
@@ -182,25 +146,27 @@ class AutoSyncTests(unittest.TestCase):
         self.assertIn("People%20Machine.gif?title=Old%20Version|2|2", published)
         self.assertIn("<0.3,0.3,0.3>|1|1", published)
 
-    def test_auto_registers_complete_new_packs_in_natural_order(self):
-        before = (self.root / "pack-order.txt").read_text()
+    def test_unlisted_packs_never_auto_register(self):
+        before = (self.root / "pack-order.txt").read_bytes()
         for number in (10, 2, 1):
-            (self.root / "packs" / f"New Textures {number}.txt").write_text(
-                body(f"Texture-{number}")
-            )
-        registered = register_new_packs(self.root)
-        self.assertEqual(registered, ["New Textures 1", "New Textures 2", "New Textures 10"])
-        self.assertEqual(
-            (self.root / "pack-order.txt").read_text(),
-            before + "New Textures 1\nNew Textures 2\nNew Textures 10\n",
-        )
-        self.assertEqual(register_new_packs(self.root), [])  # no duplicate append
-        build_chunks(self.root)  # the next workflow step sees all the new packs
+            (self.root / "packs" / f"New Textures {number}.txt").write_text(body(f"Texture-{number}"))
+        self.assertEqual(register_new_packs(self.root), [])
+        self.assertEqual((self.root / "pack-order.txt").read_bytes(), before)
         sync(self.root, before=git(self.root, "rev-parse", "HEAD"))
-        lines = (self.root / "factory" / "index.txt").read_text()
-        self.assertIn("PACK|002|1|New Textures 1", lines)
-        self.assertIn("PACK|003|1|New Textures 2", lines)
-        self.assertIn("PACK|004|1|New Textures 10", lines)
+        self.assertNotIn('New Textures', (self.root/'factory/index.txt').read_text())
+        (self.root/'pack-order.txt').write_text(before.decode() + 'New Textures 2\n')
+        sync(self.root, before=git(self.root, "rev-parse", "HEAD"))
+        self.assertIn('New Textures 2', (self.root/'factory/index.txt').read_text())
+
+    def test_unlisted_pack_push_does_not_block_legacy_publisher(self):
+        before = git(self.root, "rev-parse", "HEAD")
+        (self.root / "packs" / "Fluffy Special.txt").write_text(body("Fluffy One"))
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-q", "-m", "unlisted pack")
+        self.assertEqual(register_new_packs(self.root), [])
+        result = sync(self.root, before=before)
+        self.assertEqual(result["scenes"], 0)
+        self.assertNotIn("Fluffy Special", (self.root / "factory" / "index.txt").read_text())
 
     def test_miscellaneous_reports_cannot_register_or_trigger_updates(self):
         order_file = self.root / "pack-order.txt"
@@ -229,8 +195,7 @@ class AutoSyncTests(unittest.TestCase):
         order_file = self.root / "pack-order.txt"
         existing = order_file.read_bytes()
         (self.root / "packs" / "Bad Draft.txt").write_text("[Unfinished]\nF=not-a-uuid\n")
-        with self.assertRaisesRegex(ValueError, "panel requires 7"):
-            register_new_packs(self.root)
+        self.assertEqual(register_new_packs(self.root), [])
         self.assertEqual(order_file.read_bytes(), existing)
 
     def test_empty_reserved_pack_is_not_auto_registered(self):
@@ -240,17 +205,13 @@ class AutoSyncTests(unittest.TestCase):
         self.assertEqual(register_new_packs(self.root), [])
         self.assertNotIn("Future Pack", (self.root / "pack-order.txt").read_text())
 
-    def test_auto_registration_accepts_more_than_32_packs(self):
+    def test_unlisted_files_are_not_registered_even_in_bulk(self):
         order_file = self.root / "pack-order.txt"
+        existing = order_file.read_bytes()
         for number in range(31):
             (self.root / "packs" / f"New {number:02}.txt").write_text(body(f"Scene-{number}"))
-        registered = register_new_packs(self.root)
-        self.assertEqual(registered, [f"New {number:02}" for number in range(31)])
-        ordered = order_file.read_text().splitlines()
-        self.assertEqual(len(ordered), 33)
-        self.assertEqual(ordered[:2], ["Patterns 3", "Animations"])
-        self.assertEqual(ordered[2:], registered)
-        self.assertEqual(register_new_packs(self.root), [])  # second run is safe
+        self.assertEqual(register_new_packs(self.root), [])
+        self.assertEqual(order_file.read_bytes(), existing)
 
     def test_26_pack_catalogue_uses_two_small_v9l_pages(self):
         entries = [f"PACK|{i:03}|1|Pack {i:02}" for i in range(26)]
@@ -278,10 +239,12 @@ class AutoSyncTests(unittest.TestCase):
         )
         self.assertEqual(sync(self.root, before=before)["files"], 0)
 
-    def test_full_auto_registration_updates_paged_catalogue(self):
+    def test_manually_listed_packs_update_paged_catalogue(self):
         for i in range(24):
             (self.root / "packs" / f"Extra {i:02}.txt").write_text(body(f"Scene-{i}"))
-        self.assertEqual(len(register_new_packs(self.root)), 24)
+        self.assertEqual(register_new_packs(self.root), [])
+        order=self.root/'pack-order.txt'
+        order.write_text(order.read_text()+''.join(f'Extra {i:02}\n' for i in range(24)))
         sync(self.root, before=git(self.root, "rev-parse", "HEAD"))
         self.assertEqual(
             (self.root / "factory" / "catalog.txt").read_text(),

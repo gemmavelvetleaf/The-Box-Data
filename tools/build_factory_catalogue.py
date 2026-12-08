@@ -19,7 +19,7 @@ import argparse
 from pathlib import Path
 import re
 
-from split_box_packs import URL_PANEL, check_graphics_url, is_unpopulated_placeholder
+from split_box_packs import URL_PANEL, check_graphics_url
 
 REQUIRED = {"F", "C", "W1", "W2", "W3", "W4"}
 HEADER = re.compile(r"^\[([^\[\]\r\n]+)\]$")
@@ -114,11 +114,7 @@ def build(source: Path, output: Path, selection: list[str] | None) -> dict[str, 
     totals = {"packs": 0, "scenes": 0}
     for index, name in ordered_selection:
         pack_id = f"{index:03d}"
-        pack_file = source / "packs" / f"{name}.txt"
-        if is_unpopulated_placeholder(pack_file.read_text(encoding="utf-8-sig")):
-            print(f"EMPTY PACK SKIPPED: {name}")
-            continue
-        scenes = read_scenes(pack_file)
+        scenes = read_scenes(source / "packs" / f"{name}.txt")
         if len(scenes) > 999:
             raise ValueError(f"Pack {name}: more than 999 entries")
         pack_lines = [f"BOXPACK=1|{pack_id}|{name}"]
