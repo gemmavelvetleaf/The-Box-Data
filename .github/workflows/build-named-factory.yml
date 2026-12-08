@@ -6,6 +6,7 @@ on:
     paths:
       - 'packs/**'
       - 'pack-order.txt'
+      - 'pack-order-*.txt'
       - 'tools/build_named_factory.py'
       - 'tools/build_factory_catalogue.py'
       - 'tools/split_box_packs.py'
@@ -18,7 +19,6 @@ permissions:
 concurrency:
   group: update-named-factory-main
   cancel-in-progress: false
-
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -29,7 +29,6 @@ jobs:
           ref: main
           fetch-depth: 0
           persist-credentials: true
-
       - name: Build and publish named scenes from source packs
         shell: bash
         run: |
