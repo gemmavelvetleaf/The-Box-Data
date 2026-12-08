@@ -1,0 +1,32 @@
+name: Build named factory (parallel)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-named:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Generate named scene files
+        run: python3 tools/build_named_factory.py --source .
+
+      - name: Commit named files alongside numbered factory
+        shell: bash
+        run: |
+          git add -- factory-named/
+          if git diff --cached --quiet; then
+            echo "Named scene files are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Build parallel named factory scene files"
+          git push
