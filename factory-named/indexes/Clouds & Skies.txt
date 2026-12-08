@@ -1,0 +1,41 @@
+BOXPACKNAMED=1|Clouds & Skies
+SCENE|Heavens Door-403|Heavens Door-403
+SCENE|Dramatic clouds-490|Dramatic clouds-490
+SCENE|Dark Orange Sunset-209|Dark Orange Sunset-209
+SCENE|Sky Citrus Road|Sky Citrus Road
+SCENE|Clouds-Lightning|Clouds-Lightning
+SCENE|Large Storm Clouds|Large Storm Clouds
+SCENE|Orange Sunshine|Orange Sunshine
+SCENE|Pastel Sky|Pastel Sky
+SCENE|Pink Clouds|Pink Clouds
+SCENE|Pink-clouds-87|Pink-clouds-87
+SCENE|Puffy Clouds|Puffy Clouds
+SCENE|Fluffy Clouds-956|Fluffy Clouds-956
+SCENE|Sky-7218|Sky-7218
+SCENE|Sky-345|Sky-345
+SCENE|Clouds-147|Clouds-147
+SCENE|Clouds-842|Clouds-842
+SCENE|Clouds-951|Clouds-951
+SCENE|Clouds-834|Clouds-834
+SCENE|Clouds-940|Clouds-940
+SCENE|Clouds-272|Clouds-272
+SCENE|Clouds-3830|Clouds-3830
+SCENE|Clouds-500|Clouds-500
+SCENE|Sunset-206|Sunset-206
+SCENE|Pastel Sunset|Pastel Sunset
+SCENE|Evening Road|Evening Road
+SCENE|Farm Field|Farm Field
+SCENE|Firey Sunset|Firey Sunset
+SCENE|Big Fluffy Blue Clouds|Big Fluffy Blue Clouds
+SCENE|Misty_puresky|Misty_puresky
+SCENE|Partly|Partly
+SCENE|Partly 2|Partly 2
+SCENE|Mud_road_puresky|Mud_road_puresky
+SCENE|Overcast_puresky|Overcast_puresky
+SCENE|Sky-833|Sky-833
+SCENE|Sky-713|Sky-713
+SCENE|Sunset-368|Sunset-368
+SCENE|Clouds-192|Clouds-192
+SCENE|Cloudy-205|Cloudy-205
+SCENE|Purple Clouds|Purple Clouds
+SCENE|Sunset-164|Sunset-164

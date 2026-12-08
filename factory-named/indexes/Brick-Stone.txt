@@ -1,0 +1,32 @@
+BOXPACKNAMED=1|Brick-Stone
+SCENE|Long Bricks|Long Bricks
+SCENE|Aged Brick-184|Aged Brick-184
+SCENE|Block Wall-18|Block Wall-18
+SCENE|Brick Patio at Night|Brick Patio at Night
+SCENE|Red Brick Wall|Red Brick Wall
+SCENE|Brick-110|Brick-110
+SCENE|Brick-wall-191|Brick-wall-191
+SCENE|Bricks-184|Bricks-184
+SCENE|Red-brick-354|Red-brick-354
+SCENE|Stone Wall Packed|Stone Wall Packed
+SCENE|Green Blue Brick|Green Blue Brick
+SCENE|Graystone Room|Graystone Room
+SCENE|Stone Wall Tiles|Stone Wall Tiles
+SCENE|Outdoor White Brick|Outdoor White Brick
+SCENE|TR Outdoor White Brick|TR Outdoor White Brick
+SCENE|Drachenfels_cellar|Drachenfels_cellar
+SCENE|Monkstown_castle|Monkstown_castle
+SCENE|Smelting tower interior|Smelting tower interior
+SCENE|Stone backyard fence|Stone backyard fence
+SCENE|Gray Coarse Brick|Gray Coarse Brick
+SCENE|Stone Walls|Stone Walls
+SCENE|Glass Blocks|Glass Blocks
+SCENE|Glass Blocks 2|Glass Blocks 2
+SCENE|Gray Brick|Gray Brick
+SCENE|Lit Brick|Lit Brick
+SCENE|Old Red Brick|Old Red Brick
+SCENE|White Bricks|White Bricks
+SCENE|Dark Brick Tile|Dark Brick Tile
+SCENE|Stones|Stones
+SCENE|Wall-830|Wall-830
+SCENE|Window-720|Window-720

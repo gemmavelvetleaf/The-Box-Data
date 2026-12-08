@@ -1,0 +1,55 @@
+BOXPACKNAMED=1|Seasonal
+SCENE|Autumn-826|Autumn-826
+SCENE|Autumn-82|Autumn-82
+SCENE|Autumn Leaves|Autumn Leaves
+SCENE|Autumn Leaves 2|Autumn Leaves 2
+SCENE|Autumn Leaves 3|Autumn Leaves 3
+SCENE|Fall Leaves|Fall Leaves
+SCENE|Autumn-699|Autumn-699
+SCENE|Christmas Banner|Christmas Banner
+SCENE|Christmas Tree-293|Christmas Tree-293
+SCENE|Snow Trees-102|Snow Trees-102
+SCENE|Birthday-183|Birthday-183
+SCENE|Background-68|Background-68
+SCENE|Christmas Cards|Christmas Cards
+SCENE|Christmas-Trees|Christmas-Trees
+SCENE|Christmas-30|Christmas-30
+SCENE|Christmas-47|Christmas-47
+SCENE|Christmas-68|Christmas-68
+SCENE|Christmas-764|Christmas-764
+SCENE|Christmas-586|Christmas-586
+SCENE|Christmas-761|Christmas-761
+SCENE|Christmas-10|Christmas-10
+SCENE|Christmas-98|Christmas-98
+SCENE|Christmas-156|Christmas-156
+SCENE|Christmas-186|Christmas-186
+SCENE|Christmas-293|Christmas-293
+SCENE|Christmas-38|Christmas-38
+SCENE|Christmas-678|Christmas-678
+SCENE|Christmas-928|Christmas-928
+SCENE|Christmas-993|Christmas-993
+SCENE|Christmas-91|Christmas-91
+SCENE|Christmas-balls|Christmas-balls
+SCENE|Decorations-388|Decorations-388
+SCENE|Greeting-card|Greeting-card
+SCENE|Fall-747|Fall-747
+SCENE|Moon-31|Moon-31
+SCENE|Easter-eggs|Easter-eggs
+SCENE|Festive-Season|Festive-Season
+SCENE|Halloween-55|Halloween-55
+SCENE|Halloween-170|Halloween-170
+SCENE|Nature-46|Nature-46
+SCENE|Presents-19|Presents-19
+SCENE|Pumpkins-457|Pumpkins-457
+SCENE|Snowflake-83|Snowflake-83
+SCENE|Snowmen-84|Snowmen-84
+SCENE|Santa-47|Santa-47
+SCENE|Winter-46|Winter-46
+SCENE|Easter-316|Easter-316
+SCENE|Easter-1237|Easter-1237
+SCENE|Easter-1238|Easter-1238
+SCENE|Easter-951|Easter-951
+SCENE|Easter-eggs-61|Easter-eggs-61
+SCENE|Easter-216|Easter-216
+SCENE|Easter-312|Easter-312
+SCENE|Eggs-124|Eggs-124

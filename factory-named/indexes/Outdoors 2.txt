@@ -1,0 +1,12 @@
+BOXPACKNAMED=1|Outdoors 2
+SCENE|Behind Everest|Behind Everest
+SCENE|Barnaslingan|Barnaslingan
+SCENE|Bloem Hill 3|Bloem Hill 3
+SCENE|blue_grotto|blue_grotto
+SCENE|Grassy Hill-217|Grassy Hill-217
+SCENE|Snowy Forest-68|Snowy Forest-68
+SCENE|Bryanston Park|Bryanston Park
+SCENE|Snow-386|Snow-386
+SCENE|Boardwalk-636|Boardwalk-636
+SCENE|Wooden-table-101|Wooden-table-101
+SCENE|Ocean-18|Ocean-18
