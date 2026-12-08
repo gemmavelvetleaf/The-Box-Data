@@ -1,4 +1,0 @@
-BOXPACKNAMED=1|Animations
-SCENE|TR People Machine|TR People Machine
-SCENE|See Saws|See Saws
-SCENE|A Mind|A Mind

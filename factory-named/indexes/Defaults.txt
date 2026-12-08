@@ -1,5 +1,0 @@
-BOXPACKNAMED=1|Defaults
-SCENE|Transparent|Transparent
-SCENE|Green Screen w-Markers|Green Screen w-Markers
-SCENE|Black|Black
-SCENE|White|White
