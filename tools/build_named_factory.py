@@ -2,7 +2,9 @@
 """Build the named online factory directly from packs/*.txt and pack-order.txt.
 
 No dependency on factory/, numbered scene IDs, or the legacy publisher.
-Output: factory-named/packs.txt, indexes/<pack>.txt, scenes/<pack>/<scene>.txt.
+Output: factory-named/packs.txt, indexes/<pack>.txt, scenes/<pack>/<scene>.txt,
+plus notecards/<pack>.txt for copy/paste into Second Life. The online
+factory files retain their existing formats and paths.
 Run: python3 tools/build_named_factory.py --source .
 """
 from __future__ import annotations
@@ -37,6 +39,42 @@ def unique_stems(names: list[str], context: str) -> list[str]:
             raise ValueError(f'{context}: filename collision: {seen[key]!r} and {name!r}')
         seen[key] = name
     return stems
+
+
+# Second Life UUID notecard reader's headerless, indexed pack format.
+# Each index entry points to an absolute zero-based notecard line number.
+# This is ADDITIONAL output, never a replacement for the online scene files.
+MAX_NOTECARD_SCENES = 54
+MAX_NOTECARD_BYTES = 60_000  # Matches the v10r notecard builder's safety limit.
+
+
+def combined_notecard(scenes: list[tuple[str, str]], pack_name: str) -> bytes:
+    """Combine the online publisher's already-validated scene texts into one
+    ready-to-paste v10r pack notecard: Scene|Offset, DATA, scene records.
+
+    The scene bodies are exactly those written to factory-named/scenes/,
+    not separately re-parsed or independently generated.
+    """
+    if not 1 <= len(scenes) <= MAX_NOTECARD_SCENES:
+        raise ValueError(f'{pack_name}: notecard needs 1-{MAX_NOTECARD_SCENES} scenes, got {len(scenes)}')
+    index: list[str] = []
+    data_lines: list[str] = []
+    expected: list[tuple[str, int]] = []
+    base = len(scenes) + 1  # N index lines + the DATA separator.
+    for name, body in scenes:
+        offset = base + len(data_lines)
+        index.append(f'{name}|{offset}')
+        expected.append((name, offset))
+        data_lines.extend(body.splitlines())
+    result_lines = index + ['DATA'] + data_lines
+    for name, offset in expected:
+        if result_lines[offset] != f'[{name}]':
+            raise ValueError(f'{pack_name}: invalid offset for scene {name!r}')
+    output = ('\n'.join(result_lines) + '\n').encode('utf-8')
+    if len(output) > MAX_NOTECARD_BYTES:
+        raise ValueError(f'{pack_name}: combined notecard {len(output):,} bytes exceeds '
+                         f'{MAX_NOTECARD_BYTES:,}-byte safety limit')
+    return output
 
 
 def build(source: Path, dest: Path) -> dict[str, int]:
@@ -87,6 +125,12 @@ def build(source: Path, dest: Path) -> dict[str, int]:
         scene_names = [label for label, _ in scenes]
         scene_stems = unique_stems(scene_names, f'pack {name}')
         plan[dest / 'indexes' / f'{p_stem}.txt'] = ('\n'.join(scene_names) + '\n').encode('utf-8')
+        # A complete local UUID pack, ready to copy into one SL notecard.
+        # A noncompliant local notecard must not block valid online publishing.
+        try:
+            plan[dest / 'notecards' / f'{p_stem}.txt'] = combined_notecard(scenes, name)
+        except ValueError as exc:
+            print(f'NOTECARD SKIPPED: {exc} (online publishing continues)')
         for (_, body), s_stem in zip(scenes, scene_stems):
             plan[dest / 'scenes' / p_stem / f'{s_stem}.txt'] = body.encode('utf-8')
             total += 1
@@ -110,7 +154,7 @@ def build(source: Path, dest: Path) -> dict[str, int]:
             path.write_bytes(body)
             changed += 1
     removed = 0
-    for subfolder in ('indexes', 'scenes', 'editions'):
+    for subfolder in ('indexes', 'scenes', 'editions', 'notecards'):
         target_root = dest / subfolder
         if target_root.exists():
             for path in target_root.rglob('*.txt'):
