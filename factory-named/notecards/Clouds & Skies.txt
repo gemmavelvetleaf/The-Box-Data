@@ -1,43 +1,42 @@
-Heavens Door-403|41
-Dramatic clouds-490|48
-Dark Orange Sunset-209|55
-Sky Citrus Road|62
-Clouds-Lightning|69
-Large Storm Clouds|76
-Orange Sunshine|83
-Pastel Sky|90
-Pink Clouds|97
-Pink-clouds-87|104
-Puffy Clouds|111
-Fluffy Clouds-956|118
-Sky-7218|125
-Sky-345|132
-Clouds-147|139
-Clouds-842|146
-Clouds-951|153
-Clouds-834|160
-Clouds-940|167
-Clouds-272|174
-Clouds-3830|181
-Clouds-500|188
-Sunset-206|195
-Pastel Sunset|202
-Evening Road|209
-Farm Field|216
-Firey Sunset|223
-Big Fluffy Blue Clouds|230
-Misty_puresky|237
-Partly|244
-Partly 2|251
-Mud_road_puresky|258
-Overcast_puresky|265
-Sky-833|272
-Sky-713|279
-Sunset-368|286
-Clouds-192|293
-Cloudy-205|300
-Purple Clouds|307
-Sunset-164|314
+Heavens Door-403|40
+Dramatic clouds-490|47
+Dark Orange Sunset-209|54
+Sky Citrus Road|61
+Clouds-Lightning|68
+Large Storm Clouds|75
+Orange Sunshine|82
+Pastel Sky|89
+Pink Clouds|96
+Puffy Clouds|103
+Fluffy Clouds-956|110
+Sky-7218|117
+Sky-345|124
+Clouds-147|131
+Clouds-842|138
+Clouds-951|145
+Clouds-834|152
+Clouds-940|159
+Clouds-272|166
+Clouds-3830|173
+Clouds-500|180
+Sunset-206|187
+Pastel Sunset|194
+Evening Road|201
+Farm Field|208
+Firey Sunset|215
+Big Fluffy Blue Clouds|222
+Misty_puresky|229
+Partly|236
+Partly 2|243
+Mud_road_puresky|250
+Overcast_puresky|257
+Sky-833|264
+Sky-713|271
+Sunset-368|278
+Clouds-192|285
+Cloudy-205|292
+Purple Clouds|299
+Sunset-164|306
 DATA
 [Heavens Door-403]
 F=20e6fab4-5159-e409-9fe1-1691e79671fe|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -102,13 +101,6 @@ W1=3441af1a-cd55-69e0-e163-87002c42c6f5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=3441af1a-cd55-69e0-e163-87002c42c6f5|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=3441af1a-cd55-69e0-e163-87002c42c6f5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=3441af1a-cd55-69e0-e163-87002c42c6f5|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[Pink-clouds-87]
-F=de7aa233-8702-059d-b8ab-42d8e7c4a78e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=de7aa233-8702-059d-b8ab-42d8e7c4a78e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=de7aa233-8702-059d-b8ab-42d8e7c4a78e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=de7aa233-8702-059d-b8ab-42d8e7c4a78e|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=de7aa233-8702-059d-b8ab-42d8e7c4a78e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=de7aa233-8702-059d-b8ab-42d8e7c4a78e|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Puffy Clouds]
 F=e5072a7a-3aa9-158f-5d1d-345c2c04c2b9|<1,1,0>|<0,0,0>|3.141593|<1,1,1>|1|1
 C=5e0809d7-368c-cfab-a2ba-dd5a3774eac8|<5,10,0>|<-0.499985,0,0>|0|<1,1,1>|1|1
