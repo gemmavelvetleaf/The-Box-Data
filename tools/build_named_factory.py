@@ -79,7 +79,7 @@ def build(source: Path, dest: Path) -> dict[str, int]:
         scenes = parse_index(factory / 'indexes' / f'{pack_id}.txt', 'BOXPACK=1', 'SCENE')
         scene_stems = unique_stems([label for _, label in scenes], f'pack {name}')
         pack_rows.append(f'PACK|{name}|{p_stem}')
-        index_rows = [f'BOXPACKNAMED=1|{name}']
+        index_rows: list[str] = []
         for (slot, label), s_stem in zip(scenes, scene_stems):
             src = factory / 'scenes' / pack_id / f'{slot}.txt'
             if not src.is_file():
@@ -87,7 +87,7 @@ def build(source: Path, dest: Path) -> dict[str, int]:
             data = src.read_bytes()
             if not data.decode('utf-8-sig').lstrip('\ufeff').startswith(f'[{label}]'):
                 raise ValueError(f'Scene label/body mismatch: {src} ({label})')
-            index_rows.append(f'SCENE|{label}|{s_stem}')
+            index_rows.append(label)
             plan[dest / 'scenes' / p_stem / f'{s_stem}.txt'] = data
             total += 1
         plan[dest / 'indexes' / f'{p_stem}.txt'] = ('\n'.join(index_rows) + '\n').encode('utf-8')
