@@ -21,6 +21,7 @@ class NamedFactoryTests(unittest.TestCase):
             self.assertEqual({p.relative_to(root):p.read_bytes() for p in (root/'factory').rglob('*.txt')}, before)
             self.assertEqual(build(root, root/'factory-named')['changed'], 0)
             self.assertEqual((root/'factory-named/indexes/Fantasy & Steampunk.txt').read_text(), 'Clockwork Room\nCopper/Brass: Test\n')
+            self.assertEqual((root/'factory-named/packs.txt').read_text(), 'Fantasy & Steampunk\n')
     def test_duplicate_names_in_same_pack_block(self):
         with self.assertRaisesRegex(ValueError, 'collision'):
             from build_named_factory import unique_stems

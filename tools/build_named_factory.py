@@ -73,12 +73,12 @@ def build(source: Path, dest: Path) -> dict[str, int]:
     packs = parse_index(factory / 'index.txt', 'BOXFACTORY=1', 'PACK')
     pack_stems = unique_stems([name for _, name in packs], 'packs')
     plan: dict[Path, bytes] = {}
-    pack_rows: list[str] = ['BOXNAMED=1']
+    pack_rows: list[str] = []
     total = 0
     for (pack_id, name), p_stem in zip(packs, pack_stems):
         scenes = parse_index(factory / 'indexes' / f'{pack_id}.txt', 'BOXPACK=1', 'SCENE')
         scene_stems = unique_stems([label for _, label in scenes], f'pack {name}')
-        pack_rows.append(f'PACK|{name}|{p_stem}')
+        pack_rows.append(name)
         index_rows: list[str] = []
         for (slot, label), s_stem in zip(scenes, scene_stems):
             src = factory / 'scenes' / pack_id / f'{slot}.txt'
