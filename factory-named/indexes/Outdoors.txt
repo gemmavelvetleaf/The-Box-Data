@@ -1,38 +1,37 @@
-BOXPACKNAMED=1|Outdoors
-SCENE|Sky Hole-7860|Sky Hole-7860
-SCENE|Foggy Marsh|Foggy Marsh
-SCENE|Forest Haze|Forest Haze
-SCENE|New-years-19|New-years-19
-SCENE|Fireworks-87|Fireworks-87
-SCENE|Fireworks-18|Fireworks-18
-SCENE|On Grass|On Grass
-SCENE|Long Green Lawn|Long Green Lawn
-SCENE|Peaceful Scandanavia|Peaceful Scandanavia
-SCENE|Lake Blue Shorts|Lake Blue Shorts
-SCENE|Beachfront SL|Beachfront SL
-SCENE|Desert|Desert
-SCENE|Forest Walk|Forest Walk
-SCENE|Backlit Dark Woods|Backlit Dark Woods
-SCENE|Gray Woods|Gray Woods
-SCENE|Pool-34|Pool-34
-SCENE|Tree-927|Tree-927
-SCENE|Fog-75|Fog-75
-SCENE|Forest Set-310|Forest Set-310
-SCENE|In the Bush-224|In the Bush-224
-SCENE|Morning-mist-44|Morning-mist-44
-SCENE|Snow-601|Snow-601
-SCENE|Pagoda-47|Pagoda-47
-SCENE|Trees-817|Trees-817
-SCENE|Snow-lake-10|Snow-lake-10
-SCENE|Snowy House tree|Snowy House tree
-SCENE|New Year Tree|New Year Tree
-SCENE|Forest-372|Forest-372
-SCENE|Spooky Forest w-stars|Spooky Forest w-stars
-SCENE|TR Spooky Forest|TR Spooky Forest
-SCENE|Snow-765|Snow-765
-SCENE|Larry|Larry
-SCENE|Sheep|Sheep
-SCENE|Sheep 2|Sheep 2
-SCENE|Trevi-Fountain|Trevi-Fountain
-SCENE|Buikslotermeer|Buikslotermeer
-SCENE|Rocky Beach|Rocky Beach
+Sky Hole-7860
+Foggy Marsh
+Forest Haze
+New-years-19
+Fireworks-87
+Fireworks-18
+On Grass
+Long Green Lawn
+Peaceful Scandanavia
+Lake Blue Shorts
+Beachfront SL
+Desert
+Forest Walk
+Backlit Dark Woods
+Gray Woods
+Pool-34
+Tree-927
+Fog-75
+Forest Set-310
+In the Bush-224
+Morning-mist-44
+Snow-601
+Pagoda-47
+Trees-817
+Snow-lake-10
+Snowy House tree
+New Year Tree
+Forest-372
+Spooky Forest w-stars
+TR Spooky Forest
+Snow-765
+Larry
+Sheep
+Sheep 2
+Trevi-Fountain
+Buikslotermeer
+Rocky Beach

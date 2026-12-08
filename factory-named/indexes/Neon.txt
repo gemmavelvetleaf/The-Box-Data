@@ -1,12 +1,11 @@
-BOXPACKNAMED=1|Neon
-SCENE|BeachBar|BeachBar
-SCENE|Cocktails|Cocktails
-SCENE|GIRLS|GIRLS
-SCENE|Margaritaville|Margaritaville
-SCENE|Neon Bar|Neon Bar
-SCENE|Neon Beer|Neon Beer
-SCENE|Neon Hot Dogs|Neon Hot Dogs
-SCENE|Route 66|Route 66
-SCENE|TIki Bar|TIki Bar
-SCENE|TR TIki Bar|TR TIki Bar
-SCENE|Wet Dreams|Wet Dreams
+BeachBar
+Cocktails
+GIRLS
+Margaritaville
+Neon Bar
+Neon Beer
+Neon Hot Dogs
+Route 66
+TIki Bar
+TR TIki Bar
+Wet Dreams

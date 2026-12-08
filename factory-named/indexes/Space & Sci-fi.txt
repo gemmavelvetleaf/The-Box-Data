@@ -1,40 +1,39 @@
-BOXPACKNAMED=1|Space & Sci-fi
-SCENE|Ufo-16|Ufo-16
-SCENE|Planet-8196|Planet-8196
-SCENE|Future Road-45|Future Road-45
-SCENE|Big-bang|Big-bang
-SCENE|The Light-7036|The Light-7036
-SCENE|MARS-1|MARS-1
-SCENE|Binary-code|Binary-code
-SCENE|Matrix-173|Matrix-173
-SCENE|Circuit-744|Circuit-744
-SCENE|Constellations|Constellations
-SCENE|Scaled Circles|Scaled Circles
-SCENE|Cassiopeia-251|Cassiopeia-251
-SCENE|Milky-way-675|Milky-way-675
-SCENE|Milky-way-740|Milky-way-740
-SCENE|Space-624|Space-624
-SCENE|Stars-464|Stars-464
-SCENE|Starry-bg-199|Starry-bg-199
-SCENE|Blue Starry|Blue Starry
-SCENE|Milky-way-27|Milky-way-27
-SCENE|Starry-sky-26|Starry-sky-26
-SCENE|North-star-2|North-star-2
-SCENE|Moon Set|Moon Set
-SCENE|Moonscape|Moonscape
-SCENE|Starry-bg-257|Starry-bg-257
-SCENE|Space Art|Space Art
-SCENE|Universe-765|Universe-765
-SCENE|Planet-237|Planet-237
-SCENE|DarkStars|DarkStars
-SCENE|In the stars|In the stars
-SCENE|In the stars 2|In the stars 2
-SCENE|In The Stars 3|In The Stars 3
-SCENE|Milky Way|Milky Way
-SCENE|Northern-lights|Northern-lights
-SCENE|Sun Calendar|Sun Calendar
-SCENE|N Hemisphere-359|N Hemisphere-359
-SCENE|Disk-217|Disk-217
-SCENE|Circles-734|Circles-734
-SCENE|Sky-576|Sky-576
-SCENE|Hexagon-702|Hexagon-702
+Ufo-16
+Planet-8196
+Future Road-45
+Big-bang
+The Light-7036
+MARS-1
+Binary-code
+Matrix-173
+Circuit-744
+Constellations
+Scaled Circles
+Cassiopeia-251
+Milky-way-675
+Milky-way-740
+Space-624
+Stars-464
+Starry-bg-199
+Blue Starry
+Milky-way-27
+Starry-sky-26
+North-star-2
+Moon Set
+Moonscape
+Starry-bg-257
+Space Art
+Universe-765
+Planet-237
+DarkStars
+In the stars
+In the stars 2
+In The Stars 3
+Milky Way
+Northern-lights
+Sun Calendar
+N Hemisphere-359
+Disk-217
+Circles-734
+Sky-576
+Hexagon-702

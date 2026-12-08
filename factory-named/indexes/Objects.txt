@@ -1,31 +1,30 @@
-BOXPACKNAMED=1|Objects
-SCENE|Guitar-22|Guitar-22
-SCENE|Strings-278|Strings-278
-SCENE|Musical-446|Musical-446
-SCENE|Coins-401|Coins-401
-SCENE|Rupees|Rupees
-SCENE|Avatar-152|Avatar-152
-SCENE|Pink pussycat|Pink pussycat
-SCENE|Red-lips-44|Red-lips-44
-SCENE|Lipps Inc.|Lipps Inc.~END~
-SCENE|Lips-220|Lips-220
-SCENE|Fire-282|Fire-282
-SCENE|Yellow-cups-65|Yellow-cups-65
-SCENE|Confetti-8366|Confetti-8366
-SCENE|Confetti-9540|Confetti-9540
-SCENE|TR Confetti-722|TR Confetti-722
-SCENE|Wood-184|Wood-184
-SCENE|Wood-186|Wood-186
-SCENE|Wood-188|Wood-188
-SCENE|Leaf-101|Leaf-101
-SCENE|Rocks-8489|Rocks-8489
-SCENE|Stones-74|Stones-74
-SCENE|Vintage Score-261|Vintage Score-261
-SCENE|Wood Print-150|Wood Print-150
-SCENE|Pearls on Satin-290|Pearls on Satin-290
-SCENE|Nostalgia-416|Nostalgia-416
-SCENE|Jellyfish-462|Jellyfish-462
-SCENE|Butterflies-277|Butterflies-277
-SCENE|Chalkboard-1|Chalkboard-1
-SCENE|Blackboard-307|Blackboard-307
-SCENE|Chalkboard-49|Chalkboard-49
+Guitar-22
+Strings-278
+Musical-446
+Coins-401
+Rupees
+Avatar-152
+Pink pussycat
+Red-lips-44
+Lipps Inc.
+Lips-220
+Fire-282
+Yellow-cups-65
+Confetti-8366
+Confetti-9540
+TR Confetti-722
+Wood-184
+Wood-186
+Wood-188
+Leaf-101
+Rocks-8489
+Stones-74
+Vintage Score-261
+Wood Print-150
+Pearls on Satin-290
+Nostalgia-416
+Jellyfish-462
+Butterflies-277
+Chalkboard-1
+Blackboard-307
+Chalkboard-49

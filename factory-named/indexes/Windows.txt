@@ -1,22 +1,21 @@
-BOXPACKNAMED=1|Windows
-SCENE|TR Rustic Window|TR Rustic Window
-SCENE|Gray Ocean Window|Gray Ocean Window
-SCENE|City Skybox|City Skybox
-SCENE|City SkyBox 2|City SkyBox 2
-SCENE|City Skybox 3|City Skybox 3
-SCENE|City Skybox 4|City Skybox 4
-SCENE|Gray Window Hallway|Gray Window Hallway
-SCENE|Dark Gray w-Corner Window|Dark Gray w-Corner Window
-SCENE|Off White half windows|Off White half windows
-SCENE|TR Gray Side Window|TR Gray Side Window
-SCENE|TR Dark Gray w-Corner Window|TR Dark Gray w-Corner Window
-SCENE|White Room Wide Window|White Room Wide Window
-SCENE|TR White Room Wide Window|TR White Room Wide Window
-SCENE|Dark Tan w-window|Dark Tan w-window
-SCENE|Wide Windows|Wide Windows
-SCENE|Wide Windows 2|Wide Windows 2
-SCENE|Wide Window Flowered|Wide Window Flowered
-SCENE|Dark Gray w-Window2|Dark Gray w-Window2
-SCENE|Gray Corner Window|Gray Corner Window
-SCENE|TR Gray Corner Window|TR Gray Corner Window
-SCENE|Brick Window-484|Brick Window-484
+TR Rustic Window
+Gray Ocean Window
+City Skybox
+City SkyBox 2
+City Skybox 3
+City Skybox 4
+Gray Window Hallway
+Dark Gray w-Corner Window
+Off White half windows
+TR Gray Side Window
+TR Dark Gray w-Corner Window
+White Room Wide Window
+TR White Room Wide Window
+Dark Tan w-window
+Wide Windows
+Wide Windows 2
+Wide Window Flowered
+Dark Gray w-Window2
+Gray Corner Window
+TR Gray Corner Window
+Brick Window-484

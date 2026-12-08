@@ -1,55 +1,54 @@
-BOXPACKNAMED=1|Patterns
-SCENE|Ahoy Matey|Ahoy Matey
-SCENE|Ajrak-885|Ajrak-885
-SCENE|Art-788|Art-788
-SCENE|Bark-738|Bark-738
-SCENE|Broccoli-81|Broccoli-81
-SCENE|Butterflies-211|Butterflies-211
-SCENE|Candy-508|Candy-508
-SCENE|Cherries-146|Cherries-146
-SCENE|Clover-27|Clover-27
-SCENE|Coffee-56|Coffee-56
-SCENE|Fir-branch|Fir-branch
-SCENE|Lemon-570|Lemon-570
-SCENE|Ink-843|Ink-843
-SCENE|Jellyfish-49|Jellyfish-49
-SCENE|Lemon-671|Lemon-671
-SCENE|Orange-727|Orange-727
-SCENE|Play-stone|Play-stone
-SCENE|Flower-93|Flower-93
-SCENE|Green leaves-66|Green leaves-66
-SCENE|Hazelnuts-37|Hazelnuts-37
-SCENE|Hearts-47|Hearts-47
-SCENE|Fire-220|Fire-220
-SCENE|Gummy Bears|Gummy Bears
-SCENE|Twigs Berries-85|Twigs Berries-85
-SCENE|BG-163|BG-163
-SCENE|BG-354|BG-354
-SCENE|Blueberries-595|Blueberries-595
-SCENE|Chess-83|Chess-83
-SCENE|Coffee-704|Coffee-704
-SCENE|Flowers-78|Flowers-78
-SCENE|Flowers-100|Flowers-100
-SCENE|Flowers-498|Flowers-498
-SCENE|Flowers-783|Flowers-783
-SCENE|TR Flowers-784|TR Flowers-784
-SCENE|Flowers-824|Flowers-824
-SCENE|Flowers-826|Flowers-826
-SCENE|Money|Money
-SCENE|Gold Stars|Gold Stars
-SCENE|Hexagon-628|Hexagon-628
-SCENE|Ice-cream|Ice-cream
-SCENE|Leaves-563|Leaves-563
-SCENE|Music-695|Music-695
-SCENE|Pattern-745|Pattern-745
-SCENE|Roses-325|Roses-325
-SCENE|Seamless-955|Seamless-955
-SCENE|Stars-844|Stars-844
-SCENE|Wiggly-828|Wiggly-828
-SCENE|Zebra-785|Zebra-785
-SCENE|Zebraskin|Zebraskin
-SCENE|Zigzag-lines|Zigzag-lines
-SCENE|Chevrons-937|Chevrons-937
-SCENE|Diminished Dots-266|Diminished Dots-266
-SCENE|Diversity-558|Diversity-558
-SCENE|Lineart Sunset-42|Lineart Sunset-42
+Ahoy Matey
+Ajrak-885
+Art-788
+Bark-738
+Broccoli-81
+Butterflies-211
+Candy-508
+Cherries-146
+Clover-27
+Coffee-56
+Fir-branch
+Lemon-570
+Ink-843
+Jellyfish-49
+Lemon-671
+Orange-727
+Play-stone
+Flower-93
+Green leaves-66
+Hazelnuts-37
+Hearts-47
+Fire-220
+Gummy Bears
+Twigs Berries-85
+BG-163
+BG-354
+Blueberries-595
+Chess-83
+Coffee-704
+Flowers-78
+Flowers-100
+Flowers-498
+Flowers-783
+TR Flowers-784
+Flowers-824
+Flowers-826
+Money
+Gold Stars
+Hexagon-628
+Ice-cream
+Leaves-563
+Music-695
+Pattern-745
+Roses-325
+Seamless-955
+Stars-844
+Wiggly-828
+Zebra-785
+Zebraskin
+Zigzag-lines
+Chevrons-937
+Diminished Dots-266
+Diversity-558
+Lineart Sunset-42

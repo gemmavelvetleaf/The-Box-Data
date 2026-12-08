@@ -1,55 +1,54 @@
-BOXPACKNAMED=1|Indoors
-SCENE|Marble Room|Marble Room
-SCENE|Bar Walls|Bar Walls
-SCENE|Photo Studio|Photo Studio
-SCENE|Auric's Lab|Auric's Lab
-SCENE|Jungle Room|Jungle Room
-SCENE|Arched Walls|Arched Walls
-SCENE|Blue Panel Walls|Blue Panel Walls
-SCENE|BW Paneled|BW Paneled
-SCENE|Grass Mat|Grass Mat
-SCENE|Gray wood w-carpet|Gray wood w-carpet
-SCENE|Ribbed Headboard|Ribbed Headboard
-SCENE|White Palace|White Palace
-SCENE|White Curtains|White Curtains
-SCENE|Black Curtains|Black Curtains
-SCENE|Red Curtains|Red Curtains
-SCENE|Dark Red Curtain|Dark Red Curtain
-SCENE|Tri-curtain-367|Tri-curtain-367
-SCENE|Gray Stucco|Gray Stucco
-SCENE|Dark Gray w-Trim|Dark Gray w-Trim
-SCENE|Dark Brown Gray w-trim|Dark Brown Gray w-trim
-SCENE|Lime Green Striped|Lime Green Striped
-SCENE|Stucco Ceiling Tile|Stucco Ceiling Tile
-SCENE|Dark Brown Stucco|Dark Brown Stucco
-SCENE|Dark Blue Green|Dark Blue Green
-SCENE|Palace Lobby|Palace Lobby
-SCENE|Padded Room|Padded Room
-SCENE|Green Stripe Wood Floor|Green Stripe Wood Floor
-SCENE|Brown-Gray w-Rail|Brown-Gray w-Rail
-SCENE|Plum Texture Background|Plum Texture Background
-SCENE|Dark Wood Paneling|Dark Wood Paneling
-SCENE|Wood Paneling w-Carpet|Wood Paneling w-Carpet
-SCENE|Gray Pattern Lit|Gray Pattern Lit
-SCENE|Gray Rectangle Pattern|Gray Rectangle Pattern
-SCENE|Gray-Brn-Red Textured|Gray-Brn-Red Textured
-SCENE|Med Gray w-Lights|Med Gray w-Lights
-SCENE|Off White Dark w-trim|Off White Dark w-trim
-SCENE|Smooth Paneled Wall|Smooth Paneled Wall
-SCENE|Med White gray trim|Med White gray trim
-SCENE|Black Walkway|Black Walkway
-SCENE|Black Wall w-light|Black Wall w-light
-SCENE|Blackboard Pixels|Blackboard Pixels
-SCENE|Dark Blue Stucco|Dark Blue Stucco
-SCENE|Torn Wallpaper|Torn Wallpaper
-SCENE|Antique Wallpaper|Antique Wallpaper
-SCENE|Blue Gradient|Blue Gradient
-SCENE|Blue Green Brown|Blue Green Brown
-SCENE|Brown Orange w-trim|Brown Orange w-trim
-SCENE|GreenWoodWall-184|GreenWoodWall-184
-SCENE|Light Orange-184|Light Orange-184
-SCENE|Old Walls-186|Old Walls-186
-SCENE|Old Walls-189|Old Walls-189
-SCENE|Tire Depot|Tire Depot
-SCENE|Piano-keys-10|Piano-keys-10
-SCENE|Old Walls-863|Old Walls-863
+Marble Room
+Bar Walls
+Photo Studio
+Auric's Lab
+Jungle Room
+Arched Walls
+Blue Panel Walls
+BW Paneled
+Grass Mat
+Gray wood w-carpet
+Ribbed Headboard
+White Palace
+White Curtains
+Black Curtains
+Red Curtains
+Dark Red Curtain
+Tri-curtain-367
+Gray Stucco
+Dark Gray w-Trim
+Dark Brown Gray w-trim
+Lime Green Striped
+Stucco Ceiling Tile
+Dark Brown Stucco
+Dark Blue Green
+Palace Lobby
+Padded Room
+Green Stripe Wood Floor
+Brown-Gray w-Rail
+Plum Texture Background
+Dark Wood Paneling
+Wood Paneling w-Carpet
+Gray Pattern Lit
+Gray Rectangle Pattern
+Gray-Brn-Red Textured
+Med Gray w-Lights
+Off White Dark w-trim
+Smooth Paneled Wall
+Med White gray trim
+Black Walkway
+Black Wall w-light
+Blackboard Pixels
+Dark Blue Stucco
+Torn Wallpaper
+Antique Wallpaper
+Blue Gradient
+Blue Green Brown
+Brown Orange w-trim
+GreenWoodWall-184
+Light Orange-184
+Old Walls-186
+Old Walls-189
+Tire Depot
+Piano-keys-10
+Old Walls-863

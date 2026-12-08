@@ -1,34 +1,33 @@
-BOXPACKNAMED=1|Foods
-SCENE|Weenie|Weenie
-SCENE|Apples-186|Apples-186
-SCENE|Apples-756|Apples-756
-SCENE|Apricots-343|Apricots-343
-SCENE|Bananas-111|Bananas-111
-SCENE|Cherries-52|Cherries-52
-SCENE|Green-cabbage|Green-cabbage
-SCENE|Coffee Bean-974|Coffee Bean-974
-SCENE|Oranges-81|Oranges-81
-SCENE|Raspberries-149|Raspberries-149
-SCENE|Strawberry-195|Strawberry-195
-SCENE|Pasta Heart-979|Pasta Heart-979
-SCENE|Pasta-7967|Pasta-7967
-SCENE|Pasta-88|Pasta-88
-SCENE|Hazelnuts-271|Hazelnuts-271
-SCENE|Hazelnuts-652|Hazelnuts-652
-SCENE|Cherries-184|Cherries-184
-SCENE|Cherries-371|Cherries-371
-SCENE|Peanuts-61|Peanuts-61
-SCENE|Plums-321|Plums-321
-SCENE|Popcorn-488|Popcorn-488
-SCENE|Coffee-420|Coffee-420
-SCENE|Cucumbers-84|Cucumbers-84
-SCENE|Oranges-501|Oranges-501
-SCENE|Watermelon-828|Watermelon-828
-SCENE|Hazelnuts-73|Hazelnuts-73
-SCENE|Walnuts-101|Walnuts-101
-SCENE|Peppers-46|Peppers-46
-SCENE|Pimentos|Pimentos
-SCENE|Oranges-7273|Oranges-7273
-SCENE|White Pumpkin-67|White Pumpkin-67
-SCENE|Jelly Beans-253|Jelly Beans-253
-SCENE|Multi-tomatoes-122|Multi-tomatoes-122
+Weenie
+Apples-186
+Apples-756
+Apricots-343
+Bananas-111
+Cherries-52
+Green-cabbage
+Coffee Bean-974
+Oranges-81
+Raspberries-149
+Strawberry-195
+Pasta Heart-979
+Pasta-7967
+Pasta-88
+Hazelnuts-271
+Hazelnuts-652
+Cherries-184
+Cherries-371
+Peanuts-61
+Plums-321
+Popcorn-488
+Coffee-420
+Cucumbers-84
+Oranges-501
+Watermelon-828
+Hazelnuts-73
+Walnuts-101
+Peppers-46
+Pimentos
+Oranges-7273
+White Pumpkin-67
+Jelly Beans-253
+Multi-tomatoes-122
