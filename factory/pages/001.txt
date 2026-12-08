@@ -1,4 +1,4 @@
-BOXPAGE=1|001|18|13
+BOXPAGE=1|001|18|12
 PACK|030|11|Outdoors 2
 PACK|027|11|Neon
 PACK|013|30|Objects
@@ -11,4 +11,3 @@ PACK|015|54|Seasonal
 PACK|016|54|Seasonal 2
 PACK|041|7|Seasonal 3
 PACK|014|27|Textures
-PACK|001|54|Abstract
