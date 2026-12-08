@@ -1,0 +1,8 @@
+BOXPACKNAMED=1|Seasonal 3
+SCENE|Christmas Frame-445|Christmas Frame-445
+SCENE|Christmas-2997|Christmas-2997
+SCENE|Christmas-57|Christmas-57
+SCENE|Christmas-banner-299|Christmas-banner-299
+SCENE|Christmas-Trees-294|Christmas-Trees-294
+SCENE|2 Gold Hearts-232|2 Gold Hearts-232
+SCENE|Colored Lights-191|Colored Lights-191

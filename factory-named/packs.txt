@@ -1,0 +1,32 @@
+BOXNAMED=1
+PACK|Animations|Animations
+PACK|Defaults|Defaults
+PACK|Abstract 2|Abstract 2
+PACK|Abstract 3|Abstract 3
+PACK|Brick-Stone|Brick-Stone
+PACK|Clouds & Skies|Clouds & Skies
+PACK|Fantasy & Steampunk|Fantasy & Steampunk
+PACK|Space & Sci-fi|Space & Sci-fi
+PACK|Water-Rain|Water-Rain
+PACK|Flowers-Foliage|Flowers-Foliage
+PACK|Flowers-Foliage 2|Flowers-Foliage 2
+PACK|Foods|Foods
+PACK|Frames|Frames
+PACK|Windows|Windows
+PACK|Indoors|Indoors
+PACK|Indoors 2|Indoors 2
+PACK|Indoors 3|Indoors 3
+PACK|Outdoors|Outdoors
+PACK|Outdoors 2|Outdoors 2
+PACK|Neon|Neon
+PACK|Objects|Objects
+PACK|Patterns|Patterns
+PACK|Patterns 2|Patterns 2
+PACK|Patterns 3|Patterns 3
+PACK|Patterns 4|Patterns 4
+PACK|Psychedelic|Psychedelic
+PACK|Seasonal|Seasonal
+PACK|Seasonal 2|Seasonal 2
+PACK|Seasonal 3|Seasonal 3
+PACK|Textures|Textures
+PACK|Abstract|Abstract
