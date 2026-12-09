@@ -5,10 +5,9 @@ Abstract|h804065aa41e7|9
 Abstract 2|h3b3d07412888|9
 Abstract 3|h6f30426b6977|8
 Brick-Stone|hff461e4639a1|6
-Clouds & Skies|hc5e8676fe7af|7
+Clouds & Skies|hd1faa7fbcc5e|7
 Fantasy & Steampunk|ha7058eafa385|3
 Space & Sci-fi|hc3379c16837e|7
-Space & Sciy|he17e3373d6f8|4
 Water-Rain|hb8ffeda0c7de|3
 Flowers-Foliage|h27c592c2dd47|9
 Flowers-Foliage 2|he56182a8702f|5

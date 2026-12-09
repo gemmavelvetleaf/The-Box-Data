@@ -5,10 +5,9 @@ PACK|049|54|Abstract
 PACK|033|54|Abstract 2
 PACK|034|50|Abstract 3
 PACK|007|31|Brick-Stone
-PACK|048|40|Clouds & Skies
+PACK|048|39|Clouds & Skies
 PACK|047|17|Fantasy & Steampunk
 PACK|038|39|Space & Sci-fi
-PACK|050|23|Space & Sciy
 PACK|018|19|Water-Rain
 PACK|019|54|Flowers-Foliage
 PACK|020|29|Flowers-Foliage 2
@@ -17,3 +16,4 @@ PACK|022|40|Frames
 PACK|008|21|Windows
 PACK|010|54|Indoors
 PACK|011|54|Indoors 2
+PACK|039|9|Indoors 3

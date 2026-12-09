@@ -8,34 +8,33 @@ SCENE|005|Large Storm Clouds
 SCENE|006|Orange Sunshine
 SCENE|007|Pastel Sky
 SCENE|008|Pink Clouds
-SCENE|009|Pink-clouds-87
-SCENE|010|Puffy Clouds
-SCENE|011|Fluffy Clouds-956
-SCENE|012|Sky-7218
-SCENE|013|Sky-345
-SCENE|014|Clouds-147
-SCENE|015|Clouds-842
-SCENE|016|Clouds-951
-SCENE|017|Clouds-834
-SCENE|018|Clouds-940
-SCENE|019|Clouds-272
-SCENE|020|Clouds-3830
-SCENE|021|Clouds-500
-SCENE|022|Sunset-206
-SCENE|023|Pastel Sunset
-SCENE|024|Evening Road
-SCENE|025|Farm Field
-SCENE|026|Firey Sunset
-SCENE|027|Big Fluffy Blue Clouds
-SCENE|028|Misty_puresky
-SCENE|029|Partly
-SCENE|030|Partly 2
-SCENE|031|Mud_road_puresky
-SCENE|032|Overcast_puresky
-SCENE|033|Sky-833
-SCENE|034|Sky-713
-SCENE|035|Sunset-368
-SCENE|036|Clouds-192
-SCENE|037|Cloudy-205
-SCENE|038|Purple Clouds
-SCENE|039|Sunset-164
+SCENE|009|Puffy Clouds
+SCENE|010|Fluffy Clouds-956
+SCENE|011|Sky-7218
+SCENE|012|Sky-345
+SCENE|013|Clouds-147
+SCENE|014|Clouds-842
+SCENE|015|Clouds-951
+SCENE|016|Clouds-834
+SCENE|017|Clouds-940
+SCENE|018|Clouds-272
+SCENE|019|Clouds-3830
+SCENE|020|Clouds-500
+SCENE|021|Sunset-206
+SCENE|022|Pastel Sunset
+SCENE|023|Evening Road
+SCENE|024|Farm Field
+SCENE|025|Firey Sunset
+SCENE|026|Big Fluffy Blue Clouds
+SCENE|027|Misty_puresky
+SCENE|028|Partly
+SCENE|029|Partly 2
+SCENE|030|Mud_road_puresky
+SCENE|031|Overcast_puresky
+SCENE|032|Sky-833
+SCENE|033|Sky-713
+SCENE|034|Sunset-368
+SCENE|035|Clouds-192
+SCENE|036|Cloudy-205
+SCENE|037|Purple Clouds
+SCENE|038|Sunset-164
