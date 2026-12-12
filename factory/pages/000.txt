@@ -7,8 +7,8 @@ PACK|034|14|Abstract 3
 PACK|007|31|Brick-Stone
 PACK|048|39|Clouds & Skies
 PACK|047|16|Fantasy & Steampunk
-PACK|051|54|Space Tech & Sci-fi
-PACK|052|17|Space Tech & Sci-fi 2
+PACK|053|54|Space-Tech-Sci-fi
+PACK|054|19|Space-Tech-Sci-fi 2
 PACK|018|19|Water-Rain
 PACK|019|54|Flowers-Foliage
 PACK|020|29|Flowers-Foliage 2
