@@ -16,18 +16,9 @@ Standing-crowd-245
 Triangles-144
 Twigs-465
 Vine Pattern-647
-Warp Speed
-Warp 1-451
-Explosion-791
-Web-520
-Numbers-401
-Op Art Flowers-129
 Orange Flare-146
-Ordered Stars-304
-Particles-710
 Pastel streaks-268
 Girl on Swing-322
-Blue lightning-229
 Blue Streaked-892
 Blue Slider-101
 Blue Wave-103
@@ -42,6 +33,3 @@ Abstract-686
 Autumn-341
 BG-3084
 Carnival-631
-Comic Zap-938
-Ice Bream Cones-328
-Cubes-447
