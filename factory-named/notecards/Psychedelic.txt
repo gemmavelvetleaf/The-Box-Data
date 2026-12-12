@@ -1,33 +1,34 @@
-Psych-odelic|31
-Flower Power|38
-Flowers-680|45
-Floral-788|52
-Pink Flora-723|59
-Faaar Out Man|66
-Bad Acid Trip|73
-Math Madness|80
-Numbers|87
-Fine Lines-8565|94
-Tie Dye|101
-Zoom-248|108
-Pattern-879|115
-Polys-276|122
-Spiral-286|129
-Spiral-248|136
-Inspired Escher|143
-Impossible Room|150
-Eyeeees-2967|157
-Heart-99|164
-Abstract-828|171
-Abs-8809|178
-Mountains-977|185
-AI Snakes-38|192
-Retro Tiles-203|199
-Wavy-269|206
-Psych|213
-Goo-206|220
-TR Flower-175|227
-Graffiti-187|234
+Psych-odelic|32
+Flower Power|39
+Flowers-680|46
+Floral-788|53
+Pink Flora-723|60
+Faaar Out Man|67
+Bad Acid Trip|74
+Math Madness|81
+Numbers|88
+Fine Lines-8565|95
+Tie Dye|102
+Rays-324|109
+Zoom-248|116
+Pattern-879|123
+Polys-276|130
+Spiral-286|137
+Spiral-248|144
+Inspired Escher|151
+Impossible Room|158
+Eyeeees-2967|165
+Heart-99|172
+Abstract-828|179
+Abs-8809|186
+Mountains-977|193
+AI Snakes-38|200
+Retro Tiles-203|207
+Wavy-269|214
+Psych|221
+Goo-206|228
+TR Flower-175|235
+Graffiti-187|242
 DATA
 [Psych-odelic]
 F=1e7accea-6fe6-3aa6-5cd5-4df3dc2530a3|<1,1,0>|<0,0,0>|3.141593|<1,1,1>|1|1
@@ -106,6 +107,13 @@ W1=e98661c3-8c05-30c5-06ad-897e933b4c45|<1,1,0>|<0,0,0>|0|<1,1,1>|1|0
 W2=e98661c3-8c05-30c5-06ad-897e933b4c45|<1,1,0>|<0,0,0>|0|<1,1,1>|1|0
 W3=e98661c3-8c05-30c5-06ad-897e933b4c45|<1,1,0>|<0,0,0>|0|<1,1,1>|1|0
 W4=e98661c3-8c05-30c5-06ad-897e933b4c45|<1,1,0>|<0,0,0>|0|<1,1,1>|1|0
+[Rays-324]
+F=14376a02-11a9-f685-35d5-131401f9c70e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+C=14376a02-11a9-f685-35d5-131401f9c70e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W1=14376a02-11a9-f685-35d5-131401f9c70e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=14376a02-11a9-f685-35d5-131401f9c70e|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=14376a02-11a9-f685-35d5-131401f9c70e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=14376a02-11a9-f685-35d5-131401f9c70e|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Zoom-248]
 F=1c2e69a6-d567-f946-aaf8-fcb22bbd5c75|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=1c2e69a6-d567-f946-aaf8-fcb22bbd5c75|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1

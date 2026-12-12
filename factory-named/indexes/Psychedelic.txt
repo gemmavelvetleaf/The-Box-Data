@@ -9,6 +9,7 @@ Math Madness
 Numbers
 Fine Lines-8565
 Tie Dye
+Rays-324
 Zoom-248
 Pattern-879
 Polys-276
