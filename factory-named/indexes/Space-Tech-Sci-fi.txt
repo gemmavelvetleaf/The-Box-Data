@@ -22,6 +22,7 @@ Sun Calendar
 N Hemisphere-359
 Disk-217
 Visual-153
+Light Source-133
 Warp Speed
 Warp 1-451
 Explosion-791
@@ -51,4 +52,3 @@ Wavy Space-156
 Starry-bg-257
 Space Art
 Sky-576
-DarkStars

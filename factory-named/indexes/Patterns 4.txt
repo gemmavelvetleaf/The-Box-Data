@@ -1,12 +1,9 @@
 Foam Ducks
 Carrot-4818
 Leafy-6804
-Hexagons-314
+Pattern-95
 Traffic-signs
 Post-its-6660
-Dangling Stars-1877
-Hanging Gold Stars-67
-Hanging Stars-845
 TR Points-2069
 TR Cubes-988
 TR Fence-985
@@ -47,6 +44,5 @@ Strawberries-869
 Doiles-145
 Drawn Leaves
 Filigree-716
-Light Source-133
 Abstract-1512
 Retro-423
