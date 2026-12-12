@@ -1,53 +1,50 @@
-Questioins-109|51
-Rainbow Abstract-148|58
-Rainstorm-586|65
-TR Diamond-132|72
-Flowers-647|79
-TR Leaves-518|86
-Polys-276|93
-Puzzle-126|100
-Ruby-Streaked-370|107
-Scale on BG|114
-Sea Critters 2|121
-Smoke-272|128
-Soft Flowers-570|135
-Sparkle on Red-157|142
-Spiral-248|149
-Spiral-286|156
-TR Diamonds-269|163
-Standing-crowd-245|170
-Triangles-144|177
-Twigs-465|184
-Vine Pattern-647|191
-Warp Speed|198
-Warp 1-451|205
-Explosion-791|212
-Web-520|219
-Numbers-401|226
-Op Art Flowers-129|233
-Orange Flare-146|240
-Ordered Stars-304|247
-Particles-710|254
-Pastel streaks-268|261
-Girl on Swing-322|268
-Blue lightning-229|275
-Blue Streaked-892|282
-Blue Slider-101|289
-Blue Wave-103|296
-Circular-837|303
-TR Music-209|310
-Diagonal Squares-272|317
-Abs-238|324
-Abstract Sunset-184|331
-Abstract Sunset-341|338
-Abstract-203|345
-Abstract-686|352
-Autumn-341|359
-BG-3084|366
-Carnival-631|373
-Comic Zap-938|380
-Ice Bream Cones-328|387
-Cubes-447|394
+Questioins-109|48
+Rainbow Abstract-148|55
+Rainstorm-586|62
+TR Diamond-132|69
+Flowers-647|76
+TR Leaves-518|83
+Puzzle-126|90
+Ruby-Streaked-370|97
+Scale on BG|104
+Sea Critters 2|111
+Smoke-272|118
+Soft Flowers-570|125
+Sparkle on Red-157|132
+TR Diamonds-269|139
+Standing-crowd-245|146
+Triangles-144|153
+Twigs-465|160
+Vine Pattern-647|167
+Warp Speed|174
+Warp 1-451|181
+Explosion-791|188
+Web-520|195
+Numbers-401|202
+Op Art Flowers-129|209
+Orange Flare-146|216
+Ordered Stars-304|223
+Particles-710|230
+Pastel streaks-268|237
+Girl on Swing-322|244
+Blue lightning-229|251
+Blue Streaked-892|258
+Blue Slider-101|265
+Blue Wave-103|272
+Circular-837|279
+TR Music-209|286
+Diagonal Squares-272|293
+Abs-238|300
+Abstract Sunset-184|307
+Abstract Sunset-341|314
+Abstract-203|321
+Abstract-686|328
+Autumn-341|335
+BG-3084|342
+Carnival-631|349
+Comic Zap-938|356
+Ice Bream Cones-328|363
+Cubes-447|370
 DATA
 [Questioins-109]
 F=8b417b1b-bdf8-cd39-c4ad-733a1d90457e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -91,13 +88,6 @@ W1=eae838e8-00e1-d16d-3195-36c4b441eabd|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=eae838e8-00e1-d16d-3195-36c4b441eabd|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=eae838e8-00e1-d16d-3195-36c4b441eabd|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=eae838e8-00e1-d16d-3195-36c4b441eabd|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[Polys-276]
-F=fb834f38-8323-4147-5be5-89bdfc1d2ed9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=fb834f38-8323-4147-5be5-89bdfc1d2ed9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=fb834f38-8323-4147-5be5-89bdfc1d2ed9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=fb834f38-8323-4147-5be5-89bdfc1d2ed9|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=fb834f38-8323-4147-5be5-89bdfc1d2ed9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=fb834f38-8323-4147-5be5-89bdfc1d2ed9|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Puzzle-126]
 F=afc55836-eeff-450f-b03f-7587931611de|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=afc55836-eeff-450f-b03f-7587931611de|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -147,20 +137,6 @@ W1=4ed2a89a-d2be-57f7-2e60-e38e9ef41000|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=4ed2a89a-d2be-57f7-2e60-e38e9ef41000|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=4ed2a89a-d2be-57f7-2e60-e38e9ef41000|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=4ed2a89a-d2be-57f7-2e60-e38e9ef41000|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[Spiral-248]
-F=6f64c91e-9d34-dc35-e1f0-f0f08885fca0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=6f64c91e-9d34-dc35-e1f0-f0f08885fca0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=6f64c91e-9d34-dc35-e1f0-f0f08885fca0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=6f64c91e-9d34-dc35-e1f0-f0f08885fca0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=6f64c91e-9d34-dc35-e1f0-f0f08885fca0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=6f64c91e-9d34-dc35-e1f0-f0f08885fca0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[Spiral-286]
-F=65f71c76-c112-e26b-f780-67c386139ef5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=65f71c76-c112-e26b-f780-67c386139ef5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=65f71c76-c112-e26b-f780-67c386139ef5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=65f71c76-c112-e26b-f780-67c386139ef5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=65f71c76-c112-e26b-f780-67c386139ef5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=65f71c76-c112-e26b-f780-67c386139ef5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [TR Diamonds-269]
 F=3da680a6-1ec0-c4a9-dac9-e9d6be5fb3ed|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=3da680a6-1ec0-c4a9-dac9-e9d6be5fb3ed|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1

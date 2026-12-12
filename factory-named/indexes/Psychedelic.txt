@@ -9,7 +9,11 @@ Math Madness
 Numbers
 Fine Lines-8565
 Tie Dye
+Zoom-248
 Pattern-879
+Polys-276
+Spiral-286
+Spiral-248
 Inspired Escher
 Impossible Room
 Eyeeees-2967
