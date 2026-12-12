@@ -9,7 +9,7 @@ SCENE|006|Cityscape-50
 SCENE|007|City-919
 SCENE|008|City-820
 SCENE|009|City-584
-SCENE|010|Pattern-95
+SCENE|010|Abstract Sunset-184
 SCENE|011|Abstract Video
 SCENE|012|Abstract-362
 SCENE|013|Doodles-596
@@ -46,10 +46,8 @@ SCENE|043|BG-129
 SCENE|044|Rorschach-156
 SCENE|045|Sandy Texture-292
 SCENE|046|Blue swirl
-SCENE|047|Abstract Sunset-184
-SCENE|048|Abstract Sunset-341
-SCENE|049|Abstract-203
-SCENE|050|Abstract-686
-SCENE|051|Autumn-341
-SCENE|052|BG-3084
-SCENE|053|Carnival-631
+SCENE|047|Abstract Sunset-341
+SCENE|048|Abstract-203
+SCENE|049|Abstract-686
+SCENE|050|Autumn-341
+SCENE|051|BG-3084

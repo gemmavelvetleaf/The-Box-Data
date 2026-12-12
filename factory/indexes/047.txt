@@ -14,5 +14,4 @@ SCENE|011|Japan Lights2
 SCENE|012|Soap-bubbles
 SCENE|013|Clock-701
 SCENE|014|Gears-331
-SCENE|015|Cogwheel-284
-SCENE|016|Steampunk-316
+SCENE|015|Steampunk-316
