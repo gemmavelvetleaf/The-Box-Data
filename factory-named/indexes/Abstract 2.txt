@@ -1,37 +1,28 @@
 Damask-431
-Deep Space-449
 TR Wave Pattern-758
 Yel Org Abstract
 Texture-265
 Floral-723
 Strawberries-660
-Stars-826
-Sleepy Tunnel-323
 Splat-2723429
 Blue-163
 News BG-741
 Monstera-873
 Light Ray-240
-Star orbs-371
 Learning-324
 Light-bulb-187
 Technology-59
 Blue stroked-240
-Swirly-Stars-300
 Color Ink-222
-Hexagons-503
 Gooey-076
 Green Streak-207
-Node-network-313
 Snow-292
-Wavy Space-156
 White Orbs-299
 Abstract-150
 Abstract-507
 Arrows-73
 Green Leaves-548
 AI Smoke-823
-Visual-153
 Colorful-255
 BG-273
 Chantakad-mountain
@@ -45,5 +36,4 @@ TR Floral-712
 Floral-734
 TR Flowers-176
 Poof-281
-BG-129
 Birds-128

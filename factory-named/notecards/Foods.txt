@@ -1,36 +1,37 @@
-Weenie|34
-Apples-186|41
-Apples-756|48
-Apricots-343|55
-Bananas-111|62
-Cherries-52|69
-Green-cabbage|76
-Coffee Bean-974|83
-Oranges-81|90
-Raspberries-149|97
-Strawberry-195|104
-Pasta Heart-979|111
-Pasta-7967|118
-Pasta-88|125
-Hazelnuts-271|132
-Hazelnuts-652|139
-Cherries-184|146
-Cherries-371|153
-Peanuts-61|160
-Plums-321|167
-Popcorn-488|174
-Coffee-420|181
-Cucumbers-84|188
-Oranges-501|195
-Watermelon-828|202
-Hazelnuts-73|209
-Walnuts-101|216
-Peppers-46|223
-Pimentos|230
-Oranges-7273|237
-White Pumpkin-67|244
-Jelly Beans-253|251
-Multi-tomatoes-122|258
+Weenie|35
+Apples-186|42
+Apples-756|49
+Apricots-343|56
+Bananas-111|63
+Cherries-52|70
+Green-cabbage|77
+Coffee Bean-974|84
+Oranges-81|91
+Raspberries-149|98
+Strawberry-195|105
+Pasta Heart-979|112
+Pasta-7967|119
+Pasta-88|126
+Hazelnuts-271|133
+Hazelnuts-652|140
+Cherries-184|147
+Cherries-371|154
+Peanuts-61|161
+Plums-321|168
+Popcorn-488|175
+Coffee-420|182
+Cucumbers-84|189
+Oranges-501|196
+Watermelon-828|203
+Hazelnuts-73|210
+Walnuts-101|217
+Peppers-46|224
+Pimentos|231
+Oranges-7273|238
+White Pumpkin-67|245
+Jelly Beans-253|252
+Multi-tomatoes-122|259
+Ice Bream Cones-328|266
 DATA
 [Weenie]
 F=5ea160ff-94c8-4b3b-2324-791eab82a0bb|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -263,3 +264,10 @@ W1=978320e9-3a7d-212b-956a-babd5a76fb10|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=978320e9-3a7d-212b-956a-babd5a76fb10|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=978320e9-3a7d-212b-956a-babd5a76fb10|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=978320e9-3a7d-212b-956a-babd5a76fb10|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+[Ice Bream Cones-328]
+F=ce7e0f79-c530-2820-45b9-735c1d0e014b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+C=ce7e0f79-c530-2820-45b9-735c1d0e014b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W1=ce7e0f79-c530-2820-45b9-735c1d0e014b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=ce7e0f79-c530-2820-45b9-735c1d0e014b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=ce7e0f79-c530-2820-45b9-735c1d0e014b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=ce7e0f79-c530-2820-45b9-735c1d0e014b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1

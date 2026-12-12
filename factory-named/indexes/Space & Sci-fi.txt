@@ -10,12 +10,17 @@ Matrix-536
 Circuit-744
 Wired Pattern-818
 Circuit-652
+Network Tunnel-384
+Networking-375
+Nodes-335
 Constellations
+Node-network-313
 Network-342
 Scaled Circles
 Cassiopeia-251
 Milky-way-675
 Milky-way-740
+Deep Space-449
 Space-624
 Stars-464
 Starry-bg-199
@@ -23,6 +28,11 @@ Blue Starry
 Milky-way-27
 Starry-sky-26
 North-star-2
+Stars-826
+Star orbs-371
+Swirly-Stars-300
+Wavy Space-156
+Sleepy Tunnel-323
 Moon Set
 Moonscape
 Starry-bg-257
@@ -38,6 +48,7 @@ Northern-lights
 Sun Calendar
 N Hemisphere-359
 Disk-217
-Circles-734
-Sky-576
-Hexagon-702
+Visual-153
+Warp Speed
+Warp 1-451
+Explosion-791
