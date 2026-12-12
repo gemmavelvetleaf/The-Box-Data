@@ -2,9 +2,6 @@ Matrix-536
 Damask-431
 Deep Space-449
 TR Wave Pattern-758
-Wired Pattern-818
-Circuit-652
-Network-342
 Yel Org Abstract
 Texture-265
 Floral-723
@@ -33,7 +30,6 @@ White Orbs-299
 Abstract-150
 Abstract-507
 Arrows-73
-City-584
 Green Leaves-548
 AI Smoke-823
 Visual-153

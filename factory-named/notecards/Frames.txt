@@ -1,43 +1,44 @@
-Stone Arch-364|41
-TR Frames TEST|48
-Flowered Frame-321|55
-TR Books-Frame|62
-TR Flower Pattern-674|69
-Butterfly Frame-306|76
-Parchment-105|83
-Frame w-Flowers|90
-Paris-286|97
-Gold-frame-743|104
-TR Crazy Eyes|111
-TR Sexy-eyes-129|118
-TR Doilie Frame-752|125
-TR Wind Rose-65|132
-TR Frames1|139
-TR Frames2|146
-TR Tunnel-746|153
-TR Trees-6940|160
-TR Trees-652|167
-TR Frame-8077|174
-TR Frame-8103|181
-TR Frame-8151|188
-TR Frame-5812|195
-TR Frame-6548|202
-TR Frame-7136|209
-TR Frame-7558|216
-TR Stopwatch|223
-Parchament-238|230
-Leaf Frame-571|237
-Flower Frame-571|244
-Watercolor-162|251
-Frame and Bow-223|258
-Pink-daisies-212|265
-Roses-frame-317|272
-Square Mono Frame-295|279
-Mono Frame-193|286
-Flower Frame-332|293
-Flower Frame-333|300
-Flower Frame-415|307
-Rose Frame-318|314
+Stone Arch-364|42
+Constellations|49
+TR Frames TEST|56
+Flowered Frame-321|63
+TR Books-Frame|70
+TR Flower Pattern-674|77
+Butterfly Frame-306|84
+Parchment-105|91
+Frame w-Flowers|98
+Paris-286|105
+Gold-frame-743|112
+TR Crazy Eyes|119
+TR Sexy-eyes-129|126
+TR Doilie Frame-752|133
+TR Wind Rose-65|140
+TR Frames1|147
+TR Frames2|154
+TR Tunnel-746|161
+TR Trees-6940|168
+TR Trees-652|175
+TR Frame-8077|182
+TR Frame-8103|189
+TR Frame-8151|196
+TR Frame-5812|203
+TR Frame-6548|210
+TR Frame-7136|217
+TR Frame-7558|224
+TR Stopwatch|231
+Parchament-238|238
+Leaf Frame-571|245
+Flower Frame-571|252
+Watercolor-162|259
+Frame and Bow-223|266
+Pink-daisies-212|273
+Roses-frame-317|280
+Square Mono Frame-295|287
+Mono Frame-193|294
+Flower Frame-332|301
+Flower Frame-333|308
+Flower Frame-415|315
+Rose Frame-318|322
 DATA
 [Stone Arch-364]
 F=1dbf6202-f483-c9b3-ba48-14ea9e9bd8fc|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -46,6 +47,13 @@ W1=1dbf6202-f483-c9b3-ba48-14ea9e9bd8fc|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=1dbf6202-f483-c9b3-ba48-14ea9e9bd8fc|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=1dbf6202-f483-c9b3-ba48-14ea9e9bd8fc|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=1dbf6202-f483-c9b3-ba48-14ea9e9bd8fc|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+[Constellations]
+F=a64549f2-e5dc-f62f-4548-bcbda29cfa80|<1,0.61,0>|<0,0.100009,0>|0|<1,1,1>|1|1
+C=a64549f2-e5dc-f62f-4548-bcbda29cfa80|<1,0.61,0>|<0,0.100009,0>|0|<1,1,1>|1|1
+W1=a64549f2-e5dc-f62f-4548-bcbda29cfa80|<1,0.61,0>|<0,0.100009,0>|0|<1,1,1>|1|1
+W2=a64549f2-e5dc-f62f-4548-bcbda29cfa80|<-1,0.61,0>|<0,0.100009,0>|0|<1,1,1>|1|1
+W3=a64549f2-e5dc-f62f-4548-bcbda29cfa80|<1,0.61,0>|<0,0.100009,0>|0|<1,1,1>|1|1
+W4=a64549f2-e5dc-f62f-4548-bcbda29cfa80|<-1,0.61,0>|<0,0.100009,0>|0|<1,1,1>|1|1
 [TR Frames TEST]
 F=950afa91-3598-21db-50a7-a44ec7a3a936|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=950afa91-3598-21db-50a7-a44ec7a3a936|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1

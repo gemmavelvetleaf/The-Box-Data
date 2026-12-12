@@ -4,7 +4,6 @@ Rainstorm-586
 TR Diamond-132
 Flowers-647
 TR Leaves-518
-Polys-276
 Puzzle-126
 Ruby-Streaked-370
 Scale on BG
@@ -12,8 +11,6 @@ Sea Critters 2
 Smoke-272
 Soft Flowers-570
 Sparkle on Red-157
-Spiral-248
-Spiral-286
 TR Diamonds-269
 Standing-crowd-245
 Triangles-144
