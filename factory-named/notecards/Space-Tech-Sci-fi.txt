@@ -22,36 +22,36 @@ Sun Calendar|195
 N Hemisphere-359|202
 Disk-217|209
 Visual-153|216
-Warp Speed|223
-Warp 1-451|230
-Explosion-791|237
-Binary-code|244
-Matrix-173|251
-Matrix-536|258
-Circuit-744|265
-Wired Pattern-818|272
-Circuit-652|279
-Network Tunnel-384|286
-Networking-375|293
-Nodes-335|300
-Constellations|307
-Node-network-313|314
-Milky-way-675|321
-Milky-way-740|328
-Deep Space-449|335
-Space-624|342
-Starry-bg-199|349
-Blue Starry|356
-Milky-way-27|363
-Starry-sky-26|370
-North-star-2|377
-Stars-826|384
-Swirly-Stars-300|391
-Wavy Space-156|398
-Starry-bg-257|405
-Space Art|412
-Sky-576|419
-DarkStars|426
+Light Source-133|223
+Warp Speed|230
+Warp 1-451|237
+Explosion-791|244
+Binary-code|251
+Matrix-173|258
+Matrix-536|265
+Circuit-744|272
+Wired Pattern-818|279
+Circuit-652|286
+Network Tunnel-384|293
+Networking-375|300
+Nodes-335|307
+Constellations|314
+Node-network-313|321
+Milky-way-675|328
+Milky-way-740|335
+Deep Space-449|342
+Space-624|349
+Starry-bg-199|356
+Blue Starry|363
+Milky-way-27|370
+Starry-sky-26|377
+North-star-2|384
+Stars-826|391
+Swirly-Stars-300|398
+Wavy Space-156|405
+Starry-bg-257|412
+Space Art|419
+Sky-576|426
 DATA
 [Ufo-16]
 F=5748decc-f629-461c-9a36-a35a221fe21f|<1,1,0>|<0,0,0>|0|<0,0,0>|1|0
@@ -221,6 +221,13 @@ W1=bdbd7b5f-f04f-fbd5-860f-05d19a564226|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=bdbd7b5f-f04f-fbd5-860f-05d19a564226|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=bdbd7b5f-f04f-fbd5-860f-05d19a564226|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=bdbd7b5f-f04f-fbd5-860f-05d19a564226|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+[Light Source-133]
+F=81521125-d6c8-76fc-d5a4-1fb72d9c2d6f|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+C=81521125-d6c8-76fc-d5a4-1fb72d9c2d6f|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W1=81521125-d6c8-76fc-d5a4-1fb72d9c2d6f|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=81521125-d6c8-76fc-d5a4-1fb72d9c2d6f|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=81521125-d6c8-76fc-d5a4-1fb72d9c2d6f|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=81521125-d6c8-76fc-d5a4-1fb72d9c2d6f|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Warp Speed]
 F=7a104dc1-5e70-c064-2763-a8118d5950c8|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=7a104dc1-5e70-c064-2763-a8118d5950c8|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -424,10 +431,3 @@ W1=60fa0693-37cd-5f2c-f510-cd26d6f2ed47|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=60fa0693-37cd-5f2c-f510-cd26d6f2ed47|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=60fa0693-37cd-5f2c-f510-cd26d6f2ed47|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=60fa0693-37cd-5f2c-f510-cd26d6f2ed47|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[DarkStars]
-F=907c5afd-451b-0be8-a678-be111b8b27d0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=907c5afd-451b-0be8-a678-be111b8b27d0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=907c5afd-451b-0be8-a678-be111b8b27d0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=907c5afd-451b-0be8-a678-be111b8b27d0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=907c5afd-451b-0be8-a678-be111b8b27d0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=907c5afd-451b-0be8-a678-be111b8b27d0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
