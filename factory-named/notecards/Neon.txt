@@ -1,14 +1,15 @@
-BeachBar|12
-Cocktails|19
-GIRLS|26
-Margaritaville|33
-Neon Bar|40
-Neon Beer|47
-Neon Hot Dogs|54
-Route 66|61
-TIki Bar|68
-TR TIki Bar|75
-Wet Dreams|82
+BeachBar|13
+Cocktails|20
+GIRLS|27
+Margaritaville|34
+Neon Bar|41
+Neon Beer|48
+Neon Hot Dogs|55
+Route 66|62
+TIki Bar|69
+TR TIki Bar|76
+Wet Dreams|83
+Cannibis-90f|90
 DATA
 [BeachBar]
 F=453b7540-bdbb-6f82-b3ed-cfd05316c295|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -87,3 +88,10 @@ W1=34290b48-3828-274c-2502-c3b2be62f404|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=34290b48-3828-274c-2502-c3b2be62f404|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=34290b48-3828-274c-2502-c3b2be62f404|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=34290b48-3828-274c-2502-c3b2be62f404|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+[Cannibis-90f]
+F=dab182aa-dbe5-8ba8-30ee-d237e517c268|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+C=dab182aa-dbe5-8ba8-30ee-d237e517c268|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W1=dab182aa-dbe5-8ba8-30ee-d237e517c268|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=dab182aa-dbe5-8ba8-30ee-d237e517c268|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=dab182aa-dbe5-8ba8-30ee-d237e517c268|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=dab182aa-dbe5-8ba8-30ee-d237e517c268|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
