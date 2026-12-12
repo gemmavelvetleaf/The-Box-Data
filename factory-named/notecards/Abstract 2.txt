@@ -1,61 +1,53 @@
-Matrix-536|51
-Damask-431|58
-Deep Space-449|65
-TR Wave Pattern-758|72
-Yel Org Abstract|79
-Texture-265|86
-Floral-723|93
-Strawberries-660|100
-Stars-826|107
-Sleepy Tunnel-323|114
-Splat-2723429|121
-Blue-163|128
-News BG-741|135
-Monstera-873|142
-Light Ray-240|149
-Star orbs-371|156
-Learning-324|163
-Light-bulb-187|170
-Technology-59|177
-Blue stroked-240|184
-Swirly-Stars-300|191
-Color Ink-222|198
-Hexagons-503|205
-Gooey-076|212
-Green Streak-207|219
-Node-network-313|226
-Snow-292|233
-Wavy Space-156|240
-White Orbs-299|247
-Abstract-150|254
-Abstract-507|261
-Arrows-73|268
-Green Leaves-548|275
-AI Smoke-823|282
-Visual-153|289
-Colorful-255|296
-BG-273|303
-Chantakad-mountain|310
-Sunflower-105|317
-Daisies upright35|324
-Leaves Banches-317|331
-TR Cross-Hatch-248|338
-Triangle-272|345
-Dot-grid-105|352
-TR Floral-712|359
-Floral-734|366
-TR Flowers-176|373
-Poof-281|380
-BG-129|387
-Birds-128|394
+Damask-431|50
+Deep Space-449|57
+TR Wave Pattern-758|64
+Yel Org Abstract|71
+Texture-265|78
+Floral-723|85
+Strawberries-660|92
+Stars-826|99
+Sleepy Tunnel-323|106
+Splat-2723429|113
+Blue-163|120
+News BG-741|127
+Monstera-873|134
+Light Ray-240|141
+Star orbs-371|148
+Learning-324|155
+Light-bulb-187|162
+Technology-59|169
+Blue stroked-240|176
+Swirly-Stars-300|183
+Color Ink-222|190
+Hexagons-503|197
+Gooey-076|204
+Green Streak-207|211
+Node-network-313|218
+Snow-292|225
+Wavy Space-156|232
+White Orbs-299|239
+Abstract-150|246
+Abstract-507|253
+Arrows-73|260
+Green Leaves-548|267
+AI Smoke-823|274
+Visual-153|281
+Colorful-255|288
+BG-273|295
+Chantakad-mountain|302
+Sunflower-105|309
+Daisies upright35|316
+Leaves Banches-317|323
+TR Cross-Hatch-248|330
+Triangle-272|337
+Dot-grid-105|344
+TR Floral-712|351
+Floral-734|358
+TR Flowers-176|365
+Poof-281|372
+BG-129|379
+Birds-128|386
 DATA
-[Matrix-536]
-F=166dc25f-c9d6-f7d7-18f0-73a56eb1ebc0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=166dc25f-c9d6-f7d7-18f0-73a56eb1ebc0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=166dc25f-c9d6-f7d7-18f0-73a56eb1ebc0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=166dc25f-c9d6-f7d7-18f0-73a56eb1ebc0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=166dc25f-c9d6-f7d7-18f0-73a56eb1ebc0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=166dc25f-c9d6-f7d7-18f0-73a56eb1ebc0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Damask-431]
 F=a201db62-48d9-e585-a32f-9531ad29711f|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=a201db62-48d9-e585-a32f-9531ad29711f|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
