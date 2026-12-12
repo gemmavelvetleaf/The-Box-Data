@@ -6,8 +6,8 @@ Abstract 3
 Brick-Stone
 Clouds & Skies
 Fantasy & Steampunk
-Space Tech & Sci-fi
-Space Tech & Sci-fi 2
+Space-Tech-Sci-fi
+Space-Tech-Sci-fi 2
 Water-Rain
 Flowers-Foliage
 Flowers-Foliage 2
