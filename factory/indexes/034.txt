@@ -7,42 +7,8 @@ SCENE|004|Flowers-647
 SCENE|005|TR Leaves-518
 SCENE|006|Puzzle-126
 SCENE|007|Ruby-Streaked-370
-SCENE|008|Scale on BG
-SCENE|009|Sea Critters 2
-SCENE|010|Smoke-272
-SCENE|011|Soft Flowers-570
-SCENE|012|Sparkle on Red-157
-SCENE|013|TR Diamonds-269
-SCENE|014|Standing-crowd-245
-SCENE|015|Triangles-144
-SCENE|016|Twigs-465
-SCENE|017|Vine Pattern-647
-SCENE|018|Warp Speed
-SCENE|019|Warp 1-451
-SCENE|020|Explosion-791
-SCENE|021|Web-520
-SCENE|022|Numbers-401
-SCENE|023|Op Art Flowers-129
-SCENE|024|Orange Flare-146
-SCENE|025|Ordered Stars-304
-SCENE|026|Particles-710
-SCENE|027|Pastel streaks-268
-SCENE|028|Girl on Swing-322
-SCENE|029|Blue lightning-229
-SCENE|030|Blue Streaked-892
-SCENE|031|Blue Slider-101
-SCENE|032|Blue Wave-103
-SCENE|033|Circular-837
-SCENE|034|TR Music-209
-SCENE|035|Diagonal Squares-272
-SCENE|036|Abs-238
-SCENE|037|Abstract Sunset-184
-SCENE|038|Abstract Sunset-341
-SCENE|039|Abstract-203
-SCENE|040|Abstract-686
-SCENE|041|Autumn-341
-SCENE|042|BG-3084
-SCENE|043|Carnival-631
-SCENE|044|Comic Zap-938
-SCENE|045|Ice Bream Cones-328
-SCENE|046|Cubes-447
+SCENE|008|Sea Critters 2
+SCENE|009|Smoke-272
+SCENE|010|Soft Flowers-570
+SCENE|011|Sparkle on Red-157
+SCENE|012|TR Diamonds-269
