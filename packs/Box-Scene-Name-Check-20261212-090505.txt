@@ -1,0 +1,16 @@
+﻿THE BOX - DUPLICATE SCENE NAMES
+Folder: E:\SecondLife Stuff\The Box\Github\The-Box-Data\packs
+Scanned: 2026-12-12 09:05:05
+Text files scanned: 32
+Scene headers found: 1073
+Unique scene names: 1072
+Names appearing more than once: 1
+Files that could not be read: 0
+
+Matches ignore case and repeated spaces. Differences in punctuation remain different names.
+These are NAME matches only; scene bodies and textures are NOT compared.
+
+1. [Constellations] - 2 occurrences
+    Frames.txt (line 9; header [Constellations])
+    Space Tech & Sci-fi.txt (line 145; header [Constellations])
+
