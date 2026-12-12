@@ -1,8 +1,8 @@
 BOXPAGE=1|000|0|18
 PACK|017|3|Animations
 PACK|000|5|Defaults
-PACK|049|53|Abstract
-PACK|033|54|Abstract 2
+PACK|049|52|Abstract
+PACK|033|53|Abstract 2
 PACK|034|47|Abstract 3
 PACK|007|31|Brick-Stone
 PACK|048|39|Clouds & Skies
@@ -12,7 +12,7 @@ PACK|018|19|Water-Rain
 PACK|019|54|Flowers-Foliage
 PACK|020|29|Flowers-Foliage 2
 PACK|021|33|Foods
-PACK|022|40|Frames
+PACK|022|41|Frames
 PACK|008|21|Windows
 PACK|010|54|Indoors
 PACK|011|54|Indoors 2
