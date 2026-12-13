@@ -1,51 +1,50 @@
-Foam Ducks|49
-Carrot-4818|56
-Leafy-6804|63
-Pattern-95|70
-Traffic-signs|77
-Post-its-6660|84
-TR Points-2069|91
-TR Cubes-988|98
-TR Fence-985|105
-TR Flowers-947|115
-TR Art-Nouveau-531|122
-TR Pattern-981|129
-TR Sprials-9499|136
-TR Flowers-8294|143
-TR Pattern-7535|150
-TR Balloon-7923|157
-TR Ornamental-132|164
-TR Colorful-135|171
-TR Art-712|178
-TR Music-892|185
-TR Sheet-music|192
-TR Abstract-6090|199
-TR Leaves-939|206
-Cats-545|213
-Blue Cubes-248|220
-Flower Vectors-129|227
-Tropical-Leaves-339|234
-Red-Sparkles-300|241
-Yellow Leaves-81|248
-Sheets-341|255
-Rose-BG-671|262
-Roses-469|269
-Sand Critters-674|276
-Tomatoes-740|283
-Classic Roses-582|290
-Color Dots-2195|297
-Cash Pile-163|304
-Op Art-304|311
-Vector Snow-129|318
-Damask-937|325
-Vinyl Records-803|332
-Water Drops-107|339
-Strawberries-869|346
-Doiles-145|353
-Drawn Leaves|360
-Filigree-716|367
-Abstract-1512|374
-Retro-423|381
+Foam Ducks|48
+Carrot-4818|55
+Leafy-6804|62
+Pattern-95|69
+Traffic-signs|76
+Post-its-6660|83
+TR Points-2069|90
+TR Cubes-988|97
+TR Fence-985|104
+TR Flowers-947|114
+TR Art-Nouveau-531|121
+TR Pattern-981|128
+TR Sprials-9499|135
+TR Flowers-8294|142
+TR Pattern-7535|149
+TR Balloon-7923|156
+TR Ornamental-132|163
+TR Colorful-135|170
+TR Art-712|177
+TR Music-892|184
+TR Sheet-music|191
+TR Abstract-6090|198
+TR Leaves-939|205
+Cats-545|212
+Blue Cubes-248|219
+Flower Vectors-129|226
+Tropical-Leaves-339|233
+Red-Sparkles-300|240
+Yellow Leaves-81|247
+Sheets-341|254
+Rose-BG-671|261
+Roses-469|268
+Sand Critters-674|275
+Tomatoes-740|282
+Classic Roses-582|289
+Color Dots-2195|296
+Cash Pile-163|303
+Op Art-304|310
+Vector Snow-129|317
+Damask-937|324
+Vinyl Records-803|331
+Water Drops-107|338
+Strawberries-869|345
+Doiles-145|352
+Drawn Leaves|359
+Filigree-716|366
+Abstract-1512|373
 DATA
 [Foam Ducks]
 F=ceff46a9-2166-4656-5d45-07560f7f9adc|<1.75,1,0>|<0,0,0>|3.141593|<1,1,1>|1|1
@@ -379,10 +378,3 @@ W1=16f56eee-1c36-870b-8862-fd3483551b70|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=16f56eee-1c36-870b-8862-fd3483551b70|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=16f56eee-1c36-870b-8862-fd3483551b70|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=16f56eee-1c36-870b-8862-fd3483551b70|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[Retro-423]
-F=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
