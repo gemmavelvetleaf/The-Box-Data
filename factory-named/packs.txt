@@ -21,6 +21,7 @@ Outdoors
 Outdoors 2
 Neon
 Objects
+Textures
 Patterns
 Patterns 2
 Patterns 3
@@ -29,4 +30,3 @@ Psychedelic
 Seasonal
 Seasonal 2
 Seasonal 3
-Textures
