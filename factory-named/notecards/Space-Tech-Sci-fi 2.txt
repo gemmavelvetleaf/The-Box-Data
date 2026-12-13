@@ -1,30 +1,22 @@
-Retro-423|20
-DarkStars|27
-In the stars|34
-In the stars 2|41
-In The Stars 3|48
-Milky Way|55
-Northern-lights|62
-Web-520|69
-Circles-734|76
-Hexagon-702|83
-Hexagons-503|90
-Hexagons-314|97
-Cubes-447|104
-Particles-710|111
-Star orbs-371|118
-Dangling Stars-1877|125
-Hanging Gold Stars-67|132
-Hanging Stars-845|139
-Ordered Stars-304|146
+DarkStars|19
+In the stars|26
+In the stars 2|33
+In The Stars 3|40
+Milky Way|47
+Northern-lights|54
+Web-520|61
+Circles-734|68
+Hexagon-702|75
+Hexagons-503|82
+Hexagons-314|89
+Cubes-447|96
+Particles-710|103
+Star orbs-371|110
+Dangling Stars-1877|117
+Hanging Gold Stars-67|124
+Hanging Stars-845|131
+Ordered Stars-304|138
 DATA
-[Retro-423]
-F=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=29346864-03c4-67d3-86c5-354855a31425|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [DarkStars]
 F=907c5afd-451b-0be8-a678-be111b8b27d0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=907c5afd-451b-0be8-a678-be111b8b27d0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1

@@ -10,6 +10,8 @@ City-820
 City-584
 Abstract Sunset-341
 Abstract Sunset-184
+Mountains-683
+Orange Mountains
 Abstract Video
 Abstract-362
 Doodles-596
@@ -24,8 +26,6 @@ Bokeh-48
 Field-172
 Mountains-955
 Hill-902
-Mountains-683
-Orange Mountains
 Wave-190
 Pastel Wolf Landscape
 Snowy-trees
