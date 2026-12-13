@@ -1,15 +1,12 @@
 BOXPACK=1|034|Abstract 3
-SCENE|000|Questioins-109
-SCENE|001|Rainbow Abstract-148
-SCENE|002|Rainstorm-586
-SCENE|003|TR Diamond-132
-SCENE|004|Flowers-647
-SCENE|005|TR Leaves-518
-SCENE|006|Puzzle-126
-SCENE|007|Ruby-Streaked-370
-SCENE|008|Sea Critters 2
-SCENE|009|Smoke-272
-SCENE|010|Soft Flowers-570
-SCENE|011|Sparkle on Red-157
-SCENE|012|TR Diamonds-269
-SCENE|013|Carnival-631
+SCENE|000|Rainbow Abstract-148
+SCENE|001|Rainstorm-586
+SCENE|002|TR Diamond-132
+SCENE|003|Flowers-647
+SCENE|004|TR Leaves-518
+SCENE|005|Puzzle-126
+SCENE|006|Ruby-Streaked-370
+SCENE|007|Sea Critters 2
+SCENE|008|Soft Flowers-570
+SCENE|009|Sparkle on Red-157
+SCENE|010|Carnival-631

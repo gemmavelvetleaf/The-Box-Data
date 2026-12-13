@@ -1,9 +1,9 @@
 BOXFACTORY=1
 PACK|017|3|Animations
 PACK|000|5|Defaults
-PACK|049|52|Abstract
+PACK|049|54|Abstract
 PACK|033|54|Abstract 2
-PACK|034|14|Abstract 3
+PACK|034|11|Abstract 3
 PACK|007|31|Brick-Stone
 PACK|048|39|Clouds & Skies
 PACK|047|16|Fantasy & Steampunk
@@ -22,12 +22,12 @@ PACK|012|37|Outdoors
 PACK|030|11|Outdoors 2
 PACK|027|12|Neon
 PACK|013|30|Objects
+PACK|014|27|Textures
 PACK|002|54|Patterns
 PACK|003|54|Patterns 2
 PACK|004|53|Patterns 3
 PACK|005|47|Patterns 4
-PACK|006|34|Psychedelic
+PACK|006|36|Psychedelic
 PACK|015|54|Seasonal
 PACK|016|54|Seasonal 2
 PACK|041|7|Seasonal 3
-PACK|014|27|Textures
