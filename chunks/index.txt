@@ -25,8 +25,8 @@ Objects|h0b20f72441b0|5
 Textures|hc18e2ddf0e05|5
 Patterns|h52b95852d80e|9
 Patterns 2|hb8d96c78992a|9
-Patterns 3|h425c0ae3c571|9
-Patterns 4|hccf3ef61ed82|8
+Patterns 3|h602d49ecb807|9
+Patterns 4|ha83698d6e5f2|8
 Psychedelic|h232cda8e529d|6
 Seasonal|h02c95d365ebd|9
 Seasonal 2|hce47153dd6af|9

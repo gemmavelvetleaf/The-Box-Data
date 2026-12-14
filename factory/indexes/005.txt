@@ -45,4 +45,3 @@ SCENE|042|Strawberries-869
 SCENE|043|Doiles-145
 SCENE|044|Drawn Leaves
 SCENE|045|Filigree-716
-SCENE|046|Abstract-1512
