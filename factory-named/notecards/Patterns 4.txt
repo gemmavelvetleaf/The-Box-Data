@@ -1,50 +1,49 @@
-Foam Ducks|48
-Carrot-4818|55
-Leafy-6804|62
-Pattern-95|69
-Traffic-signs|76
-Post-its-6660|83
-TR Points-2069|90
-TR Cubes-988|97
-TR Fence-985|104
-TR Flowers-947|114
-TR Art-Nouveau-531|121
-TR Pattern-981|128
-TR Sprials-9499|135
-TR Flowers-8294|142
-TR Pattern-7535|149
-TR Balloon-7923|156
-TR Ornamental-132|163
-TR Colorful-135|170
-TR Art-712|177
-TR Music-892|184
-TR Sheet-music|191
-TR Abstract-6090|198
-TR Leaves-939|205
-Cats-545|212
-Blue Cubes-248|219
-Flower Vectors-129|226
-Tropical-Leaves-339|233
-Red-Sparkles-300|240
-Yellow Leaves-81|247
-Sheets-341|254
-Rose-BG-671|261
-Roses-469|268
-Sand Critters-674|275
-Tomatoes-740|282
-Classic Roses-582|289
-Color Dots-2195|296
-Cash Pile-163|303
-Op Art-304|310
-Vector Snow-129|317
-Damask-937|324
-Vinyl Records-803|331
-Water Drops-107|338
-Strawberries-869|345
-Doiles-145|352
-Drawn Leaves|359
-Filigree-716|366
-Abstract-1512|373
+Foam Ducks|47
+Carrot-4818|54
+Leafy-6804|61
+Pattern-95|68
+Traffic-signs|75
+Post-its-6660|82
+TR Points-2069|89
+TR Cubes-988|96
+TR Fence-985|103
+TR Flowers-947|113
+TR Art-Nouveau-531|120
+TR Pattern-981|127
+TR Sprials-9499|134
+TR Flowers-8294|141
+TR Pattern-7535|148
+TR Balloon-7923|155
+TR Ornamental-132|162
+TR Colorful-135|169
+TR Art-712|176
+TR Music-892|183
+TR Sheet-music|190
+TR Abstract-6090|197
+TR Leaves-939|204
+Cats-545|211
+Blue Cubes-248|218
+Flower Vectors-129|225
+Tropical-Leaves-339|232
+Red-Sparkles-300|239
+Yellow Leaves-81|246
+Sheets-341|253
+Rose-BG-671|260
+Roses-469|267
+Sand Critters-674|274
+Tomatoes-740|281
+Classic Roses-582|288
+Color Dots-2195|295
+Cash Pile-163|302
+Op Art-304|309
+Vector Snow-129|316
+Damask-937|323
+Vinyl Records-803|330
+Water Drops-107|337
+Strawberries-869|344
+Doiles-145|351
+Drawn Leaves|358
+Filigree-716|365
 DATA
 [Foam Ducks]
 F=ceff46a9-2166-4656-5d45-07560f7f9adc|<1.75,1,0>|<0,0,0>|3.141593|<1,1,1>|1|1
@@ -371,10 +370,3 @@ W1=47e636e6-231b-622e-9b07-a038161ad4f3|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=47e636e6-231b-622e-9b07-a038161ad4f3|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=47e636e6-231b-622e-9b07-a038161ad4f3|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=47e636e6-231b-622e-9b07-a038161ad4f3|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[Abstract-1512]
-F=16f56eee-1c36-870b-8862-fd3483551b70|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=16f56eee-1c36-870b-8862-fd3483551b70|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=16f56eee-1c36-870b-8862-fd3483551b70|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=16f56eee-1c36-870b-8862-fd3483551b70|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=16f56eee-1c36-870b-8862-fd3483551b70|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=16f56eee-1c36-870b-8862-fd3483551b70|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
