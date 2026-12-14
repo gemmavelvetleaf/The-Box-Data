@@ -1,57 +1,49 @@
-Waterfall w-Moonset|39
-Mountain Temple-883|46
-Cloud centered|53
-Lost-cloud-594|60
-Sorcerers Desk-994|67
-Piranhas-123|74
-Orange Moonset-866|81
-Walled Stream-817|88
-Pink Moonset-861|95
-Passage-775|102
-Phoenix-923|109
-Take Me I'm Yours-482|116
-House and Waterfall-264|123
-Sky Towers-fantasy-782|130
-Flutie AI-912|137
-Mountainside Village-914|144
-Moon-746|151
-Icy-Mountain-Plain-212|158
-Gnome Lake-767|165
-Mushroom-house-773|172
-Huge Tunnel-275|179
-Hazy Visitor-284|186
-Space Pad-286|193
-Secret Entrance-648|200
-Horse-339|207
-Hazy Footbridge-195|214
-Night time Waterfall-816|221
-Backlit AI Tree-851|228
-Cabin in the Snow-1964361|235
-Heart-116|242
-Lakeside Park-152|249
-Night Horizon-487|256
-Sky Castle-148|263
-Dragon-476|270
-UFO-126|277
-Welcome Fish-872|284
-Moon Deer-816|291
-Night Rays-307|298
+Waterfall w-Moonset|38
+Mountain Temple-883|45
+Lost-cloud-594|52
+Sorcerers Desk-994|59
+Piranhas-123|66
+Orange Moonset-866|73
+Walled Stream-817|80
+Pink Moonset-861|87
+Passage-775|94
+Phoenix-923|101
+Take Me I'm Yours-482|108
+House and Waterfall-264|115
+Sky Towers-fantasy-782|122
+Flutie AI-912|129
+Mountainside Village-914|136
+Moon-746|143
+Icy-Mountain-Plain-212|150
+Gnome Lake-767|157
+Mushroom-house-773|164
+Huge Tunnel-275|171
+Hazy Visitor-284|178
+Space Pad-286|185
+Secret Entrance-648|192
+Horse-339|199
+Hazy Footbridge-195|206
+Night time Waterfall-816|213
+Backlit AI Tree-851|220
+Cabin in the Snow-1964361|227
+Heart-116|234
+Lakeside Park-152|241
+Night Horizon-487|248
+Sky Castle-148|255
+Dragon-476|262
+UFO-126|269
+Welcome Fish-872|276
+Moon Deer-816|283
+Night Rays-307|290
 DATA
 [Waterfall w-Moonset]
-F=4e3c9a14-ee36-3cfb-ef09-5e2e0b392bea|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=4e3c9a14-ee36-3cfb-ef09-5e2e0b392bea|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=4e3c9a14-ee36-3cfb-ef09-5e2e0b392bea|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=4e3c9a14-ee36-3cfb-ef09-5e2e0b392bea|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=4e3c9a14-ee36-3cfb-ef09-5e2e0b392bea|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=4e3c9a14-ee36-3cfb-ef09-5e2e0b392bea|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+F=828131ea-0d35-8bda-b119-bdbca7cb4187|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+C=828131ea-0d35-8bda-b119-bdbca7cb4187|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W1=828131ea-0d35-8bda-b119-bdbca7cb4187|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=828131ea-0d35-8bda-b119-bdbca7cb4187|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=828131ea-0d35-8bda-b119-bdbca7cb4187|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=828131ea-0d35-8bda-b119-bdbca7cb4187|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Mountain Temple-883]
-F=6e6e967e-48fb-aece-59b3-861927a3639b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=6e6e967e-48fb-aece-59b3-861927a3639b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=6e6e967e-48fb-aece-59b3-861927a3639b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=6e6e967e-48fb-aece-59b3-861927a3639b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=6e6e967e-48fb-aece-59b3-861927a3639b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=6e6e967e-48fb-aece-59b3-861927a3639b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[Cloud centered]
 F=6e6e967e-48fb-aece-59b3-861927a3639b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=6e6e967e-48fb-aece-59b3-861927a3639b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W1=6e6e967e-48fb-aece-59b3-861927a3639b|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -90,9 +82,9 @@ W4=a07d1bb7-e97f-1f8b-3dc3-1ce19e8f5532|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 F=846c478b-397c-66d6-1b71-8c3717a7d27d|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=846c478b-397c-66d6-1b71-8c3717a7d27d|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W1=846c478b-397c-66d6-1b71-8c3717a7d27d|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=846c478b-397c-66d6-1b71-8c3717a7d27d|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=846c478b-397c-66d6-1b71-8c3717a7d27d|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=846c478b-397c-66d6-1b71-8c3717a7d27d|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=846c478b-397c-66d6-1b71-8c3717a7d27d|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=846c478b-397c-66d6-1b71-8c3717a7d27d|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Pink Moonset-861]
 F=48559ba0-02a2-9e7b-8dcb-5f052f20919a|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=48559ba0-02a2-9e7b-8dcb-5f052f20919a|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
