@@ -1,33 +1,30 @@
-Take Me I'm Yours-482|31
-UFO-126|38
-Night Horizon-487|45
-DarkStars|52
-In the stars|59
-In the stars 2|66
-In The Stars 3|73
-Milky Way|80
-Northern-lights|87
-Web-520|94
-Circles-734|101
-Hexagon-702|108
-Hexagons-503|115
-Hexagons-314|122
-Cubes-447|129
-Particles-710|136
-Star orbs-371|143
-Dangling Stars-1877|150
-Hanging Gold Stars-67|157
-Hanging Stars-845|164
-Ordered Stars-304|171
-Huge Tunnel-275|178
-Hazy Visitor-284|185
-Space Pad-286|192
-Moon-746|199
-House and Waterfall-264|206
-Sky Towers-782|213
-Flutie AI-912|220
-Pink Moonset-861|227
-Orange Moonset-866|234
+Take Me I'm Yours-482|28
+UFO-126|35
+Night Horizon-487|42
+DarkStars|49
+In the stars|56
+In the stars 2|63
+In The Stars 3|70
+Milky Way|77
+Northern-lights|84
+Web-520|91
+Circles-734|98
+Hexagon-702|105
+Hexagons-503|112
+Hexagons-314|119
+Cubes-447|126
+Particles-710|133
+Star orbs-371|140
+Dangling Stars-1877|147
+Hanging Gold Stars-67|154
+Hanging Stars-845|161
+Ordered Stars-304|168
+Huge Tunnel-275|175
+Hazy Visitor-284|182
+Space Pad-286|189
+Moon-746|196
+Pink Moonset-861|203
+Orange Moonset-866|210
 DATA
 [Take Me I'm Yours-482]
 F=98d8d9d5-c13a-e47b-2128-689f9bc2092e|<1,1,0>|<0,0,0>|0|<0.141177,0.141177,0.141177>|1|1
@@ -204,27 +201,6 @@ W1=34d4c2df-6428-26a4-832f-df8dee59f9e1|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=34d4c2df-6428-26a4-832f-df8dee59f9e1|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=34d4c2df-6428-26a4-832f-df8dee59f9e1|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=34d4c2df-6428-26a4-832f-df8dee59f9e1|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[House and Waterfall-264]
-F=c91a6d43-5e87-1b06-6450-58e21bd5023e|<-0.032993,-0.032993,0>|<-0.199988,0.700034,0>|0|<1,1,1>|1|1
-C=c91a6d43-5e87-1b06-6450-58e21bd5023e|<0.2,0.1,0>|<0,0.400006,0>|0|<1,1,1>|1|1
-W1=c91a6d43-5e87-1b06-6450-58e21bd5023e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=c91a6d43-5e87-1b06-6450-58e21bd5023e|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=c91a6d43-5e87-1b06-6450-58e21bd5023e|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=c91a6d43-5e87-1b06-6450-58e21bd5023e|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[Sky Towers-782]
-F=62f82bac-3d8e-fdd6-f226-43683fb6d243|<0.5,0.4,0>|<0.100009,0.700003,0>|0|<1,1,1>|1|1
-C=62f82bac-3d8e-fdd6-f226-43683fb6d243|<0.5,0.35,0>|<-0.800012,0.299997,0>|0|<1,1,1>|1|1
-W1=62f82bac-3d8e-fdd6-f226-43683fb6d243|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=62f82bac-3d8e-fdd6-f226-43683fb6d243|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=62f82bac-3d8e-fdd6-f226-43683fb6d243|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=62f82bac-3d8e-fdd6-f226-43683fb6d243|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[Flutie AI-912]
-F=0a9ba04a-f766-816f-aed8-2ecec3bb8613|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=0a9ba04a-f766-816f-aed8-2ecec3bb8613|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=0a9ba04a-f766-816f-aed8-2ecec3bb8613|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=0a9ba04a-f766-816f-aed8-2ecec3bb8613|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=0a9ba04a-f766-816f-aed8-2ecec3bb8613|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=0a9ba04a-f766-816f-aed8-2ecec3bb8613|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Pink Moonset-861]
 F=48559ba0-02a2-9e7b-8dcb-5f052f20919a|<0.3,0.2,0>|<-0.199988,-0.400006,0>|0|<1,1,1>|1|1
 C=48559ba0-02a2-9e7b-8dcb-5f052f20919a|<0.2,0.2,0>|<-0.299997,-0.199988,0>|0|<1,1,1>|1|1

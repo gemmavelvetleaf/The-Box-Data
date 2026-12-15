@@ -1,51 +1,52 @@
-Sky Hole-7860|49
-Foggy Marsh|56
-Forest Haze|63
-New-years-19|70
-Fireworks-87|77
-Fireworks-18|84
-On Grass|91
-Long Green Lawn|98
-Peaceful Scandanavia|105
-Lake Blue Shorts|112
-Beachfront SL|119
-Desert|126
-Forest Walk|133
-Backlit Dark Woods|140
-Gray Woods|147
-Pool-34|154
-Tree-927|161
-Fog-75|168
-Forest Set-310|175
-In the Bush-224|182
-Morning-mist-44|189
-Snow-601|196
-Pagoda-47|203
-Trees-817|210
-Snow-lake-10|217
-Snowy House tree|224
-New Year Tree|231
-Forest-372|238
-Spooky Forest w-stars|245
-TR Spooky Forest|252
-Snow-765|259
-Larry|266
-Sheep|273
-Sheep 2|280
-Trevi-Fountain|287
-Buikslotermeer|294
-Rocky Beach|301
-Behind Everest|308
-Barnaslingan|315
-Bloem Hill 3|322
-blue_grotto|329
-Grassy Hill-217|336
-Snowy Forest-68|343
-Bryanston Park|350
-Snow-386|357
-Boardwalk-636|364
-Wooden-table-101|371
-Ocean-18|378
+Sky Hole-7860|50
+Foggy Marsh|57
+Forest Haze|64
+New-years-19|71
+Fireworks-87|78
+Fireworks-18|85
+On Grass|92
+Long Green Lawn|99
+Peaceful Scandanavia|106
+Lake Blue Shorts|113
+Beachfront SL|120
+Desert|127
+Forest Walk|134
+Backlit Dark Woods|141
+Gray Woods|148
+Pool-34|155
+Tree-927|162
+Fog-75|169
+Forest Set-310|176
+In the Bush-224|183
+Morning-mist-44|190
+Snow-601|197
+Pagoda-47|204
+Trees-817|211
+Snow-lake-10|218
+Snowy House tree|225
+New Year Tree|232
+Forest-372|239
+Spooky Forest w-stars|246
+TR Spooky Forest|253
+Snow-765|260
+Larry|267
+Sheep|274
+Sheep 2|281
+Trevi-Fountain|288
+Buikslotermeer|295
+Rocky Beach|302
+Behind Everest|309
+Barnaslingan|316
+Bloem Hill 3|323
+blue_grotto|330
+Grassy Hill-217|337
+Snowy Forest-68|344
+Bryanston Park|351
+Snow-386|358
+Boardwalk-636|365
+Wooden-table-101|372
+Ocean-18|379
+Leafy Arch|386
 DATA
 [Sky Hole-7860]
 F=e38fe5cf-e433-01e1-d80a-a6b01beb64e0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -383,3 +384,10 @@ W1=16010f77-afec-b01e-ba19-612f574a19a0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=16010f77-afec-b01e-ba19-612f574a19a0|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=16010f77-afec-b01e-ba19-612f574a19a0|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=16010f77-afec-b01e-ba19-612f574a19a0|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+[Leafy Arch]
+F=828131ea-0d35-8bda-b119-bdbca7cb4187|<0.2,0.3,0>|<-0.599994,-0.100009,0>|0|<1,1,1>|1|1
+C=828131ea-0d35-8bda-b119-bdbca7cb4187|<0.5,0.6,0>|<0.199988,0.049989,0>|0|<1,1,1>|1|1
+W1=828131ea-0d35-8bda-b119-bdbca7cb4187|<1,0.8,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=828131ea-0d35-8bda-b119-bdbca7cb4187|<-1,0.8,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=828131ea-0d35-8bda-b119-bdbca7cb4187|<1,0.8,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=828131ea-0d35-8bda-b119-bdbca7cb4187|<-1,0.8,0>|<0,0,0>|0|<1,1,1>|1|1
