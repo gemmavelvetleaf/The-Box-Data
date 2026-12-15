@@ -1,7 +1,7 @@
 BOXPACK=1|055|New Scenes
 SCENE|000|Waterfall w-Moonset
 SCENE|001|Mountain Temple-883
-SCENE|002|Cloud centered
+SCENE|002|Leafy Arch
 SCENE|003|Lost-cloud-594
 SCENE|004|Sorcerers Desk-994
 SCENE|005|Piranhas-123
