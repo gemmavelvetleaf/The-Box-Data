@@ -12,7 +12,7 @@ SCENE|009|Passage-775
 SCENE|010|Phoenix-923
 SCENE|011|Take Me I'm Yours-482
 SCENE|012|House and Waterfall-264
-SCENE|013|Sky Towers-fantasy-782
+SCENE|013|Sky Towers-782
 SCENE|014|Flutie AI-912
 SCENE|015|Mountainside Village-914
 SCENE|016|Moon-746
@@ -23,11 +23,11 @@ SCENE|020|Huge Tunnel-275
 SCENE|021|Hazy Visitor-284
 SCENE|022|Space Pad-286
 SCENE|023|Secret Entrance-648
-SCENE|024|Horse-339
+SCENE|024|Pegasus-339
 SCENE|025|Hazy Footbridge-195
 SCENE|026|Night time Waterfall-816
 SCENE|027|Backlit AI Tree-851
-SCENE|028|Cabin in the Snow-1964361
+SCENE|028|Cabin in the Snow-196
 SCENE|029|Heart-116
 SCENE|030|Lakeside Park-152
 SCENE|031|Night Horizon-487
