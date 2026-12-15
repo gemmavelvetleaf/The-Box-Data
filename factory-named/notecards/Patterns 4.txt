@@ -1,50 +1,58 @@
-Foam Ducks|47
-Carrot-4818|54
-Leafy-6804|61
-Pattern-95|68
-Traffic-signs|75
-Post-its-6660|82
-TR Points-2069|89
-TR Cubes-988|96
-TR Fence-985|103
-TR Flowers-947|113
-TR Art-Nouveau-531|120
-TR Pattern-981|127
-TR Sprials-9499|134
-TR Flowers-8294|141
-TR Pattern-7535|148
-TR Balloon-7923|155
-TR Ornamental-132|162
-TR Colorful-135|169
-TR Art-712|176
-TR Music-892|183
-TR Sheet-music|190
-TR Abstract-6090|197
-TR Leaves-939|204
-Cats-545|211
-Blue Cubes-248|218
-Flower Vectors-129|225
-Tropical-Leaves-339|232
-Red-Sparkles-300|239
-Yellow Leaves-81|246
-Sheets-341|253
-Rose-BG-671|260
-Roses-469|267
-Sand Critters-674|274
-Tomatoes-740|281
-Classic Roses-582|288
-Color Dots-2195|295
-Cash Pile-163|302
-Op Art-304|309
-Vector Snow-129|316
-Damask-937|323
-Vinyl Records-803|330
-Water Drops-107|337
-Strawberries-869|344
-Doiles-145|351
-Drawn Leaves|358
-Filigree-716|365
+Welcome Fish-872|48
+Foam Ducks|55
+Carrot-4818|62
+Leafy-6804|69
+Pattern-95|76
+Traffic-signs|83
+Post-its-6660|90
+TR Points-2069|97
+TR Cubes-988|104
+TR Fence-985|111
+TR Flowers-947|121
+TR Art-Nouveau-531|128
+TR Pattern-981|135
+TR Sprials-9499|142
+TR Flowers-8294|149
+TR Pattern-7535|156
+TR Balloon-7923|163
+TR Ornamental-132|170
+TR Colorful-135|177
+TR Art-712|184
+TR Music-892|191
+TR Sheet-music|198
+TR Abstract-6090|205
+TR Leaves-939|212
+Cats-545|219
+Blue Cubes-248|226
+Flower Vectors-129|233
+Tropical-Leaves-339|240
+Red-Sparkles-300|247
+Yellow Leaves-81|254
+Sheets-341|261
+Rose-BG-671|268
+Roses-469|275
+Sand Critters-674|282
+Tomatoes-740|289
+Classic Roses-582|296
+Color Dots-2195|303
+Cash Pile-163|310
+Op Art-304|317
+Vector Snow-129|324
+Damask-937|331
+Vinyl Records-803|338
+Water Drops-107|345
+Strawberries-869|352
+Doiles-145|359
+Drawn Leaves|366
+Filigree-716|373
 DATA
+[Welcome Fish-872]
+F=ca9a2938-38a2-59fc-375e-9d644e73f9f5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+C=ca9a2938-38a2-59fc-375e-9d644e73f9f5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W1=ca9a2938-38a2-59fc-375e-9d644e73f9f5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=ca9a2938-38a2-59fc-375e-9d644e73f9f5|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=ca9a2938-38a2-59fc-375e-9d644e73f9f5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=ca9a2938-38a2-59fc-375e-9d644e73f9f5|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Foam Ducks]
 F=ceff46a9-2166-4656-5d45-07560f7f9adc|<1.75,1,0>|<0,0,0>|3.141593|<1,1,1>|1|1
 C=ceff46a9-2166-4656-5d45-07560f7f9adc|<1.75,1,0>|<0,0,0>|3.141593|<1,1,1>|1|1

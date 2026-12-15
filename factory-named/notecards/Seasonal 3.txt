@@ -1,10 +1,11 @@
-Christmas Frame-445|8
-Christmas-2997|15
-Christmas-57|22
-Christmas-banner-299|29
-Christmas-Trees-294|36
-2 Gold Hearts-232|43
-Colored Lights-191|50
+Christmas Frame-445|9
+Christmas-2997|16
+Christmas-57|23
+Christmas-banner-299|30
+Christmas-Trees-294|37
+2 Gold Hearts-232|44
+Colored Lights-191|51
+Cabin in the Snow-196|58
 DATA
 [Christmas Frame-445]
 F=6c109228-dcb7-9eb9-e778-1b461d7ee512|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -55,3 +56,10 @@ W1=fe0467f7-0bce-dd38-1e0d-98b2f54e52f4|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=fe0467f7-0bce-dd38-1e0d-98b2f54e52f4|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=fe0467f7-0bce-dd38-1e0d-98b2f54e52f4|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=fe0467f7-0bce-dd38-1e0d-98b2f54e52f4|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+[Cabin in the Snow-196]
+F=613856fc-7e4e-04d8-467c-04fb0ba3f459|<0.5,-0.4,0>|<-0.100009,-0.700003,0>|0|<1,1,1>|1|1
+C=613856fc-7e4e-04d8-467c-04fb0ba3f459|<0.4,-0.2,0>|<-0.100009,-0.599994,0>|0|<1,1,1>|1|1
+W1=613856fc-7e4e-04d8-467c-04fb0ba3f459|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=613856fc-7e4e-04d8-467c-04fb0ba3f459|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=613856fc-7e4e-04d8-467c-04fb0ba3f459|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=613856fc-7e4e-04d8-467c-04fb0ba3f459|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
