@@ -18,7 +18,6 @@ Indoors
 Indoors 2
 Indoors 3
 Outdoors
-Outdoors 2
 Neon
 Objects
 Textures
