@@ -3,6 +3,7 @@ Wall-823
 Wood-763
 Movie Motif
 Worn Wall
+Pastel Cloud-413
 Off-White Stucco
 Tan Wall Texture
 Light Tan Paper
@@ -22,7 +23,6 @@ Light Gray Wall w-trim
 Cracked Wall
 Off White Door Curtain
 Mod Wood Panel
-AI Tunnel
 Black Honeycomb
 Gray Plaster
 Yellow Gold Tiles

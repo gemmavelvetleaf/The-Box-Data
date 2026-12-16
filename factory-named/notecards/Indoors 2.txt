@@ -3,26 +3,26 @@ Wall-823|62
 Wood-763|69
 Movie Motif|76
 Worn Wall|83
-Off-White Stucco|90
-Tan Wall Texture|97
-Light Tan Paper|104
-Natural Wood Panel|111
-Pink Toile|118
-Concrete Jungle|125
-Book Locker|132
-Gray Texture Panels|139
-Gray Brown trim Tiled|146
-Chestnut Slotted|153
-White Pine Paneling|160
-Dark Brown Corner Light|167
-Dark Brown Vert Slats|174
-Light Tan w-Trim|181
-Med Gray Wall|188
-Light Gray Wall w-trim|195
-Cracked Wall|202
-Off White Door Curtain|209
-Mod Wood Panel|216
-AI Tunnel|223
+Pastel Cloud-413|90
+Off-White Stucco|97
+Tan Wall Texture|104
+Light Tan Paper|111
+Natural Wood Panel|118
+Pink Toile|125
+Concrete Jungle|132
+Book Locker|139
+Gray Texture Panels|146
+Gray Brown trim Tiled|153
+Chestnut Slotted|160
+White Pine Paneling|167
+Dark Brown Corner Light|174
+Dark Brown Vert Slats|181
+Light Tan w-Trim|188
+Med Gray Wall|195
+Light Gray Wall w-trim|202
+Cracked Wall|209
+Off White Door Curtain|216
+Mod Wood Panel|223
 Black Honeycomb|230
 Gray Plaster|237
 Yellow Gold Tiles|244
@@ -88,6 +88,13 @@ W1=52b4a7f1-995c-4c3d-d192-8710576ca363|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=52b4a7f1-995c-4c3d-d192-8710576ca363|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=52b4a7f1-995c-4c3d-d192-8710576ca363|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=52b4a7f1-995c-4c3d-d192-8710576ca363|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+[Pastel Cloud-413]
+F=c44d4972-032d-d6e1-7376-289a32acdec5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+C=c44d4972-032d-d6e1-7376-289a32acdec5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W1=c44d4972-032d-d6e1-7376-289a32acdec5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=c44d4972-032d-d6e1-7376-289a32acdec5|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=c44d4972-032d-d6e1-7376-289a32acdec5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=c44d4972-032d-d6e1-7376-289a32acdec5|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Off-White Stucco]
 F=56b20b6d-0ec2-584f-75e1-982f5244dcf2|<20,20,0>|<0,0,0>|0|<0.686275,0.686275,0.686275>|1|1
 C=f76c008b-699c-9546-ff4c-a0c873e82cda|<5,5,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -221,13 +228,6 @@ W1=02bf3193-d4fd-17f3-fe90-738e0b7e2e4c|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=02bf3193-d4fd-17f3-fe90-738e0b7e2e4c|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=02bf3193-d4fd-17f3-fe90-738e0b7e2e4c|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=02bf3193-d4fd-17f3-fe90-738e0b7e2e4c|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[AI Tunnel]
-F=d5529b9d-edf2-aa0d-631d-4bd4839f7a9a|<0.1,0.3,0>|<0,-0.299997,0>|0|<1,1,1>|1|1
-C=d5529b9d-edf2-aa0d-631d-4bd4839f7a9a|<0.3,0.1,0>|<0,-0.299997,0>|0|<1,1,1>|1|1
-W1=d5529b9d-edf2-aa0d-631d-4bd4839f7a9a|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=d5529b9d-edf2-aa0d-631d-4bd4839f7a9a|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=d5529b9d-edf2-aa0d-631d-4bd4839f7a9a|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=d5529b9d-edf2-aa0d-631d-4bd4839f7a9a|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Black Honeycomb]
 F=e5072a7a-3aa9-158f-5d1d-345c2c04c2b9|<1,1,0>|<0,0,0>|0|<0.396078,0.396078,0.396078>|1|1
 C=be2d824a-2c1a-52c5-3b7c-7f33aabe0083|<1,0,0>|<0,0,0>|0|<1,1,1>|1|1
