@@ -9,6 +9,7 @@ Coffee Bean-974
 Oranges-81
 Raspberries-149
 Strawberry-195
+Strawberries-660
 Pasta Heart-979
 Pasta-7967
 Pasta-88

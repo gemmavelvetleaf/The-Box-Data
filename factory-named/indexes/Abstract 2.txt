@@ -3,7 +3,6 @@ TR Wave Pattern-758
 Yel Org Abstract
 Texture-265
 Floral-723
-Strawberries-660
 Splat-2723429
 Blue-163
 News BG-741
@@ -52,3 +51,4 @@ TR Music-209
 Diagonal Squares-272
 Scale on BG
 TR Diamond-132
+Carnival-631

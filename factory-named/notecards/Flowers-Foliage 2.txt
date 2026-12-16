@@ -1,32 +1,33 @@
-Flowers-415|30
-Daisy-879|37
-Conifers-18|44
-Tulips-95|51
-Flowers-665|58
-Flowers-851|65
-Leaf-695|72
-Flowers-482|79
-Hydrangea-83|86
-Nature-380|93
-Grass Room-18|100
-Green-8728|107
-BG-8653|114
-Branches-861|121
-Nettle-995|128
-Bamboo-786|135
-Tree-68|142
-Grass-371|149
-Leaf-953|156
-Flowers-105|163
-White Flowers-755|170
-Rose-839|177
-Hydrangea-367|184
-AI Roses-82|191
-AI-Rose-887|198
-Magnolia Blossoms-513|205
-Lilacs-411|212
-Azaleas-409|219
-Chrysanthemum-105|226
+Flowers-415|31
+Daisy-879|38
+Conifers-18|45
+Tulips-95|52
+Flowers-665|59
+Flowers-851|66
+Leaf-695|73
+Flowers-482|80
+Hydrangea-83|87
+Nature-380|94
+Grass Room-18|101
+Green-8728|108
+BG-8653|115
+Branches-861|122
+Nettle-995|129
+Bamboo-786|136
+Tree-68|143
+Grass-371|150
+Leaf-953|157
+Flowers-105|164
+White Flowers-755|171
+Rose-839|178
+Hydrangea-367|185
+AI Roses-82|192
+AI-Rose-887|199
+Magnolia Blossoms-513|206
+Lilacs-411|213
+Azaleas-409|220
+Chrysanthemum-105|227
+Autumn-341|234
 DATA
 [Flowers-415]
 F=119925fd-2d8a-2ca7-411f-974d425de7f5|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -231,3 +232,10 @@ W1=e951d71d-47df-f298-3092-67ef6b6366c4|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=e951d71d-47df-f298-3092-67ef6b6366c4|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=e951d71d-47df-f298-3092-67ef6b6366c4|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=e951d71d-47df-f298-3092-67ef6b6366c4|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+[Autumn-341]
+F=c4b6f20a-8958-c1c9-7dba-d684cf5928a9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+C=c4b6f20a-8958-c1c9-7dba-d684cf5928a9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W1=c4b6f20a-8958-c1c9-7dba-d684cf5928a9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=c4b6f20a-8958-c1c9-7dba-d684cf5928a9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=c4b6f20a-8958-c1c9-7dba-d684cf5928a9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=c4b6f20a-8958-c1c9-7dba-d684cf5928a9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1

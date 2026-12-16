@@ -1,37 +1,38 @@
-Weenie|35
-Apples-186|42
-Apples-756|49
-Apricots-343|56
-Bananas-111|63
-Cherries-52|70
-Green-cabbage|77
-Coffee Bean-974|84
-Oranges-81|91
-Raspberries-149|98
-Strawberry-195|105
-Pasta Heart-979|112
-Pasta-7967|119
-Pasta-88|126
-Hazelnuts-271|133
-Hazelnuts-652|140
-Cherries-184|147
-Cherries-371|154
-Peanuts-61|161
-Plums-321|168
-Popcorn-488|175
-Coffee-420|182
-Cucumbers-84|189
-Oranges-501|196
-Watermelon-828|203
-Hazelnuts-73|210
-Walnuts-101|217
-Peppers-46|224
-Pimentos|231
-Oranges-7273|238
-White Pumpkin-67|245
-Jelly Beans-253|252
-Multi-tomatoes-122|259
-Ice Bream Cones-328|266
+Weenie|36
+Apples-186|43
+Apples-756|50
+Apricots-343|57
+Bananas-111|64
+Cherries-52|71
+Green-cabbage|78
+Coffee Bean-974|85
+Oranges-81|92
+Raspberries-149|99
+Strawberry-195|106
+Strawberries-660|113
+Pasta Heart-979|120
+Pasta-7967|127
+Pasta-88|134
+Hazelnuts-271|141
+Hazelnuts-652|148
+Cherries-184|155
+Cherries-371|162
+Peanuts-61|169
+Plums-321|176
+Popcorn-488|183
+Coffee-420|190
+Cucumbers-84|197
+Oranges-501|204
+Watermelon-828|211
+Hazelnuts-73|218
+Walnuts-101|225
+Peppers-46|232
+Pimentos|239
+Oranges-7273|246
+White Pumpkin-67|253
+Jelly Beans-253|260
+Multi-tomatoes-122|267
+Ice Bream Cones-328|274
 DATA
 [Weenie]
 F=5ea160ff-94c8-4b3b-2324-791eab82a0bb|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -110,6 +111,13 @@ W1=aa094985-46f5-36aa-1279-6a09bbaea303|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=aa094985-46f5-36aa-1279-6a09bbaea303|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=aa094985-46f5-36aa-1279-6a09bbaea303|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=aa094985-46f5-36aa-1279-6a09bbaea303|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+[Strawberries-660]
+F=58ba7ba3-6935-fab7-bff8-13c21f2af174|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+C=58ba7ba3-6935-fab7-bff8-13c21f2af174|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W1=58ba7ba3-6935-fab7-bff8-13c21f2af174|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=58ba7ba3-6935-fab7-bff8-13c21f2af174|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=58ba7ba3-6935-fab7-bff8-13c21f2af174|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=58ba7ba3-6935-fab7-bff8-13c21f2af174|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [Pasta Heart-979]
 F=c8c70e2b-de4b-8943-4859-a2752013c881|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=c8c70e2b-de4b-8943-4859-a2752013c881|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
