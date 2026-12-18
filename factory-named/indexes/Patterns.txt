@@ -34,7 +34,6 @@ Flowers-783
 TR Flowers-784
 Flowers-824
 Flowers-826
-Money
 Gold Stars
 Hexagon-628
 Ice-cream
@@ -52,3 +51,4 @@ Chevrons-937
 Diminished Dots-266
 Diversity-558
 Lineart Sunset-42
+Drawn Leaves

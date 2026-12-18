@@ -5,6 +5,7 @@ Leafy-6804
 Pattern-95
 Traffic-signs
 Post-its-6660
+Filigree-716
 TR Points-2069
 TR Cubes-988
 TR Fence-985
@@ -35,7 +36,6 @@ Sand Critters-674
 Tomatoes-740
 Classic Roses-582
 Color Dots-2195
-Cash Pile-163
 Op Art-304
 Vector Snow-129
 Damask-937
@@ -43,5 +43,3 @@ Vinyl Records-803
 Water Drops-107
 Strawberries-869
 Doiles-145
-Drawn Leaves
-Filigree-716
