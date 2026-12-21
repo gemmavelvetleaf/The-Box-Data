@@ -1,30 +1,29 @@
-Pink-leather|28
-Denim-186|35
-Floor-1853|42
-Wood-146|49
-In the Bush|56
-Snow-570|63
-Snow-585|70
-Ice-199|77
-Meadow-196|84
-Cracked Earth-139|91
-Pastel Fabrics|98
-Pebbles-503|105
-Paper wrinkled|112
-White canvas-546|119
-Wrinked Paper-253|126
-White Stucco-157|133
-Dark-marble-236|140
-Marble-681|147
-Lined paper-250|154
-Marble-100|161
-Picnic Tablecloth-938|168
-Roses-on-wood-189|175
-Flames-134|182
-Dark Wood Planks-114|189
-AI Cloud-807|196
-Orange Red Texture-25|203
-Wall Facade-680|210
+Pink-leather|27
+Denim-186|34
+Floor-1853|41
+Wood-146|48
+In the Bush|55
+Snow-570|62
+Snow-585|69
+Ice-199|76
+Meadow-196|83
+Cracked Earth-139|90
+Pastel Fabrics|97
+Pebbles-503|104
+Paper wrinkled|111
+White canvas-546|118
+Wrinked Paper-253|125
+White Stucco-157|132
+Dark-marble-236|139
+Marble-681|146
+Lined paper-250|153
+Marble-100|160
+Picnic Tablecloth-938|167
+Roses-on-wood-189|174
+Flames-134|181
+AI Cloud-807|188
+Orange Red Texture-25|195
+Wall Facade-680|202
 DATA
 [Pink-leather]
 F=95eb50d3-39df-03cc-9072-622c9d1d12e1|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
@@ -187,13 +186,6 @@ W1=704e8b5f-f958-7965-5b00-3e2b55cd72a6|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=704e8b5f-f958-7965-5b00-3e2b55cd72a6|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=704e8b5f-f958-7965-5b00-3e2b55cd72a6|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=704e8b5f-f958-7965-5b00-3e2b55cd72a6|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-[Dark Wood Planks-114]
-F=e9503321-fb23-7ad7-d2f0-d46fad591af9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-C=e9503321-fb23-7ad7-d2f0-d46fad591af9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W1=e9503321-fb23-7ad7-d2f0-d46fad591af9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W2=e9503321-fb23-7ad7-d2f0-d46fad591af9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W3=e9503321-fb23-7ad7-d2f0-d46fad591af9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
-W4=e9503321-fb23-7ad7-d2f0-d46fad591af9|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 [AI Cloud-807]
 F=23565a46-4d67-e922-e0cc-f2c8936764ab|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 C=23565a46-4d67-e922-e0cc-f2c8936764ab|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
