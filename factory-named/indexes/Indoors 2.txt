@@ -49,6 +49,6 @@ Purple-texture-209
 BG-188
 TR Old Room w-Windows
 TR Room w-Mirror-210
-Wood-123
+Dark Wood Planks-114
 White Parquet-583
 Blue Textured-510
