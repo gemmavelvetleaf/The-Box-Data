@@ -1,5 +1,4 @@
 TR Rustic Window
-Gray Ocean Window
 City Skybox
 City SkyBox 2
 City Skybox 3
@@ -7,15 +6,16 @@ City Skybox 4
 Gray Window Hallway
 Dark Gray w-Corner Window
 Off White half windows
-TR Gray Side Window
+Gray Ocean Window
+TR Gray Ocean Window
 TR Dark Gray w-Corner Window
+Dark Gray w-Window2
+Gray Corner Window
+TR Gray Corner Window
 White Room Wide Window
 TR White Room Wide Window
 Dark Tan w-window
 Wide Windows
 Wide Windows 2
 Wide Window Flowered
-Dark Gray w-Window2
-Gray Corner Window
-TR Gray Corner Window
 Brick Window-484
