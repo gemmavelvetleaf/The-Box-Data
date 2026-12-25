@@ -1,31 +1,32 @@
-Take Me I'm Yours-482|29
-UFO-126|36
-Night Horizon-487|43
-DarkStars|50
-In the stars|57
-In the stars 2|64
-In The Stars 3|71
-Milky Way|78
-Northern-lights|85
-Web-520|92
-Circles-734|99
-Hexagon-702|106
-Hexagons-503|113
-Hexagons-314|120
-Cubes-447|127
-Particles-710|134
-Space Art|141
-Star orbs-371|148
-Dangling Stars-1877|155
-Hanging Gold Stars-67|162
-Hanging Stars-845|169
-Ordered Stars-304|176
-Giant Egress-275|183
-Hazy Visitor-284|190
-Space Pad-286|197
-Moon-746|204
-Pink Moonset-861|211
-Orange Moonset-866|218
+Take Me I'm Yours-482|30
+UFO-126|37
+Night Horizon-487|44
+DarkStars|51
+In the stars|58
+In the stars 2|65
+In The Stars 3|72
+Milky Way|79
+Northern-lights|86
+Web-520|93
+Circles-734|100
+Hexagon-702|107
+Hexagons-503|114
+Hexagons-314|121
+Cubes-447|128
+Particles-710|135
+Space Art|142
+Star orbs-371|149
+Dangling Stars-1877|156
+Hanging Gold Stars-67|163
+Hanging Stars-845|170
+Ordered Stars-304|177
+Giant Egress-275|184
+Hazy Visitor-284|191
+Space Pad-286|198
+Moon-746|205
+Pink Moonset-861|212
+Orange Moonset-866|219
+Polyhedrons-105|226
 DATA
 [Take Me I'm Yours-482]
 F=98d8d9d5-c13a-e47b-2128-689f9bc2092e|<1,1,0>|<0,0,0>|0|<0.141177,0.141177,0.141177>|1|1
@@ -223,3 +224,10 @@ W1=a07d1bb7-e97f-1f8b-3dc3-1ce19e8f5532|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W2=a07d1bb7-e97f-1f8b-3dc3-1ce19e8f5532|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W3=a07d1bb7-e97f-1f8b-3dc3-1ce19e8f5532|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
 W4=a07d1bb7-e97f-1f8b-3dc3-1ce19e8f5532|<-1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+[Polyhedrons-105]
+F=5b1a6be1-22c1-d069-72dd-b9a728905421|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+C=5b1a6be1-22c1-d069-72dd-b9a728905421|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W1=5b1a6be1-22c1-d069-72dd-b9a728905421|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W2=5b1a6be1-22c1-d069-72dd-b9a728905421|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W3=5b1a6be1-22c1-d069-72dd-b9a728905421|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
+W4=5b1a6be1-22c1-d069-72dd-b9a728905421|<1,1,0>|<0,0,0>|0|<1,1,1>|1|1
