@@ -3,7 +3,6 @@ Daisy-879
 Conifers-18
 Tulips-95
 Flowers-665
-Flowers-851
 Leaf-695
 Flowers-482
 Hydrangea-83
@@ -19,12 +18,7 @@ Grass-371
 Leaf-953
 Flowers-105
 White Flowers-755
-Rose-839
 Hydrangea-367
-AI Roses-82
-AI-Rose-887
 Magnolia Blossoms-513
 Lilacs-411
 Azaleas-409
-Chrysanthemum-105
-Autumn-341

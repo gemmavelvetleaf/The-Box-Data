@@ -11,10 +11,8 @@ Flowers-335
 Flower-793
 Flowers-1106
 Flowers-831
-Flowers-92
 Flowers-559
 Leaf-847
-Flowers Vectored
 Leaves-406
 Fern Leaves
 Floral Background
@@ -24,7 +22,6 @@ Floating Leaves
 Fern-761
 Leaves and Branches
 Leaves and Vines
-Leaves on Pink
 Leaves-668
 Leaves-66
 Flower-636
@@ -42,7 +39,6 @@ Pink Hydrangea
 Pink Rose Petals
 Purple Flowers
 Red Roses Room
-Sprouts
 Sunflowers
 Tropical-foliage
 Tropical-341
@@ -51,4 +47,8 @@ Leaf-79
 Leaves-736
 Flowers-723
 Flowers-801
-Flowers-947
+Chrysanthemum-105
+Autumn-341
+AI-Rose-887
+AI Roses-82
+Rose-839

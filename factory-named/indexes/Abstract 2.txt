@@ -1,13 +1,9 @@
-Damask-431
 TR Wave Pattern-758
 Yel Org Abstract
 Texture-265
-Floral-723
 Splat-2723429
 Blue-163
 News BG-741
-Monstera-873
-Light Ray-240
 Learning-324
 Light-bulb-187
 Technology-59
@@ -52,3 +48,7 @@ Diagonal Squares-272
 Scale on BG
 TR Diamond-132
 Carnival-631
+Sea Critters 2
+Sparkle on Red-157
+Rainstorm-586
+Flowers-647

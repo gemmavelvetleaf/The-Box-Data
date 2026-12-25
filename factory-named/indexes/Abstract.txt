@@ -46,9 +46,9 @@ BG-129
 Rorschach-156
 Sandy Texture-292
 Blue swirl
-Abstract-203
 Abstract-686
-BG-3084
 TR Diamonds-269
 Smoke-272
 Soft Flowers-570
+Puzzle-126
+Ruby-Streaked-370
