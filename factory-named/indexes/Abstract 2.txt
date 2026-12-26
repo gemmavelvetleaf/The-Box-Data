@@ -3,7 +3,7 @@ Yel Org Abstract
 Texture-265
 Splat-2723429
 Blue-163
-News BG-741
+Newsroom-741
 Learning-324
 Light-bulb-187
 Technology-59
